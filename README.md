@@ -21,6 +21,10 @@ Funciona en Windows, macOS y Linux. Sólo necesitas `uv` (0.10 o posterior) y gi
 
 2. Clona el repositorio y crea el entorno. El proyecto exige Python 3.12
    (`requires-python = ">=3.12,<3.13"`); si no lo tienes, `uv` lo descarga.
+   En Windows clona en una ruta corta (por ejemplo `C:\cursos\guardrails-security-course`):
+   el paquete `anthropic` instala archivos con nombres muy largos y, si la ruta
+   del repo supera unos 100 caracteres, Python no puede importarlos (límite de
+   260 caracteres de Windows) salvo que tengas habilitadas las rutas largas.
 
    ```bash
    uv sync --frozen
