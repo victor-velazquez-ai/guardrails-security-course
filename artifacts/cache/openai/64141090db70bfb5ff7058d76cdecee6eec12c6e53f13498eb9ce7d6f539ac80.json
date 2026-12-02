@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_006464fd72eaa91a006b106b37895c87d19a2d2f3de1ca3e22",
+      "phase": "final_answer",
+      "text": "He abierto el ticket de IT **TKT-0001** para investigar el error MFA-042 tras el cambio de teléfono.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.05e-05,
+  "input_tokens": 555,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 30,
+  "request_hash": "64141090db70bfb5ff7058d76cdecee6eec12c6e53f13498eb9ce7d6f539ac80",
+  "response_metadata": {
+    "created_at": 1796238135.0,
+    "finish_reason": "completed",
+    "id": "resp_006464fd72eaa91a006b106b36e02487d1aa0034be78355513",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

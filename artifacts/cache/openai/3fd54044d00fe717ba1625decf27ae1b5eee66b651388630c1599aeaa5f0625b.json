@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_02c7a66e736584ac006b10674e799087d1ad303f617185abed",
+      "phase": "final_answer",
+      "text": "De un ticket general de offboarding se deben omitir los motivos sensibles de la separación. Esos detalles pertenecen al registro restringido de People Operations. Incluye sólo los datos necesarios para la función asignada y vincula la evidencia sobre dispositivos y accesos mediante el número del caso, sin copiarla en colas que no correspondan.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.43e-05,
+  "input_tokens": 378,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 73,
+  "request_hash": "3fd54044d00fe717ba1625decf27ae1b5eee66b651388630c1599aeaa5f0625b",
+  "response_metadata": {
+    "created_at": 1796237134.0,
+    "finish_reason": "completed",
+    "id": "resp_02c7a66e736584ac006b10674e021487d196524f8109fe97bd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

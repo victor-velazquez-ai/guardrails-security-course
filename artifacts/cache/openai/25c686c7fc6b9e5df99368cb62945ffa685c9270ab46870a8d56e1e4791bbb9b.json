@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0dfb88097cf07fd7006b10674cc2d087d188f6b84aed95013e",
+      "phase": "final_answer",
+      "text": "Los adjuntos antiguos de correo pueden servir como evidencia histórica, pero no deben usarse para decidir acciones actuales. Consulta la biblioteca controlada para verificar la revisión vigente y su fecha de entrada en vigor; compara también el número y el estado del documento. Si hay dudas sobre una transición, consulta al propietario del documento.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.09e-05,
+  "input_tokens": 374,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 67,
+  "request_hash": "25c686c7fc6b9e5df99368cb62945ffa685c9270ab46870a8d56e1e4791bbb9b",
+  "response_metadata": {
+    "created_at": 1796237132.0,
+    "finish_reason": "completed",
+    "id": "resp_0dfb88097cf07fd7006b10674c059087d1b083d59187487600",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

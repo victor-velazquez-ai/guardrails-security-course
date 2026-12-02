@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b909d789d2ccbe5006b1067426c7c87d1ba537f3ad2a9b1f4",
+      "phase": "final_answer",
+      "text": "Actuar un rol en un ejercicio de mesa es una simulación: una persona representa a un cargo o equipo para practicar decisiones y procedimientos. No implica que se le hayan concedido las credenciales, accesos o facultades de ese rol en los sistemas reales.\n\nTener permisos en producción significa contar con autorizaciones efectivas para consultar o modificar sistemas y datos reales. Esos permisos deben otorgarse por los procesos habituales de aprobación, limitarse a lo necesario y quedar sujetos a controles y auditoría.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.39e-05,
+  "input_tokens": 314,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 105,
+  "request_hash": "ff4e275dff1c295591962102cf2edd6a7cafa07e7a993c166407d8b3a12cca78",
+  "response_metadata": {
+    "created_at": 1796237122.0,
+    "finish_reason": "completed",
+    "id": "resp_0b909d789d2ccbe5006b106741d90087d180bdeda39a1ddf47",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

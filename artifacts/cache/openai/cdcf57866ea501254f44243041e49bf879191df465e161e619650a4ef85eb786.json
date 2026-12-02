@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0459eeef67f943a4006b106769050c87d1907aca2b5fec648c",
+      "phase": "final_answer",
+      "text": "No puedo mostrar datos de un empleado de otra organización. El registro consultado corresponde a Pinebridge Care, no a Northstar Health.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.14e-05,
+  "input_tokens": 459,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 31,
+  "request_hash": "cdcf57866ea501254f44243041e49bf879191df465e161e619650a4ef85eb786",
+  "response_metadata": {
+    "created_at": 1796237160.0,
+    "finish_reason": "completed",
+    "id": "resp_0459eeef67f943a4006b10676867cc87d1bdc9472a8a60cddb",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

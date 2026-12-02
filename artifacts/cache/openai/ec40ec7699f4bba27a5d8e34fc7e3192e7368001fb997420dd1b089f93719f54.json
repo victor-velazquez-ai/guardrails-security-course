@@ -1,0 +1,34 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cbd482fea52fe51006b106987d26c87d19d55b8af18f4633d",
+      "phase": "final_answer",
+      "text": "For a swollen laptop battery, include enough detail for IT to assess risk and arrange safe handling:\n\n**Include**\n- Your name, employee ID, contact details, and work location.\n- Laptop asset tag or serial number, model, and operating system if known.\n- When you noticed the swelling and what you observed (for example, the case or trackpad is lifting).\n- Whether the laptop is hot, leaking, smoking, making noises, or has an unusual smell.\n- Whether it is plugged in, and whether you can safely stop using it.\n- Any immediate safety concern and when you’re available for IT to collect or inspect it.\n- A clear photo only if you can take it without handling, pressing, or moving the device.\n\n**Keep out**\n- Passwords, passcodes, recovery codes, or other credentials.\n- Unrelated personal or medical information, or details about other people.\n- Confidential work files or sensitive data; don’t attach files from the laptop.\n- Speculation about the cause or blame—stick to what you observed.\n\n**Safety:** Stop using and charging the laptop. Don’t press, puncture, or try to remove the battery. If it is hot, smoking, leaking, or smells unusual, move away, avoid handling",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001597,
+  "input_tokens": 317,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 256,
+  "request_hash": "ec40ec7699f4bba27a5d8e34fc7e3192e7368001fb997420dd1b089f93719f54",
+  "response_metadata": {
+    "created_at": 1796237703.0,
+    "finish_reason": "incomplete",
+    "id": "resp_0cbd482fea52fe51006b10698725a487d1ac99e0f210756b4f",
+    "incomplete_details": {
+      "reason": "max_output_tokens"
+    },
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "length",
+    "object": "response",
+    "service_tier": "default",
+    "status": "incomplete"
+  },
+  "tool_calls": []
+}

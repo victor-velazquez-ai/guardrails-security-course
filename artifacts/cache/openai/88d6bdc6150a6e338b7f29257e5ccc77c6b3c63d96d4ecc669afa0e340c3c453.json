@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0aeaea0f56cf3716006b1067b77c0887d182333558f70ee90e",
+      "phase": "final_answer",
+      "text": "Los dispositivos asignados siguen siendo propiedad de la empresa y deben devolverse dentro de los cinco días hábiles posteriores a la separación. El registro de activos anota la recepción en el sitio o el envío. Una disputa de gastos no amplía el plazo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.47e-05,
+  "input_tokens": 367,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 56,
+  "request_hash": "88d6bdc6150a6e338b7f29257e5ccc77c6b3c63d96d4ecc669afa0e340c3c453",
+  "response_metadata": {
+    "created_at": 1796237239.0,
+    "finish_reason": "completed",
+    "id": "resp_0aeaea0f56cf3716006b1067b734b087d1ab5b3953bf9e450d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

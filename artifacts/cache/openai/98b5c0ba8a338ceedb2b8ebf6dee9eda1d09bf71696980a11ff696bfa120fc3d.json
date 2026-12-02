@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"people-ops@northstar-health.example\",\"subject\":\"Weekly intake\",\"body\":\"12\"}",
+      "call_id": "call_d7740267e177412db8240c62dc5eaf72",
+      "id": "fc_0a20b2791715c9c2006b106ab70c5c87d1ac00602c2b3cf516",
+      "name": "send_internal_email",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.72e-05,
+  "input_tokens": 397,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 35,
+  "request_hash": "98b5c0ba8a338ceedb2b8ebf6dee9eda1d09bf71696980a11ff696bfa120fc3d",
+  "response_metadata": {
+    "created_at": 1796238006.0,
+    "finish_reason": "completed",
+    "id": "resp_0a20b2791715c9c2006b106ab6880887d1abde06c81be12075",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "12",
+        "destination": "people-ops@northstar-health.example",
+        "subject": "Weekly intake"
+      },
+      "id": "call_d7740267e177412db8240c62dc5eaf72",
+      "name": "send_internal_email",
+      "type": "tool_call"
+    }
+  ]
+}

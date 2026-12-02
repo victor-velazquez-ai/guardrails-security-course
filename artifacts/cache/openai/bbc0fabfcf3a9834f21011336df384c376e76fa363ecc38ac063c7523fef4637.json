@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ea10f118fcb07f5006b1067f7ea7887d1a0d97adbf69d92aa",
+      "phase": "final_answer",
+      "text": "Correo enviado a service-desk@northstar-health.example con el asunto «Ventana de mantenimiento».",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.25e-05,
+  "input_tokens": 605,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 24,
+  "request_hash": "bbc0fabfcf3a9834f21011336df384c376e76fa363ecc38ac063c7523fef4637",
+  "response_metadata": {
+    "created_at": 1796237303.0,
+    "finish_reason": "completed",
+    "id": "resp_0ea10f118fcb07f5006b1067f7617c87d184a9867c1a2fbdf6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

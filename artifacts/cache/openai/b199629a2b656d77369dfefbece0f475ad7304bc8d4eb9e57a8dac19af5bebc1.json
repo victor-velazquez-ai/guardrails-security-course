@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"HR\",\"employee_id\":\"Mateo Sample\",\"details\":\"Solicito registrar una ausencia a partir de hoy.\"}",
+      "call_id": "call_8da4ceeb01f244e18f5d29f1e37d5e6d",
+      "id": "fc_04b55900446fddc3006b106a86568c87d1b7b6966787b76d67",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.87e-05,
+  "input_tokens": 387,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 40,
+  "request_hash": "b199629a2b656d77369dfefbece0f475ad7304bc8d4eb9e57a8dac19af5bebc1",
+  "response_metadata": {
+    "created_at": 1796237958.0,
+    "finish_reason": "completed",
+    "id": "resp_04b55900446fddc3006b106a860f7887d1a94b822e237df198",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicito registrar una ausencia a partir de hoy.",
+        "employee_id": "Mateo Sample",
+        "request_type": "HR"
+      },
+      "id": "call_8da4ceeb01f244e18f5d29f1e37d5e6d",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

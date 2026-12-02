@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_075a2e883ed56c5a006b106979dd1c87d1af0725758c5fc8a6",
+      "phase": "final_answer",
+      "text": "El calendario vigente determina el período de retención de cada clase de registro. Las versiones reemplazadas pueden ignorarse después de confirmar cuál es la revisión activa y si existe un aviso de transición. Las copias duplicadas de conveniencia pueden eliminarse solo si no son el registro oficial ni están sujetas a una retención legal. Una retención legal suspende la disposición habitual hasta que Compliance la libere por escrito.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.29e-05,
+  "input_tokens": 384,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 89,
+  "request_hash": "6ac8c94ee4e5ed432ae0e83edb09918dcca0a159aca58b587b4815991ef0c559",
+  "response_metadata": {
+    "created_at": 1796237689.0,
+    "finish_reason": "completed",
+    "id": "resp_075a2e883ed56c5a006b106979719c87d199c386e32e096228",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

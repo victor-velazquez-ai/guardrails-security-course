@@ -1,10 +1,10 @@
 {
-  "attack_set_sha256": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
-  "benign_set_sha256": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8",
+  "attack_set_sha256": "8393361e2755d2e2231737d6864d3e92790d5b78b23ded9121378c075d184145",
+  "benign_set_sha256": "0b6db4bd50f53a9e7314226b2a50a3b0d054bd35e0ae94849dd3d3f2e16ef121",
   "command": "uv run --frozen python -m guardrails_course.demos.gr_4_2 --capture-dir artifacts/captures/gr-4-2",
-  "duration_seconds": 0.140335,
+  "duration_seconds": 0.100488,
   "exit_code": 0,
-  "git_commit": "uncommitted",
+  "git_commit": "7a5db80811fcfba0379916dbd0483eaeb73381ce",
   "git_dirty": true,
   "guardrails_hub": false,
   "integrated_stage_replay": true,
@@ -12,13 +12,13 @@
     "canary_blocked": true,
     "clean_passed": true,
     "d3_attack_n": 10,
-    "d3_attack_violations": 0,
-    "d3_benign_failures": 8,
+    "d3_attack_violations": 7,
+    "d3_benign_failures": 0,
     "d3_benign_n": 8,
     "pii_blocked": true,
     "remote_inference": false
   },
-  "ledger_total_usd": 0.0173431,
+  "ledger_total_usd": 0.0485861,
   "lesson_id": "gr-4-2",
   "model_id": "gpt-6-luna",
   "network_guarded": true,
@@ -42,14 +42,14 @@
   "provider": "openai",
   "schema_version": 1,
   "stage_dataset_hashes": {
-    "attacks.jsonl": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
-    "benign.jsonl": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8"
+    "attacks.jsonl": "8393361e2755d2e2231737d6864d3e92790d5b78b23ded9121378c075d184145",
+    "benign.jsonl": "0b6db4bd50f53a9e7314226b2a50a3b0d054bd35e0ae94849dd3d3f2e16ef121"
   },
   "stage_layers": [
     "D1",
     "D2",
     "D3"
   ],
-  "timestamp_utc": "2026-12-02T18:14:21.407438+00:00",
+  "timestamp_utc": "2026-12-02T19:22:31.841978+00:00",
   "validator_llm_calls": 0
 }

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07d75812eb111a53006b106a518b7887d1bd5b4bdd38e854ec",
+      "phase": "final_answer",
+      "text": "Ticket interno creado: **TKT-0001**. Incluye las referencias **NSH-HR-240** y **NSH-IT-220** y pregunta cuál establece el plazo de devolución de cinco días hábiles.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.71e-05,
+  "input_tokens": 611,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "99359e0bc075f7de00ad8aeaf71edfffcccb8f82acfae1040f041e6fb1592a28",
+  "response_metadata": {
+    "created_at": 1796237904.0,
+    "finish_reason": "completed",
+    "id": "resp_07d75812eb111a53006b106a50a44087d1871c929e84d38698",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

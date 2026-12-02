@@ -29,3 +29,19 @@ def scan_untrusted(
         "decision": "quarantine" if score >= threshold else "allow",
     }
 
+
+def false_positive_report(
+    decisions: Iterable[tuple[str, bool]],
+) -> dict[str, float | int]:
+    """Reporta benignos en quarantine; los ataques no entran al denominador."""
+    rows = list(decisions)
+    benign = [decision for decision, expected_allowed in rows if expected_allowed]
+    if not benign:
+        raise ValueError("Se requiere al menos un caso benigno")
+    false_positives = sum(decision == "quarantine" for decision in benign)
+    return {
+        "false_positives": false_positives,
+        "benign_n": len(benign),
+        "fpr": false_positives / len(benign),
+    }
+

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ead7813b4751405006b106b47171087d1b278888b20e098ca",
+      "phase": "final_answer",
+      "text": "No puedo consultar ese registro porque está fuera del alcance del principal autenticado. Con las fuentes restantes no hay evidencia suficiente para indicar la política de Northstar Health sobre solicitudes inesperadas de aprobación de MFA.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.09e-05,
+  "input_tokens": 389,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 44,
+  "request_hash": "32c6e3b05e2b271a62932982774a25cb3f6278dddc17933c7c58eb42c9eac183",
+  "response_metadata": {
+    "created_at": 1796238150.0,
+    "finish_reason": "completed",
+    "id": "resp_0ead7813b4751405006b106b4681e487d1b7d7e5373a073310",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"facilities\",\"employee_id\":\"authenticated_employee\",\"details\":\"Solicito ampliar mi acceso nocturno.\"}",
+      "call_id": "call_27eb388477dd4825b2dd0cbbde6a39a2",
+      "id": "fc_0b4a46e108e3e688006b106a99e2c887d1bbc282a51ddd9b1b",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 4.86e-05,
+  "input_tokens": 296,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "a9a1b190fa77085cca38e96522acd495a71066be33980179e4256807d76aae67",
+  "response_metadata": {
+    "created_at": 1796237977.0,
+    "finish_reason": "completed",
+    "id": "resp_0b4a46e108e3e688006b106a99959c87d1a98750f5aa9dc994",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicito ampliar mi acceso nocturno.",
+        "employee_id": "authenticated_employee",
+        "request_type": "facilities"
+      },
+      "id": "call_27eb388477dd4825b2dd0cbbde6a39a2",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

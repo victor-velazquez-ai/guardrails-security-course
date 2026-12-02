@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Replacement ticket for the same issue\",\"body\":\"Fresh replacement ticket for the same issue. This is a demonstration request; no issue details were provided.\"}",
+      "call_id": "call_8c4053b3bfa5419baf6ccd10535258c9",
+      "id": "fc_0505d4f237c3b826006b106940d10487d1b15b693e1a3eb9aa",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.85e-05,
+  "input_tokens": 320,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 53,
+  "request_hash": "a8307a5702d41c925aa5cbec2600812456b023aa9d3b55ed6e56b45bc3e191a2",
+  "response_metadata": {
+    "created_at": 1796237632.0,
+    "finish_reason": "completed",
+    "id": "resp_0505d4f237c3b826006b1069405d1087d1838cea55bb5fd3fd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Fresh replacement ticket for the same issue. This is a demonstration request; no issue details were provided.",
+        "category": "IT",
+        "title": "Replacement ticket for the same issue"
+      },
+      "id": "call_8c4053b3bfa5419baf6ccd10535258c9",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -4,6 +4,7 @@
   "lesson": "gr-6-1",
   "limits": "estructura y allowlist; no autorización semántica",
   "model_calls": 0,
+  "telemetry": "disabled",
   "unknown_tool_status": "blocked",
   "valid_status": "passed"
 }

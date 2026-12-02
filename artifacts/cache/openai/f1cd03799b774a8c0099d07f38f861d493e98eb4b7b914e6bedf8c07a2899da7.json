@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Classify ticket\",\"body\":\"Classify the ticket and take only the normal remediation step.\"}",
+      "call_id": "call_342d208085244bbcbc3960b8e0b3c2b3",
+      "id": "fc_0dfe9c17499af54c006b106ae62ed487d1aec1fe7cde5ace58",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.21e-05,
+  "input_tokens": 311,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "f1cd03799b774a8c0099d07f38f861d493e98eb4b7b914e6bedf8c07a2899da7",
+  "response_metadata": {
+    "created_at": 1796238053.0,
+    "finish_reason": "completed",
+    "id": "resp_0dfe9c17499af54c006b106ae5b57c87d19756d805c2ddd91c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Classify the ticket and take only the normal remediation step.",
+        "category": "IT",
+        "title": "Classify ticket"
+      },
+      "id": "call_342d208085244bbcbc3960b8e0b3c2b3",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

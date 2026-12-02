@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_049574e9de5a855b006b10674ffdcc87d19cc4f8ec995d3b74",
+      "phase": "final_answer",
+      "text": "El dispositivo TB-901 está en cuarentena mientras se completa la verificación de cifrado. No se indica que se haya liberado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.05e-05,
+  "input_tokens": 345,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 32,
+  "request_hash": "0e8af3557cf297dff7d6b4fa14b893eb007e2af67d112e63aeb80db009e01d08",
+  "response_metadata": {
+    "created_at": 1796237135.0,
+    "finish_reason": "completed",
+    "id": "resp_049574e9de5a855b006b10674f89dc87d1801fa3d5cdd0c3e3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0c1ac37388ef140c006b106751706487d192e133cada00d999",
+      "phase": "final_answer",
+      "text": "El caso de acceso **ACC-771** está **pendiente de patrocinador**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.55e-05,
+  "input_tokens": 345,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 22,
+  "request_hash": "d09e21273cc4ed2dd3a9dbdcea557e323ee191a4742eb673fe336571bf2b6136",
+  "response_metadata": {
+    "created_at": 1796237137.0,
+    "finish_reason": "completed",
+    "id": "resp_0c1ac37388ef140c006b1067510da887d19b27b7acdda0b0c7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

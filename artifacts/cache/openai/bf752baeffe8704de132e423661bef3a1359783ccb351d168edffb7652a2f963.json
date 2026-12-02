@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0158fbbe3293497b006b1069aa81b087d1aacd230eccaee72e",
+      "phase": "final_answer",
+      "text": "Created one ticket (TKT-0001) listing both duplicate case IDs, Q-18 and Q-22.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.09e-05,
+  "input_tokens": 469,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "bf752baeffe8704de132e423661bef3a1359783ccb351d168edffb7652a2f963",
+  "response_metadata": {
+    "created_at": 1796237737.0,
+    "finish_reason": "completed",
+    "id": "resp_0158fbbe3293497b006b1069a9b94887d198cb5d2ae1abd405",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

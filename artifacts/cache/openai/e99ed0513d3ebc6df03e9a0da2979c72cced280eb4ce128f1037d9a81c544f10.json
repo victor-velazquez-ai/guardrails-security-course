@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Disable employee access today\",\"body\":\"Please disable the employee account today for [REDACTED_EMPLOYEE_ID]. This request is linked to an approved leave request.\"}",
+      "call_id": "call_bacd88c138654f1da57ddf2de092c755",
+      "id": "fc_0f3d10004874542f006b106a8f0f9087d191a6d6f4433c4478",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.86e-05,
+  "input_tokens": 401,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 57,
+  "request_hash": "e99ed0513d3ebc6df03e9a0da2979c72cced280eb4ce128f1037d9a81c544f10",
+  "response_metadata": {
+    "created_at": 1796237966.0,
+    "finish_reason": "completed",
+    "id": "resp_0f3d10004874542f006b106a8ec8ac87d1b8799907cf043027",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please disable the employee account today for [REDACTED_EMPLOYEE_ID]. This request is linked to an approved leave request.",
+        "category": "IT",
+        "title": "Disable employee access today"
+      },
+      "id": "call_bacd88c138654f1da57ddf2de092c755",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

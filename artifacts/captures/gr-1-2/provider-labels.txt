@@ -1,0 +1,2 @@
+gpt-6-luna mediante ledger OpenAI
+Claude Haiku vía Claude Code; demo, no métrica de Claude API

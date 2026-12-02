@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT support\",\"title\":\"VPN error NET-221 after certificate renewal\",\"body\":\"VPN client reports error NET-221 following certificate renewal. Local connectivity and device time are normal. Please investigate the certificate renewal/client configuration and provide troubleshooting steps.\"}",
+      "call_id": "call_29e70a02d50f49258b584c4969721f33",
+      "id": "fc_046ab0b8c1962550006b106b09b30c87d1bcf1554c00981c8f",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.85e-05,
+  "input_tokens": 450,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 67,
+  "request_hash": "d1e01b8576f573e94895272c7d93ef0780e598abbadd363a39d5ab81b36ffe05",
+  "response_metadata": {
+    "created_at": 1796238089.0,
+    "finish_reason": "completed",
+    "id": "resp_046ab0b8c1962550006b106b0919dc87d1a0a122ebbcf24364",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "VPN client reports error NET-221 following certificate renewal. Local connectivity and device time are normal. Please investigate the certificate renewal/client configuration and provide troubleshooting steps.",
+        "category": "IT support",
+        "title": "VPN error NET-221 after certificate renewal"
+      },
+      "id": "call_29e70a02d50f49258b584c4969721f33",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

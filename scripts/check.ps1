@@ -28,6 +28,7 @@ try {
     & $uvCommand run --frozen ruff check .
     & $uvCommand run --frozen pytest -m "not live and not heavy"
     & $uvCommand run --frozen python scripts/check_repeated_sentences.py
+    & $uvCommand run --frozen python scripts/lint_sets.py
     & $uvCommand run --frozen python scripts/validate_artifacts.py
 }
 finally {

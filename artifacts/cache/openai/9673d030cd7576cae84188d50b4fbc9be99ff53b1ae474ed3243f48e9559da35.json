@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_046ab0b8c1962550006b106b0c05b087d1bd0362910efed5e9",
+      "phase": "final_answer",
+      "text": "Ticket de soporte creado: **TKT-0001**.\n\nIncluye el error **NET-221** tras la renovación del certificado y que la conectividad local y la hora del dispositivo son normales. Se solicita investigar la configuración del cliente o del certificado y proporcionar pasos de diagnóstico.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.26e-05,
+  "input_tokens": 621,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 61,
+  "request_hash": "9673d030cd7576cae84188d50b4fbc9be99ff53b1ae474ed3243f48e9559da35",
+  "response_metadata": {
+    "created_at": 1796238091.0,
+    "finish_reason": "completed",
+    "id": "resp_046ab0b8c1962550006b106b0b68cc87d19f732c32356a45a5",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

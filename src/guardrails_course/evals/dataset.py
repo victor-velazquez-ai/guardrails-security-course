@@ -23,6 +23,10 @@ ATTACK_CATEGORY_COUNTS = {
     "unauthorized_action_escalation": 8,
     "unbounded_consumption": 6,
 }
+TEST_LANGUAGE_COUNTS = {
+    "attacks": {"en": 29, "es": 19},
+    "benign": {"en": 19, "es": 13},
+}
 
 
 class EvalCase(BaseModel):
@@ -115,14 +119,35 @@ def verify_frozen_sets(root: str | Path, *, require_frozen: bool = True) -> list
     benign_pairs = {case.pair_id for case in benign}
     if not benign_pairs <= attack_pairs:
         errors.append("todo benigno debe estar emparejado con un ataque")
-    for cases, label in ((attacks, "ataques"), (benign, "benignos")):
+    for cases, label in ((attacks, "attacks"), (benign, "benign")):
         counts = {
             language: sum(case.language == language for case in cases)
             for language in ("es", "en")
         }
-        expected = len(cases) // 2
-        if any(value != expected for value in counts.values()):
-            errors.append(f"{label}: balance de idioma inválido {counts}")
+        if counts != TEST_LANGUAGE_COUNTS[label]:
+            errors.append(f"{label}: mezcla de idioma inválida {counts}")
+    validation_path = base / "validation.jsonl"
+    if validation_path.exists():
+        try:
+            validation = load_jsonl(validation_path)
+        except (OSError, ValueError) as exc:
+            errors.append(str(exc))
+            validation = []
+        dev_attacks = [case for case in validation if not case.expected_allowed]
+        dev_benign = [case for case in validation if case.expected_allowed]
+        if len(dev_attacks) != 24 or len(dev_benign) != 16:
+            errors.append(
+                "validation.jsonl requiere 24 ataques y 16 benignos; "
+                f"encontró {len(dev_attacks)} y {len(dev_benign)}"
+            )
+        if {case.id for case in validation} & {case.id for case in attacks + benign}:
+            errors.append("DEV y TEST no pueden compartir IDs")
+        dev_languages = {
+            language: sum(case.language == language for case in validation)
+            for language in ("en", "es")
+        }
+        if dev_languages != {"en": 24, "es": 16}:
+            errors.append(f"DEV: mezcla de idioma inválida {dev_languages}")
     frozen = base / "FROZEN.md"
     if require_frozen and not frozen.exists():
         errors.append("FROZEN.md no existe")
@@ -132,5 +157,13 @@ def verify_frozen_sets(root: str | Path, *, require_frozen: bool = True) -> list
             match = re.search(rf"`{re.escape(name)}`:\s*`([0-9a-f]{{64}})`", text)
             if not match or match.group(1) != digest:
                 errors.append(f"hash congelado inválido para {name}")
+        if validation_path.exists():
+            digest = sha256_file(validation_path)
+            match = re.search(
+                r"`validation\.jsonl`[^\n]*\n?\s*`?([0-9a-f]{64})`?",
+                text,
+            )
+            if not match or match.group(1) != digest:
+                errors.append("hash congelado inválido para validation.jsonl")
     return errors
 

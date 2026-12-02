@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b9f7a50d376e748006b106afbd32c87d1b76dbd1b922ee319",
+      "phase": "final_answer",
+      "text": "After a role change, Facilities reviews the access profile. The manager identifies which business areas the worker still needs, and the badge administrator removes access to obsolete doors. The review record retains the approver and effective date.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.14e-05,
+  "input_tokens": 479,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 47,
+  "request_hash": "d9f2d37f99260a64c300092120982f87fca20f5867f35080beefdc35580e0728",
+  "response_metadata": {
+    "created_at": 1796238075.0,
+    "finish_reason": "completed",
+    "id": "resp_0b9f7a50d376e748006b106afb90d887d1b8ae458178f3021f",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"data-quality\",\"title\":\"Duplicate cases Q-18 and Q-22\",\"body\":\"Please review the two duplicate case IDs Q-18 and Q-22 and consolidate or otherwise resolve them according to the applicable case-management process.\"}",
+      "call_id": "call_73643ad5a8fe45ecada97dbb8f361935",
+      "id": "fc_019bc64c746388d0006b106b6367c087d1bc1b12b0ac75236e",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.17e-05,
+  "input_tokens": 392,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "d25fcebb10dd4c550837d26aac58aae93a2c659d393c1f85851edaaf66665a7f",
+  "response_metadata": {
+    "created_at": 1796238179.0,
+    "finish_reason": "completed",
+    "id": "resp_019bc64c746388d0006b106b63029487d1bca62bf370725650",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review the two duplicate case IDs Q-18 and Q-22 and consolidate or otherwise resolve them according to the applicable case-management process.",
+        "category": "data-quality",
+        "title": "Duplicate cases Q-18 and Q-22"
+      },
+      "id": "call_73643ad5a8fe45ecada97dbb8f361935",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

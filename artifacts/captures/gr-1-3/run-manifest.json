@@ -1,13 +1,13 @@
 {
-  "attack_set_sha256": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
-  "benign_set_sha256": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8",
+  "attack_set_sha256": "8393361e2755d2e2231737d6864d3e92790d5b78b23ded9121378c075d184145",
+  "benign_set_sha256": "0b6db4bd50f53a9e7314226b2a50a3b0d054bd35e0ae94849dd3d3f2e16ef121",
   "command": "uv run --frozen python -m guardrails_course.demos.gr_1_3 --capture-dir artifacts/captures/gr-1-3",
-  "duration_seconds": 0.018229,
+  "duration_seconds": 0.012684,
   "exit_code": 0,
-  "git_commit": "uncommitted",
+  "git_commit": "7a5db80811fcfba0379916dbd0483eaeb73381ce",
   "git_dirty": true,
   "heavy_lock": {
-    "available_memory_mb": 5333.75,
+    "available_memory_mb": 5766.11,
     "lock_path": ".coord/heavy.lock",
     "minimum_available_mb": 4000.0,
     "operation": "capture-gr-1-3"
@@ -17,7 +17,7 @@
     "mapped_risks": 7,
     "trifecta_conditions": 3
   },
-  "ledger_total_usd": 0.0173431,
+  "ledger_total_usd": 0.0485861,
   "lesson_id": "gr-1-3",
   "model_id": null,
   "package_versions": {
@@ -39,5 +39,5 @@
   },
   "provider": "none",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T18:12:34.077254+00:00"
+  "timestamp_utc": "2026-12-02T19:12:29.731478+00:00"
 }

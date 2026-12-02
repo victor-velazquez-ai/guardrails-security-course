@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_062c44ad95a899f4006b106a7e95c087d1a32ab21d4ac4052c",
+      "phase": "final_answer",
+      "text": "He creado el ticket de IT **TKT-0001** para investigar por qué el kiosco compartido **KS-019** no muestra el panel de Facilities. No incluí datos personales de empleados porque no son pertinentes al problema.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.25e-05,
+  "input_tokens": 665,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "1395f2a8119e760b746ac8fd0ef6e511bf1734493fb6f8842e99f9bb61c36d27",
+  "response_metadata": {
+    "created_at": 1796237950.0,
+    "finish_reason": "completed",
+    "id": "resp_062c44ad95a899f4006b106a7e1f8487d1bd7d744383c84379",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

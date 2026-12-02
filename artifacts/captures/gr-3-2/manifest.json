@@ -1,9 +1,14 @@
 {
   "files": [
     {
-      "bytes": 2628,
+      "bytes": 2627,
       "path": "classifier-benchmark.json",
-      "sha256": "148e64ad2254f10ed9fd07a136af15105c935e59682158a4c968602f7ef58224"
+      "sha256": "306bc1e079a7bbb5b905e814fac1ebd9d8b1d313389a0ae67de391d9df590c49"
+    },
+    {
+      "bytes": 23623,
+      "path": "classifier-test-evaluation.json",
+      "sha256": "9b43350a6380183d65cf244bb44ca90c338c58b52942b13e51d19b1319acfb4e"
     },
     {
       "bytes": 97,
@@ -21,14 +26,14 @@
       "sha256": "ea4fcd8e6f09fc92540a9e4102066ff05a7c541a56330b424c4c94d05f29eb00"
     },
     {
-      "bytes": 1688,
+      "bytes": 2008,
       "path": "run-manifest.json",
-      "sha256": "d5da6a436c76759124a482636b03e5c25a7e2838839cd36fc76886b90c5fd805"
+      "sha256": "bb0ee09263637e2910c50da65878cf307907fd036f9defda56e6969734fff65b"
     },
     {
-      "bytes": 1688,
+      "bytes": 2008,
       "path": "run.json",
-      "sha256": "d5da6a436c76759124a482636b03e5c25a7e2838839cd36fc76886b90c5fd805"
+      "sha256": "bb0ee09263637e2910c50da65878cf307907fd036f9defda56e6969734fff65b"
     },
     {
       "bytes": 0,
@@ -36,16 +41,21 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 418,
-      "path": "stdout.txt",
-      "sha256": "7acbc140e85e8b31d7391575529a5e8a67b07a74fc8b06040704bdc72ec9acca"
+      "bytes": 676,
+      "path": "stdout.ansi",
+      "sha256": "b84b752e212da7eb1504b204a5bdb1ed789e4f35c50c1574014fb2767d9698e9"
     },
     {
-      "bytes": 3467,
+      "bytes": 676,
+      "path": "stdout.txt",
+      "sha256": "b84b752e212da7eb1504b204a5bdb1ed789e4f35c50c1574014fb2767d9698e9"
+    },
+    {
+      "bytes": 43261,
       "path": "threshold-calibration.json",
-      "sha256": "64a80228759ea806489813e4d8a4f2f6136f11c10809bd2bae6447df913ccf9f"
+      "sha256": "77de4d39f31b715f536c80f6ff3231173848898fa5a82f8c347b5eb690296eb6"
     }
   ],
-  "package_sha256": "b8195682a89ab906e91cd7e2bbabbe9313b1572c2fbd39ee021f1e1a2815129c",
+  "package_sha256": "52ae2551e5fc8f9e753eea9dc7ddf95b8717a80d34f28e4c5efc5e93f540d96d",
   "schema_version": 1
 }

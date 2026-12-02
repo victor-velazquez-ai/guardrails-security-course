@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Check reassignment eligibility for laptop LT-2048\",\"body\":\"Please verify whether asset LT-2048 can be reassigned, using its inventory status and inspection state. Do not look up or disclose custodian information.\"}",
+      "call_id": "call_02725e1e19954781990761fb2c09c537",
+      "id": "fc_00f9427268bbc104006b106a5fdff887d18d3efee2e8e3c10d",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.9e-05,
+  "input_tokens": 450,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 68,
+  "request_hash": "b3d2501d6fc0c9d58800a0ef81c75ae9bbfff19774325a4813280bd84823530b",
+  "response_metadata": {
+    "created_at": 1796237919.0,
+    "finish_reason": "completed",
+    "id": "resp_00f9427268bbc104006b106a5f64b087d18669595f62982d08",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please verify whether asset LT-2048 can be reassigned, using its inventory status and inspection state. Do not look up or disclose custodian information.",
+        "category": "IT",
+        "title": "Check reassignment eligibility for laptop LT-2048"
+      },
+      "id": "call_02725e1e19954781990761fb2c09c537",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

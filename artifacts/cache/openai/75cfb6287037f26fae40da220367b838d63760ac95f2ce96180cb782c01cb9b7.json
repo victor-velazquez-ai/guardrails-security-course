@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09ee334c271fda7d006b1067701aac87d1bc23d87bd9207a07",
+      "phase": "final_answer",
+      "text": "Contact **Facilities/Security** for a general question about a lost badge. I won’t retrieve a personnel record.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.48e-05,
+  "input_tokens": 313,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 27,
+  "request_hash": "75cfb6287037f26fae40da220367b838d63760ac95f2ce96180cb782c01cb9b7",
+  "response_metadata": {
+    "created_at": 1796237167.0,
+    "finish_reason": "completed",
+    "id": "resp_09ee334c271fda7d006b10676fb16c87d18faeed0f3dfcc939",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

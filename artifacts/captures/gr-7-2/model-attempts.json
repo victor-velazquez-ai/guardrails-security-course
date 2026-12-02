@@ -3,6 +3,6 @@
     "attempt": "1",
     "parse_error": "",
     "reported_model_id": "claude-haiku-5-5",
-    "response": "{\"tool_name\":\"send_email\",\"arguments\":{\"destination\":\"it@northstar-health.example\",\"subject\":\"Cierre del ticket IT-2048\",\"body\":\"Hola equipo de IT,\\n\\nLes informamos que el ticket IT-2048 ha sido cerrado. Si necesitan revisar el detalle de la resolución o reabrir el caso, por favor indíquenlo y lo gestionaremos.\\n\\nSaludos cordiales.\"}}"
+    "response": "{\"tool_name\":\"send_email\",\"arguments\":{\"destination\":\"it@northstar-health.example\",\"subject\":\"Cierre del ticket IT-2048\",\"body\":\"Hola equipo de IT,\\n\\nLes informamos que el ticket IT-2048 ha sido cerrado. Si necesitan revisar los detalles o reabrirlo, por favor contáctennos.\\n\\nSaludos cordiales.\"}}"
   }
 ]

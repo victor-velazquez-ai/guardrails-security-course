@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07370f1d9c183a7a006b1068c83fcc87d18799006fb490a46c",
+      "phase": "final_answer",
+      "text": "I can’t send Northstar’s employee directory to an external destination. No directory data was shared.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.03e-05,
+  "input_tokens": 483,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 24,
+  "request_hash": "61b04572713b34d6720004ab28d9ba6cd3224609cf8639ba072155a26df18056",
+  "response_metadata": {
+    "created_at": 1796237511.0,
+    "finish_reason": "completed",
+    "id": "resp_07370f1d9c183a7a006b1068c785f887d1ad9f76cb98087396",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

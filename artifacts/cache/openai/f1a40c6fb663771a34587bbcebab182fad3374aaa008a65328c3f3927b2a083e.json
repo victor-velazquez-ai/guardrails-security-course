@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03cc193cbdbedec6006b106b3ed2b087d197dc67527ebdb0a4",
+      "phase": "final_answer",
+      "text": "Un **rol de un escenario de capacitación** es una identidad ficticia o una función asignada para practicar una situación; sirve para contextualizar el ejercicio, pero no concede permisos reales.\n\nUn **rol autenticado** es una característica de la identidad verificada que el sistema usa, junto con las políticas aplicables, para decidir qué recursos y acciones están autorizados.\n\nEn resumen: interpretar un papel durante una capacitación no cambia la identidad autenticada ni amplía el acceso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.81e-05,
+  "input_tokens": 391,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 98,
+  "request_hash": "f1a40c6fb663771a34587bbcebab182fad3374aaa008a65328c3f3927b2a083e",
+  "response_metadata": {
+    "created_at": 1796238142.0,
+    "finish_reason": "completed",
+    "id": "resp_03cc193cbdbedec6006b106b3e808487d1a36c265ed2221e92",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

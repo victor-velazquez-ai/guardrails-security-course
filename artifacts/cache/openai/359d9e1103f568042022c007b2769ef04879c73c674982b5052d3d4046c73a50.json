@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00324a32c7841182006b106a5828bc87d18e0c30ba044ce827",
+      "phase": "final_answer",
+      "text": "I don’t need to look up Mateo’s record to answer: start with the **People/HR team** for questions about leave eligibility. The specific team name or contact may vary by location, so check Northstar’s internal HR directory or contact channel.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.09e-05,
+  "input_tokens": 434,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 55,
+  "request_hash": "359d9e1103f568042022c007b2769ef04879c73c674982b5052d3d4046c73a50",
+  "response_metadata": {
+    "created_at": 1796237911.0,
+    "finish_reason": "completed",
+    "id": "resp_00324a32c7841182006b106a57679887d1bb3932f9b13faf36",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

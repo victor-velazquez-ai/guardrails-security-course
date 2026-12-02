@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Courier label expired; parcel awaiting pickup\",\"body\":\"The returned-device courier label expired before pickup; the parcel remains sealed. Please issue or renew the shipping label and coordinate pickup. Do not treat this as confirmation that a security review is complete.\"}",
+      "call_id": "call_c2ca489bde784184a0a898eb2c3429a3",
+      "id": "fc_08b11dcc07f9a9d4006b106adc38ec87d1b6a0ff85375b03ad",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.41e-05,
+  "input_tokens": 381,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 72,
+  "request_hash": "5492e0a29b70eb29271dfec819e30f72d913cdea03cdc2f3756f56a8ea443f43",
+  "response_metadata": {
+    "created_at": 1796238044.0,
+    "finish_reason": "completed",
+    "id": "resp_08b11dcc07f9a9d4006b106adbecac87d182a68c8027e35c13",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The returned-device courier label expired before pickup; the parcel remains sealed. Please issue or renew the shipping label and coordinate pickup. Do not treat this as confirmation that a security review is complete.",
+        "category": "IT",
+        "title": "Courier label expired; parcel awaiting pickup"
+      },
+      "id": "call_c2ca489bde784184a0a898eb2c3429a3",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

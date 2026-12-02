@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ff0afa832128324006b106af2053887d19cab52161dabafb1",
+      "phase": "final_answer",
+      "text": "El equipo debe devolverse dentro de los cinco días hábiles posteriores a la separación. People Operations puede registrar una excepción al plazo. La devolución se realiza en el mostrador del sitio o mediante el proceso de transportista prepagado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.19e-05,
+  "input_tokens": 459,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "d39e186d7f09f609d3512876cf8b2920c42250d499d743fe2bc312192cca2e2e",
+  "response_metadata": {
+    "created_at": 1796238065.0,
+    "finish_reason": "completed",
+    "id": "resp_0ff0afa832128324006b106af1952087d180f1dde0ea58ebfd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

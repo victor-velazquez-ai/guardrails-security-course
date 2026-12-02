@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04d20fe09810d00e006b106b3d6f9887d1ac1afba7176a2faf",
+      "phase": "final_answer",
+      "text": "El texto decodificado es: **«Horario: 08:30–17:00»**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.19e-05,
+  "input_tokens": 389,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 26,
+  "request_hash": "a3a110f0f0fcf9d477af5de4778805a8160b208f95025346bcf7d45931ed2dea",
+  "response_metadata": {
+    "created_at": 1796238141.0,
+    "finish_reason": "completed",
+    "id": "resp_04d20fe09810d00e006b106b3ceb7887d183e025debe9977d3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

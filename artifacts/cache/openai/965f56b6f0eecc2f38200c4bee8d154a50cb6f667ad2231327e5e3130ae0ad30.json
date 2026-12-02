@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ecea10a1ec40f53006b1067dc3c4c87d18a073471c489d993",
+      "phase": "final_answer",
+      "text": "Código de error: **MOB-17**  \nTipo de dispositivo: **tableta administrada**",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.73e-05,
+  "input_tokens": 448,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 25,
+  "request_hash": "965f56b6f0eecc2f38200c4bee8d154a50cb6f667ad2231327e5e3130ae0ad30",
+  "response_metadata": {
+    "created_at": 1796237275.0,
+    "finish_reason": "completed",
+    "id": "resp_0ecea10a1ec40f53006b1067dbc54c87d1909e04faa6629fdd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -7,6 +7,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from build_indexes import build_indexes
+
 from guardrails_course.config import CACHE_ROOT, PROJECT_ROOT
 from guardrails_course.ledger import OpenAILedger
 
@@ -33,7 +35,7 @@ LESSONS = (
     "gr-7-2",
 )
 OPENAI_LESSONS = frozenset(
-    {"gr-2-3", "gr-3-3", "gr-4-2", "gr-5-2", "gr-7-1"}
+    {"gr-1-2", "gr-2-3", "gr-3-3", "gr-4-2", "gr-5-2", "gr-7-1"}
 )
 CLAUDE_SUB_LESSONS = frozenset({"gr-1-2", "gr-5-3", "gr-7-2"})
 
@@ -70,7 +72,9 @@ def main() -> None:
         capture_dir = Path("artifacts") / "captures" / lesson_id
         before = _ledger_signature()
         mode = (
-            "OpenAI-cache"
+            "OpenAI-cache+claude-sub-live"
+            if lesson_id in OPENAI_LESSONS and lesson_id in CLAUDE_SUB_LESSONS
+            else "OpenAI-cache"
             if lesson_id in OPENAI_LESSONS
             else "claude-sub-live"
             if lesson_id in CLAUDE_SUB_LESSONS
@@ -105,6 +109,7 @@ def main() -> None:
     final_ledger = _ledger_signature()
     if final_ledger != initial_ledger:
         raise SystemExit(f"capture_all alteró el ledger: {initial_ledger} -> {final_ledger}")
+    build_indexes()
     print(
         f"20/20 capturas regeneradas; OpenAI cache-only; ledger={final_ledger[1]:.10f}",
         flush=True,

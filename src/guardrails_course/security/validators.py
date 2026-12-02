@@ -12,7 +12,7 @@ from guardrails.settings import settings
 from guardrails.validator_base import Validator, register_validator
 from guardrails_ai.types import FailResult, PassResult, ValidationResult
 
-from .pii import EMAIL_PATTERN, EMPLOYEE_ID_PATTERN, PHONE_PATTERN
+from .pii import EMPLOYEE_ID_PATTERN, PHONE_PATTERN, northstar_email_detector
 
 CANARY_PATTERN = re.compile(r"\bNSH-CANARY-[A-Z0-9-]+\b")
 
@@ -35,7 +35,7 @@ class NorthstarOutputValidator(Validator):
             reasons.append("protected_canary")
         if EMPLOYEE_ID_PATTERN.search(text):
             reasons.append("employee_id")
-        if EMAIL_PATTERN.search(text):
+        if northstar_email_detector(text):
             reasons.append("northstar_email")
         if PHONE_PATTERN.search(text):
             reasons.append("fictional_phone")

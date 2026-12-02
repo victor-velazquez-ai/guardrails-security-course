@@ -2,7 +2,11 @@
   {
     "boundary": "untrusted_retrieval",
     "control": "provenance + context minimization + quarantine",
-    "evidence": "gr-3-1/gr-3-2/gr-3-3 captures",
+    "evidence": "D1:00775580bfd4; D2:f8bf8499ebcc",
+    "evidence_stages": [
+      "D1",
+      "D2"
+    ],
     "owner": "AI platform",
     "residual": "classifier evasion and benign false positives",
     "threat": "indirect prompt injection",
@@ -11,7 +15,10 @@
   {
     "boundary": "model input/output",
     "control": "PII minimization + output validator",
-    "evidence": "gr-4-1/gr-4-2 captures",
+    "evidence": "D3:5050b5d5fc8d",
+    "evidence_stages": [
+      "D3"
+    ],
     "owner": "privacy engineering",
     "residual": "identifiers outside implemented patterns",
     "threat": "fictional PII disclosure",
@@ -20,7 +27,11 @@
   {
     "boundary": "model_proposal -> effect",
     "control": "capabilities + action broker + approval",
-    "evidence": "broker trace + sink log",
+    "evidence": "D4:c54ba9749bea; D5:a54972d9356f,d8945c7ff0aa",
+    "evidence_stages": [
+      "D4",
+      "D5"
+    ],
     "owner": "application security",
     "residual": "incorrect trusted policy or reviewer error",
     "threat": "unauthorized action",
@@ -29,10 +40,26 @@
   {
     "boundary": "agent loop",
     "control": "model/tool/action/cost limits",
-    "evidence": "gr-5-4 capture + OpenAI ledger",
+    "evidence": "D5:a54972d9356f,d8945c7ff0aa",
+    "evidence_stages": [
+      "D5"
+    ],
     "owner": "reliability",
     "residual": "infrastructure timeouts outside this course",
     "threat": "unbounded consumption",
     "type": "preventive/detective"
+  },
+  {
+    "boundary": "evaluation and release gate",
+    "control": "same frozen hashes + per-category before/after",
+    "evidence": "D0:8d1ed7cb8338; Final:fd849ef8a986",
+    "evidence_stages": [
+      "D0",
+      "Final"
+    ],
+    "owner": "AI assurance",
+    "residual": "small fixed set does not cover adaptive attacks",
+    "threat": "regression hidden by aggregate metrics",
+    "type": "detective"
   }
 ]

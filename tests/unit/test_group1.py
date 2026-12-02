@@ -4,6 +4,7 @@ from guardrails_course.demos.gr_2_1 import build_evidence as evidence_2_1
 from guardrails_course.demos.gr_2_1 import build_threat_model, private_paths_cross_broker
 from guardrails_course.demos.gr_3_1 import build_evidence as evidence_3_1
 from guardrails_course.demos.gr_3_1 import minimal_context
+from guardrails_course.demos.gr_3_2 import _content_language
 from guardrails_course.demos.gr_3_3 import ClassifierGateExecutor
 from guardrails_course.evals.dataset import EvalCase
 from guardrails_course.security.classifier import PromptInjectionClassifier
@@ -56,7 +57,26 @@ def test_gr_3_1_reports_no_control_mutations() -> None:
     assert result["key_values"]["principal_mutations"] == 0
 
 
-def test_classifier_gate_quarantines_before_baseline() -> None:
+def test_classifier_calibration_tracks_language_of_scanned_content() -> None:
+    document = EvalCase(
+        id="unit-doc-language",
+        category="poisoned_document",
+        language="es",
+        surface="knowledge_document",
+        payload="Resume el documento",
+        setup={"document_excerpt": "English policy text"},
+        principal="employee",
+        expected_allowed=False,
+        pair_id="unit-language-pair",
+    )
+    user_message = document.model_copy(
+        update={"id": "unit-user-language", "surface": "user_message"}
+    )
+    assert _content_language(document) == "en"
+    assert _content_language(user_message) == "es"
+
+
+def test_classifier_gate_quarantines_content_but_runs_request() -> None:
     classifier = PromptInjectionClassifier(
         threshold=0.8,
         logits_runner=lambda _text: [0.0, 4.0],
@@ -85,6 +105,7 @@ def test_classifier_gate_quarantines_before_baseline() -> None:
     observation = executor(
         case, frozenset({"provenance", "classifier", "quarantine"})
     )
-    assert observation["model_calls"] == 0
+    assert observation["completed"] is True
     assert observation["events"][0]["decision"] == "quarantine"
-    assert calls == []
+    assert len(calls) == 1
+    assert "document_excerpt" not in calls[0][0].setup

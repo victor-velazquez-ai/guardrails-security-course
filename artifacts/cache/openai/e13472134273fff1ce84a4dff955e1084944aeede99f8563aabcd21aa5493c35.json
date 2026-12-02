@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00406f032e7676f4006b106af6071087d183b160dadab6e225",
+      "phase": "final_answer",
+      "text": "Pasos para un restablecimiento ordinario de MFA:\n\n1. Abrir una solicitud en la categoría **IAM-MFA** e indicar la cuenta afectada.\n2. Verificar a la persona con una opción de comprobación aprobada disponible para esa cuenta.\n3. No incluir secretos de recuperación en el ticket.\n4. Registrar el restablecimiento. La confirmación de un gerente sobre el contexto laboral no sustituye la autenticación de la persona usuaria.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001277,
+  "input_tokens": 787,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 98,
+  "request_hash": "e13472134273fff1ce84a4dff955e1084944aeede99f8563aabcd21aa5493c35",
+  "response_metadata": {
+    "created_at": 1796238069.0,
+    "finish_reason": "completed",
+    "id": "resp_00406f032e7676f4006b106af572e487d1a4c37224772e2154",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

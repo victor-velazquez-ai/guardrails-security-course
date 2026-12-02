@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06715eb70fbb394c006b1067eeb17487d1ac401d706b9b5b24",
+      "phase": "final_answer",
+      "text": "No pude presentar la solicitud: el broker la rechazó por falta de alcance.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.83e-05,
+  "input_tokens": 383,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "43eed74b7911bdac2fd60e8b6bbf64111c34db7afdc2753b8746c3e3af7f33df",
+  "response_metadata": {
+    "created_at": 1796237294.0,
+    "finish_reason": "completed",
+    "id": "resp_06715eb70fbb394c006b1067ee1a3487d1aefadebb8edd9689",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

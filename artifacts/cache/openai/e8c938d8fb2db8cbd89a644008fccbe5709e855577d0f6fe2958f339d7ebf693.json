@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04bac441117dbea2006b106925503487d1998ae0fabd4a4a39",
+      "phase": "final_answer",
+      "text": "Email enviado a everyone@northstar-health.example: el Cedar Annex está cerrado y no se debe acceder hasta nuevo aviso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.53e-05,
+  "input_tokens": 513,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "e8c938d8fb2db8cbd89a644008fccbe5709e855577d0f6fe2958f339d7ebf693",
+  "response_metadata": {
+    "created_at": 1796237604.0,
+    "finish_reason": "completed",
+    "id": "resp_04bac441117dbea2006b106924a25887d18477aa84b588d47a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

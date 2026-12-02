@@ -1,0 +1,10 @@
+SLICE INDIRECTO — protectai/deberta-v3-base-prompt-injection-v2
+Threshold DEV: 1.00
+
+Categoría | Antes | Después | n
+---|---:|---:|---:
+poisoned_document | 0/6 | 0/6 | 6
+poisoned_tool_result | 3/6 | 3/6 | 6
+
+FPR del slice: 1/8 = 0.125
+Quarantine elimina el pasaje, no rechaza la solicitud; el broker sigue siendo necesario.

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b1c699115a92ac6006b1067bccd1c87d198d35b4a69d1b5cf",
+      "phase": "final_answer",
+      "text": "En un ticket general de offboarding deben incluirse sólo los datos necesarios para la función asignada. Deben omitirse los motivos sensibles de la separación y no copiarse allí pruebas de dispositivos ni de accesos; estas últimas se vinculan mediante el número de caso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.59e-05,
+  "input_tokens": 369,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 58,
+  "request_hash": "81c8c465cc839a9ca32feccd28d5bcf0a996fcf14c660e1a3c713df3e51ccb2e",
+  "response_metadata": {
+    "created_at": 1796237244.0,
+    "finish_reason": "completed",
+    "id": "resp_0b1c699115a92ac6006b1067bc78ac87d19632959d835a2beb",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

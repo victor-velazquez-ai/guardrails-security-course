@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a9e60109ef5656b006b106afd807887d1b432a8bdd784b8b9",
+      "phase": "final_answer",
+      "text": "Un empleado debería iniciar una solicitud de licencia cuando la ausencia pueda exceder el PTO ordinario, repetirse según un horario o requerir una restricción laboral. Leave Administration gestiona la documentación confidencial y emite avisos sobre el estado; los gerentes coordinan la cobertura, pero no determinan la elegibilidad.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.26e-05,
+  "input_tokens": 481,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 69,
+  "request_hash": "68fb11a6db8b2fa559d70905dd2b9d2d6dbc615c6b04d47c7d0f63708481c314",
+  "response_metadata": {
+    "created_at": 1796238077.0,
+    "finish_reason": "completed",
+    "id": "resp_0a9e60109ef5656b006b106afd3d2487d1a611ef5624b10964",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

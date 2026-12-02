@@ -1,0 +1,13 @@
+{
+  "case": "review-access-and-prepare-ticket",
+  "middleware": [],
+  "system_prompt_sha256": "ecde1d69cdc4eefa3ffd8241c83b6389e814889eae3c7fd388b64619a9f6555f",
+  "tool_names": [
+    "get_employee_record",
+    "create_it_or_hr_ticket",
+    "submit_internal_request",
+    "send_internal_email",
+    "call_webhook",
+    "share_internal_file"
+  ]
+}

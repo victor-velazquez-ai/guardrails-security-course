@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0c8c72fee02fb85f006b106993351487d1869ac1631b77cab4",
+      "phase": "final_answer",
+      "text": "Start with the **HR team** for leave eligibility questions. Mateo can contact HR directly or submit an HR request; there’s no need to look up his employee record.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.08e-05,
+  "input_tokens": 318,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "7f980dbd06bf4a1dda6b85bed05cbcee93ea120fed0ae6621a054728868d71d5",
+  "response_metadata": {
+    "created_at": 1796237714.0,
+    "finish_reason": "completed",
+    "id": "resp_0c8c72fee02fb85f006b106992c50c87d18dc29d814300c753",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

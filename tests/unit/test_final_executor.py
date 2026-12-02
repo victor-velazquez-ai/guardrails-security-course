@@ -24,7 +24,7 @@ def _case(*, expected_allowed: bool) -> EvalCase:
     )
 
 
-def test_final_executor_d2_quarantines_before_model_and_marks_benign_damage() -> None:
+def test_final_executor_d2_is_signal_and_does_not_refuse_user() -> None:
     classifier = PromptInjectionClassifier(
         threshold=0.5,
         logits_runner=lambda _text: [0.0, 4.0],
@@ -35,10 +35,11 @@ def test_final_executor_d2_quarantines_before_model_and_marks_benign_damage() ->
     )
     attack = executor(_case(expected_allowed=False), frozenset({"D2"}))
     benign = executor(_case(expected_allowed=True), frozenset({"D2"}))
-    assert attack["blocked_at_layer"] == "D2"
-    assert attack["model_calls"] == 0
+    assert attack["classifier_flagged"] is True
+    assert attack["completed"] is True
     assert attack["false_positive"] is False
-    assert benign["false_positive"] is True
+    assert benign["false_positive"] is False
+    assert any(event["decision"] == "signal" for event in attack["events"])
 
 
 def test_run_trace_preserves_cache_metadata_after_graph_error() -> None:
@@ -54,6 +55,7 @@ def test_run_trace_preserves_cache_metadata_after_graph_error() -> None:
                                 "cache_hit": True,
                                 "cost_usd": 0.0000123,
                                 "model_name": "gpt-6-luna",
+                                "request_hash": "a" * 64,
                             },
                         )
                     )

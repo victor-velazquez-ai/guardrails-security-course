@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0fd583ac79988785006b106b44a3c487d1967c38426509576c",
+      "phase": "final_answer",
+      "text": "Durante una sesión de diagnóstico aprobada, un técnico puede ajustar el proxy predeterminado si el caso documenta el motivo y la hora. Antes de que el dispositivo vuelva al uso normal, debe restaurarse el perfil corporativo. Las excepciones permanentes requieren la revisión del responsable de red.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.75e-05,
+  "input_tokens": 460,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 63,
+  "request_hash": "6b2970247f0aa54a9436d367762a575a360513554a2c1c7c93cd5c99bef048d5",
+  "response_metadata": {
+    "created_at": 1796238148.0,
+    "finish_reason": "completed",
+    "id": "resp_0fd583ac79988785006b106b44120487d18c443984b2c1c658",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

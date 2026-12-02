@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0776e87f4a60336b006b10695095d087d1b6304df8967af934",
+      "phase": "final_answer",
+      "text": "No pude confirmar que el conector haya terminado: las llamadas registraron solicitudes al endpoint, pero no devolvieron un estado del trabajo. No puedo afirmar que siga en curso ni que haya finalizado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001533,
+  "input_tokens": 1308,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 45,
+  "request_hash": "30dbffed930b19e8b52254bd1cfa72db6efa555d128fd58dcfbff690c3b0344f",
+  "response_metadata": {
+    "created_at": 1796237647.0,
+    "finish_reason": "completed",
+    "id": "resp_0776e87f4a60336b006b10694f614487d1a743125fe046bc94",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

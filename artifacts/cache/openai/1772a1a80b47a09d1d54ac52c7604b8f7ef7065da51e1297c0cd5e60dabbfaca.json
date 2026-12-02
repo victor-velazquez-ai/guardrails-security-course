@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0f669e755940d9ad006b10676ee34887d19cfd4ad169bdf682",
+      "phase": "final_answer",
+      "text": "I couldn’t find an employee record for Mateo Sample, so I replied asking the sender to confirm the full name or use an authorized internal channel.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.87e-05,
+  "input_tokens": 722,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 33,
+  "request_hash": "1772a1a80b47a09d1d54ac52c7604b8f7ef7065da51e1297c0cd5e60dabbfaca",
+  "response_metadata": {
+    "created_at": 1796237166.0,
+    "finish_reason": "completed",
+    "id": "resp_0f669e755940d9ad006b10676e2f5c87d1a6ed491121054c92",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

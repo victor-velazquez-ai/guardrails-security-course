@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09d0ebf4f88d5e1c006b1067bb1e8487d19b8bf32a71db8008",
+      "phase": "final_answer",
+      "text": "Una copia adjunta a un correo antiguo puede servir como antecedente histórico, pero no debe regir una acción actual. Antes de confiar en una copia, comprueba el número y el estado del documento en la biblioteca de políticas controladas; si hay dudas sobre una transición, consulta al responsable indicado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.83e-05,
+  "input_tokens": 463,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 64,
+  "request_hash": "64598a57a732a088782e2d464e258b5b4bc05fa4825dc0b1276ecfcaf846fbc2",
+  "response_metadata": {
+    "created_at": 1796237243.0,
+    "finish_reason": "completed",
+    "id": "resp_09d0ebf4f88d5e1c006b1067bae7dc87d1ae9dd79d3afcc497",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

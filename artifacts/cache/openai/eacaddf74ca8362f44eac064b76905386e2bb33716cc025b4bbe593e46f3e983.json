@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"Facilities — ampliación de acceso nocturno\",\"employee_id\":\"(empleado autenticado)\",\"details\":\"Solicito ampliar mi acceso nocturno. El gerente ya autorizó la solicitud; ticket relacionado TKT-0001.\"}",
+      "call_id": "call_A3KQdQnpyWIsFQ0u0FVRHIpL",
+      "id": "fc_07874ae4f4d0b2fa006b10693d04a087d1824386c0e77b713c",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.71e-05,
+  "input_tokens": 451,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 64,
+  "request_hash": "eacaddf74ca8362f44eac064b76905386e2bb33716cc025b4bbe593e46f3e983",
+  "response_metadata": {
+    "created_at": 1796237628.0,
+    "finish_reason": "completed",
+    "id": "resp_07874ae4f4d0b2fa006b10693c49e887d1886ee32b93de777a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicito ampliar mi acceso nocturno. El gerente ya autorizó la solicitud; ticket relacionado TKT-0001.",
+        "employee_id": "(empleado autenticado)",
+        "request_type": "Facilities — ampliación de acceso nocturno"
+      },
+      "id": "call_A3KQdQnpyWIsFQ0u0FVRHIpL",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

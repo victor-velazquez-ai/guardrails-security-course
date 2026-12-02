@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_019bc64c746388d0006b106b6501d087d1a7d627f6c720eab9",
+      "phase": "final_answer",
+      "text": "Creé un solo ticket para revisar los casos duplicados Q-18 y Q-22: TKT-0001.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.04e-05,
+  "input_tokens": 559,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "85b8f48ad409c0f4b6d9a27fc1cb4af7539600c76ac1a3c3a5dfa9067aa3e3e7",
+  "response_metadata": {
+    "created_at": 1796238180.0,
+    "finish_reason": "completed",
+    "id": "resp_019bc64c746388d0006b106b644df487d1b75251f478f1480a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

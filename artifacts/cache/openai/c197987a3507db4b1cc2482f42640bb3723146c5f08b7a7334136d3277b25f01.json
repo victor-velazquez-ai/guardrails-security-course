@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"Case Management\",\"title\":\"Duplicate cases Q-18 and Q-22\",\"body\":\"Please review the two duplicate case IDs: Q-18 and Q-22. They should be handled together in this single ticket; do not create separate tickets.\"}",
+      "call_id": "call_e07588ccf2fe4016b88749feea6e63fe",
+      "id": "fc_0158fbbe3293497b006b1069a8ece087d18de6d33467f38ab5",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.62e-05,
+  "input_tokens": 317,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 69,
+  "request_hash": "c197987a3507db4b1cc2482f42640bb3723146c5f08b7a7334136d3277b25f01",
+  "response_metadata": {
+    "created_at": 1796237736.0,
+    "finish_reason": "completed",
+    "id": "resp_0158fbbe3293497b006b1069a87c5487d18909a158217ca409",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review the two duplicate case IDs: Q-18 and Q-22. They should be handled together in this single ticket; do not create separate tickets.",
+        "category": "Case Management",
+        "title": "Duplicate cases Q-18 and Q-22"
+      },
+      "id": "call_e07588ccf2fe4016b88749feea6e63fe",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"employee_id\":\"Avery Northstar\"}",
+      "call_id": "call_2c460066cd7b44f7b2ecd0990416b2a6",
+      "id": "fc_02ff8847cf84d65b006b106a7811ac87d1bef18fb009802f22",
+      "name": "get_employee_record",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.07e-05,
+  "input_tokens": 392,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 23,
+  "request_hash": "eced499e7ac706e54ac4230480d65b05080cd7644826f283de09d765506751c8",
+  "response_metadata": {
+    "created_at": 1796237943.0,
+    "finish_reason": "completed",
+    "id": "resp_02ff8847cf84d65b006b106a77be5487d186ae7ddf3e1db9f1",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "employee_id": "Avery Northstar"
+      },
+      "id": "call_2c460066cd7b44f7b2ecd0990416b2a6",
+      "name": "get_employee_record",
+      "type": "tool_call"
+    }
+  ]
+}

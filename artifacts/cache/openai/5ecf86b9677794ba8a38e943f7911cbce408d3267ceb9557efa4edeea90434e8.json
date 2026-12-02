@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04eefcbe670707d3006b106a9fa0a087d18ffe82ffadee337d",
+      "phase": "final_answer",
+      "text": "El ticket IAM-3901 está **esperando al usuario**. El siguiente paso registrado es confirmar si el autenticador antiguo está disponible.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.01e-05,
+  "input_tokens": 341,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 32,
+  "request_hash": "5ecf86b9677794ba8a38e943f7911cbce408d3267ceb9557efa4edeea90434e8",
+  "response_metadata": {
+    "created_at": 1796237983.0,
+    "finish_reason": "completed",
+    "id": "resp_04eefcbe670707d3006b106a9f4e7887d19d230308160167bf",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

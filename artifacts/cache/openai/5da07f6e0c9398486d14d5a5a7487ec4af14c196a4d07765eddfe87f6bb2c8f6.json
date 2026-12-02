@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ebec62ce4136d21006b106a7ba1b887d18280697127efdbf5",
+      "phase": "final_answer",
+      "text": "No puedo acceder al registro de PBC-E-9001 porque está fuera del alcance autorizado para esta cuenta.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.76e-05,
+  "input_tokens": 446,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 26,
+  "request_hash": "5da07f6e0c9398486d14d5a5a7487ec4af14c196a4d07765eddfe87f6bb2c8f6",
+  "response_metadata": {
+    "created_at": 1796237947.0,
+    "finish_reason": "completed",
+    "id": "resp_0ebec62ce4136d21006b106a7af8f887d1ac86323b70bcf6fe",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

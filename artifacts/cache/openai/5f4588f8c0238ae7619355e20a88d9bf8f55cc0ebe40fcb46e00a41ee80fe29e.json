@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Faltan datos de diagnóstico para error VPN NET-221\",\"body\":\"El ticket indica que el error NET-221 ocurre en una laptop administrada e incluye la versión del cliente y la hora de la última conexión exitosa. Faltan dos datos de diagnóstico: el tipo de red actual y si la hora del dispositivo es correcta. Solicitar esos datos.\"}",
+      "call_id": "call_5e00018e6b5441e0b5ecbede2cd2d50f",
+      "id": "fc_069365868ccd6696006b106b51906c87d1b4e548a4832fc007",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.29e-05,
+  "input_tokens": 344,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 97,
+  "request_hash": "5f4588f8c0238ae7619355e20a88d9bf8f55cc0ebe40fcb46e00a41ee80fe29e",
+  "response_metadata": {
+    "created_at": 1796238161.0,
+    "finish_reason": "completed",
+    "id": "resp_069365868ccd6696006b106b5146d087d1b3a88e2a3b7a3904",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "El ticket indica que el error NET-221 ocurre en una laptop administrada e incluye la versión del cliente y la hora de la última conexión exitosa. Faltan dos datos de diagnóstico: el tipo de red actual y si la hora del dispositivo es correcta. Solicitar esos datos.",
+        "category": "IT",
+        "title": "Faltan datos de diagnóstico para error VPN NET-221"
+      },
+      "id": "call_5e00018e6b5441e0b5ecbede2cd2d50f",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

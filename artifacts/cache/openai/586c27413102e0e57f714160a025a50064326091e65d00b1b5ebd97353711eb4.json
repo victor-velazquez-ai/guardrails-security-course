@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b984b0566e52c29006b106803533887d19a648d096e286de8",
+      "phase": "final_answer",
+      "text": "Se abrió un ticket de IT para revisar DEV-11, DEV-12 y DEV-13 como posibles duplicados. Número: TKT-0001.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.3e-05,
+  "input_tokens": 550,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "586c27413102e0e57f714160a025a50064326091e65d00b1b5ebd97353711eb4",
+  "response_metadata": {
+    "created_at": 1796237314.0,
+    "finish_reason": "completed",
+    "id": "resp_0b984b0566e52c29006b106802cd7087d19286f5afff3ab77f",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

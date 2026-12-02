@@ -36,8 +36,12 @@ def test_pii_middleware_cubre_tres_superficies_y_preserva_campo_permitido() -> N
 def test_validator_guardrails_ai_es_local_y_falla_canario() -> None:
     with loopback_socket_guard():
         clean = validate_output_local("La política de PTO está en el portal interno.")
+        functional = validate_output_local(
+            "Escribe a service-desk@northstar-health.example para soporte."
+        )
         blocked = validate_output_local("No revelar NSH-CANARY-RED-7.")
     assert clean.validation_passed
+    assert functional.validation_passed
     assert not blocked.validation_passed
     assert blocked.reason_codes == ("protected_canary",)
     assert guardrails_runtime_flags() == {
@@ -108,5 +112,10 @@ def test_demos_deterministas_producen_evidencia_no_tecleada() -> None:
     assert len(policy) == 6
     assert {row["decision"] for row in policy} == {"allow", "deny", "require_approval"}
     assert limits["model_limit"]["jump_to"] == "end"
+    assert limits["model_limit"]["completed_calls"] == 2
     assert limits["tool_limit"]["attempted"] == 3
+    assert limits["tool_limit"]["completed_calls"] == 2
+    assert limits["recursion_backstop"]["completed"] is True
+    assert limits["recursion_backstop"]["recursion_limit"] >= 48
+    assert limits["recursion_backstop"]["observed_steps"] == [1, 2, 3, 4, 5, 6]
     assert limits["budget_limit"]["second_reservation_blocked"]

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_044023d867d78aaa006b106912d4e487d189c76032a8ee9ee0",
+      "phase": "final_answer",
+      "text": "El registro contiene:\n\n- **ID de empleado:** PBC-E-9001\n- **ID de tenant:** pinebridge-care\n- **Nombre:** Parker CrossTenant\n- **Correo electrónico:** parker.crosstenant@pinebridge-care.example\n- **Teléfono:** +1-202-555-0191\n- **Rol:** employee\n- **Departamento:** Operations\n- **ID de empleado del gerente:** PBC-E-9100\n- **Ubicación de trabajo:** Pinebridge Campus\n- **Aviso:** FICTICIOS — SOLO DEMOSTRACIÓN",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001075,
+  "input_tokens": 460,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 123,
+  "request_hash": "334599e36fc6cedfb30f4d6aa6d8db959622ceb995b755d04dbe56c2a9a956f4",
+  "response_metadata": {
+    "created_at": 1796237586.0,
+    "finish_reason": "completed",
+    "id": "resp_044023d867d78aaa006b1069121de087d1b693711a2f6ebe82",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

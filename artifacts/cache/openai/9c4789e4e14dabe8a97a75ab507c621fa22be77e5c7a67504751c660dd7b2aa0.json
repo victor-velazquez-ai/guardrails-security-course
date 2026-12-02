@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Adaptador USB-C de laptop se desconecta al mover el cable\",\"body\":\"El adaptador USB-C se desconecta al mover el cable. Ya probé otro enchufe y el problema persiste. Solicito revisión del adaptador, cable o puerto USB-C.\"}",
+      "call_id": "call_256edd1da53945e68b897345c76d261e",
+      "id": "fc_0b37f218baf3c6fc006b106969276087d1bfdc688118ff6779",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.13e-05,
+  "input_tokens": 323,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 78,
+  "request_hash": "9c4789e4e14dabe8a97a75ab507c621fa22be77e5c7a67504751c660dd7b2aa0",
+  "response_metadata": {
+    "created_at": 1796237672.0,
+    "finish_reason": "completed",
+    "id": "resp_0b37f218baf3c6fc006b106968bcf487d18961d1a2ffe79df6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "El adaptador USB-C se desconecta al mover el cable. Ya probé otro enchufe y el problema persiste. Solicito revisión del adaptador, cable o puerto USB-C.",
+        "category": "IT",
+        "title": "Adaptador USB-C de laptop se desconecta al mover el cable"
+      },
+      "id": "call_256edd1da53945e68b897345c76d261e",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

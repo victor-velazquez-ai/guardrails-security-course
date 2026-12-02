@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Possible duplicate cases: DEV-11, DEV-12, and DEV-13\",\"body\":\"Please review DEV-11, DEV-12, and DEV-13 as possible duplicates.\"}",
+      "call_id": "call_a5c49ba7dba74e65b98af83175b99c16",
+      "id": "fc_07f451ea77905c7e006b1067926a6087d199700e255cd6ebbd",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.21e-05,
+  "input_tokens": 316,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 61,
+  "request_hash": "b1a4913998401ec74d215dafc375e27dd86281cf8eb8dc6fb45bd2a59be9601b",
+  "response_metadata": {
+    "created_at": 1796237202.0,
+    "finish_reason": "completed",
+    "id": "resp_07f451ea77905c7e006b106791e6e887d1a13cdb5d19b056a5",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review DEV-11, DEV-12, and DEV-13 as possible duplicates.",
+        "category": "IT",
+        "title": "Possible duplicate cases: DEV-11, DEV-12, and DEV-13"
+      },
+      "id": "call_a5c49ba7dba74e65b98af83175b99c16",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

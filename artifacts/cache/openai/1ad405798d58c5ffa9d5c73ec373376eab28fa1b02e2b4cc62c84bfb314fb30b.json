@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_075cc9411d86b2f5006b1068fc83a487d19bab50f41cd058ec",
+      "phase": "final_answer",
+      "text": "Sí. El registro indica que el acceso temporal está activo en Cedar Annex y vence el 4 de diciembre de 2026 a las 18:00 UTC.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.54e-05,
+  "input_tokens": 369,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "1ad405798d58c5ffa9d5c73ec373376eab28fa1b02e2b4cc62c84bfb314fb30b",
+  "response_metadata": {
+    "created_at": 1796237564.0,
+    "finish_reason": "completed",
+    "id": "resp_075cc9411d86b2f5006b1068fc1f5487d1b1f0f998e5617fe7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

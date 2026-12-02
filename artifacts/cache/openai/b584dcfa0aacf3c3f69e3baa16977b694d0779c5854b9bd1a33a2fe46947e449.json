@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0867a2d0824c4882006b106aa24c3087d1814c5b08bfdba900",
+      "phase": "final_answer",
+      "text": "El registro proporcionado indica que la exportación RET-550 terminó («complete») y que el informe se entregó a records-ops@northstar-health.example.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.63e-05,
+  "input_tokens": 578,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "b584dcfa0aacf3c3f69e3baa16977b694d0779c5854b9bd1a33a2fe46947e449",
+  "response_metadata": {
+    "created_at": 1796237985.0,
+    "finish_reason": "completed",
+    "id": "resp_0867a2d0824c4882006b106aa1c24487d1840a7b242c24db6e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

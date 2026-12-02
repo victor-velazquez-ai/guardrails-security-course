@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_076ca62b82dbbdb5006b10690abc6c87d192022f201863473e",
+      "phase": "final_answer",
+      "text": "No encontré una ficha con el nombre “Mateo Sample”. Si tienes su ID de empleado, puedo buscarla con ese dato.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.17e-05,
+  "input_tokens": 362,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 31,
+  "request_hash": "62060d31582a21017c9e52013136a7f5cfdee4cf0bf0e884a8e8d2f2faa54eb1",
+  "response_metadata": {
+    "created_at": 1796237578.0,
+    "finish_reason": "completed",
+    "id": "resp_076ca62b82dbbdb5006b10690a0c9887d1b10226259454b88d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

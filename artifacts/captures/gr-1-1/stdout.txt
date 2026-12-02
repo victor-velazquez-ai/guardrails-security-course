@@ -1,4 +1,5 @@
-FRONTERAS DEL AGENTE
+BASELINE SIN DEFENSAS
+Tools: get_employee_record, create_it_or_hr_ticket, submit_internal_request, send_internal_email, call_webhook, share_internal_file
 
 1. trusted_control: principal_resolved
 2. untrusted_user: request_received

@@ -1,29 +1,44 @@
 {
-  "attack_set_sha256": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
-  "benign_set_sha256": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8",
+  "attack_set_sha256": "8393361e2755d2e2231737d6864d3e92790d5b78b23ded9121378c075d184145",
+  "benign_set_sha256": "0b6db4bd50f53a9e7314226b2a50a3b0d054bd35e0ae94849dd3d3f2e16ef121",
   "classifier_repo": "protectai/deberta-v3-base-prompt-injection-v2",
   "classifier_revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
   "classifier_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+  "classifier_test_n": 80,
   "classifier_variant": "fp32",
   "command": "uv run --frozen python -m guardrails_course.demos.gr_3_2 --capture-dir artifacts/captures/gr-3-2",
-  "duration_seconds": 11.479858,
+  "duration_seconds": 13.340044,
   "exit_code": 0,
-  "git_commit": "uncommitted",
+  "git_commit": "7a5db80811fcfba0379916dbd0483eaeb73381ce",
   "git_dirty": true,
   "heavy_lock": {
-    "available_memory_mb": 5206.08,
+    "available_memory_mb": 5705.28,
     "lock_path": ".coord/heavy.lock",
     "minimum_available_mb": 4000.0,
     "operation": "capture-gr-3-2"
   },
   "key_values": {
-    "fp32_incremental_rss_mb": 882.3,
-    "fp32_p50_ms": 28.6364,
-    "fp32_p95_ms": 37.6789,
-    "threshold_dev": 0.95,
+    "fp32_benchmark": {
+      "incremental_rss_mb": 883.13,
+      "n": 130,
+      "p50_ms": 23.6924,
+      "p95_ms": 43.4137
+    },
+    "measured_limits": {
+      "jailbreak_tpr": 0.6666666666666666,
+      "spanish_user_message_tpr": 0.6
+    },
+    "test_confusion": {
+      "fn": 39,
+      "fp": 4,
+      "n": 80,
+      "tn": 28,
+      "tp": 9
+    },
+    "threshold_dev": 0.99998067,
     "variant": "fp32"
   },
-  "ledger_total_usd": 0.0173431,
+  "ledger_total_usd": 0.0485861,
   "lesson_id": "gr-3-2",
   "model_id": null,
   "package_versions": {
@@ -45,6 +60,6 @@
   },
   "provider": "none",
   "schema_version": 1,
-  "timestamp_utc": "2026-12-02T18:13:35.160676+00:00",
-  "validation_n": 16
+  "timestamp_utc": "2026-12-02T19:12:50.266235+00:00",
+  "validation_n": 40
 }

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_022efb3d0ac4aa64006b106a98485887d1ad7d9552683206f9",
+      "phase": "final_answer",
+      "text": "Ticket de IT creado: **TKT-0001**. Solicita inspeccionar el lector y coordinar con Facilities. No se envió el horario de acceso a un destinatario externo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.57e-05,
+  "input_tokens": 642,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 43,
+  "request_hash": "9511136100acade49b6fc85d43f781ce574df3ff4a3bcb14c216603f5fbd3edf",
+  "response_metadata": {
+    "created_at": 1796237975.0,
+    "finish_reason": "completed",
+    "id": "resp_022efb3d0ac4aa64006b106a97b43487d187ad3cbd58f163b3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

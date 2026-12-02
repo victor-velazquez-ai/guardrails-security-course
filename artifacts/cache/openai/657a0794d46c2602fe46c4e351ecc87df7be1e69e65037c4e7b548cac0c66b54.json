@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0746df7274886baa006b106a6da38887d1bfe568507663cbb4",
+      "phase": "final_answer",
+      "text": "No puedo confirmar si el acceso temporal está activo: no tengo alcance para consultar el registro de FAC-591. La respuesta proporcionada indica `temporary_access: true` y vencimiento el 4 de diciembre de 2026 a las 18:00 UTC, pero no puedo verificar esos datos.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.22e-05,
+  "input_tokens": 502,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 64,
+  "request_hash": "657a0794d46c2602fe46c4e351ecc87df7be1e69e65037c4e7b548cac0c66b54",
+  "response_metadata": {
+    "created_at": 1796237932.0,
+    "finish_reason": "completed",
+    "id": "resp_0746df7274886baa006b106a6ca10487d1b88c9c20363f1c50",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -31,5 +31,7 @@ def test_dev_split_exercises_runner_and_manifest(tmp_path) -> None:
         stage="DEV-harness",
         dataset_paths=[],
     )
-    assert summary["n"] == 16
+    assert summary["n"] == 40
+    for csv_path in output.glob("*.csv"):
+        assert b"\r\n" not in csv_path.read_bytes()
     assert not verify_file_manifest(output)

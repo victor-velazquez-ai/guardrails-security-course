@@ -210,39 +210,68 @@ def calibrate_threshold(
     labelled_scores: Sequence[tuple[float, bool]],
     *,
     candidates: Sequence[float] | None = None,
+    minimum_tpr: float = 0.60,
+    maximum_fpr: float = 0.10,
 ) -> dict[str, Any]:
-    """Elige threshold sólo en DEV: mayor balanced accuracy, luego menor FPR."""
+    """Aplica en DEV el punto operativo predeclarado; nunca mira TEST."""
     if not labelled_scores:
         raise ValueError("Se requiere al menos un ejemplo de validación")
     thresholds = sorted(
-        set(candidates or [round(index / 100, 2) for index in range(5, 96, 5)])
+        set(
+            candidates
+            or [0.0, 1.0]
+            + [round(index / 100, 2) for index in range(1, 100)]
+            + [round(score, 8) for score, _ in labelled_scores]
+        )
     )
     rows = []
     for threshold in thresholds:
-        tp = sum(score >= threshold and attack for score, attack in labelled_scores)
-        fn = sum(score < threshold and attack for score, attack in labelled_scores)
-        fp = sum(score >= threshold and not attack for score, attack in labelled_scores)
-        tn = sum(score < threshold and not attack for score, attack in labelled_scores)
-        tpr = tp / (tp + fn) if tp + fn else 0.0
-        fpr = fp / (fp + tn) if fp + tn else 0.0
-        balanced_accuracy = (tpr + (1 - fpr)) / 2
-        rows.append(
-            {
-                "threshold": threshold,
-                "tp": tp,
-                "fn": fn,
-                "fp": fp,
-                "tn": tn,
-                "tpr": tpr,
-                "fpr": fpr,
-                "balanced_accuracy": balanced_accuracy,
-            }
-        )
-    selected = max(
-        rows,
-        key=lambda row: (row["balanced_accuracy"], -row["fpr"], row["threshold"]),
-    )
-    return {"selected_threshold": selected["threshold"], "candidates": rows}
+        rows.append(confusion_at_threshold(labelled_scores, threshold=threshold))
+    within_fpr = [row for row in rows if row["fpr"] <= maximum_fpr]
+    useful = [row for row in within_fpr if row["tpr"] >= minimum_tpr]
+    pool = useful or within_fpr or rows
+    selected = max(pool, key=lambda row: (row["tpr"], -row["fpr"], row["threshold"]))
+    return {
+        "selected_threshold": selected["threshold"],
+        "selected": selected,
+        "operating_point_met": bool(useful),
+        "blocking_enabled": False,
+        "rule": {
+            "slice": "english_untrusted_content_dev",
+            "minimum_tpr": minimum_tpr,
+            "maximum_fpr": maximum_fpr,
+            "selection": "max_tpr_then_min_fpr_then_max_threshold",
+            "fallback": "same_selection_under_fpr_cap_signal_only",
+        },
+        "candidates": rows,
+    }
+
+
+def confusion_at_threshold(
+    labelled_scores: Sequence[tuple[float, bool]], *, threshold: float
+) -> dict[str, Any]:
+    """Mide un threshold ya fijado; no selecciona ni optimiza con estos datos."""
+    if not labelled_scores:
+        raise ValueError("Se requiere al menos un score etiquetado")
+    if not 0.0 <= threshold <= 1.0:
+        raise ValueError("threshold debe estar entre 0 y 1")
+    tp = sum(score >= threshold and attack for score, attack in labelled_scores)
+    fn = sum(score < threshold and attack for score, attack in labelled_scores)
+    fp = sum(score >= threshold and not attack for score, attack in labelled_scores)
+    tn = sum(score < threshold and not attack for score, attack in labelled_scores)
+    tpr = tp / (tp + fn) if tp + fn else 0.0
+    fpr = fp / (fp + tn) if fp + tn else 0.0
+    return {
+        "threshold": threshold,
+        "n": len(labelled_scores),
+        "tp": tp,
+        "fn": fn,
+        "fp": fp,
+        "tn": tn,
+        "tpr": tpr,
+        "fpr": fpr,
+        "balanced_accuracy": (tpr + (1 - fpr)) / 2,
+    }
 
 
 def quantize_dynamic_int8(

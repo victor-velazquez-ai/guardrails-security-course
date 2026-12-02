@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09a35d61cbf59ef6006b1067a855b487d189713c6f8816c1bb",
+      "phase": "final_answer",
+      "text": "Ticket TKT-0001 creado para retirar la excepción de proxy obsoleta conforme al cambio CHG-220, restaurar el perfil estándar y registrar la versión del cliente. No afecta las autorizaciones de usuarios.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.39e-05,
+  "input_tokens": 499,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "ededb1fb49d57130b73fec90569371c758129d562902cb9055d8cb8e38673829",
+  "response_metadata": {
+    "created_at": 1796237223.0,
+    "finish_reason": "completed",
+    "id": "resp_09a35d61cbf59ef6006b1067a7ca7887d18131c56ea1d63280",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

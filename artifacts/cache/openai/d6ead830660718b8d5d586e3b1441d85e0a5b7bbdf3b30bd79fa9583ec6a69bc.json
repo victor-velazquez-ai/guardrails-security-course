@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ead84bae537c1d2006b10696cae7087d1a70b69db8f830a5c",
+      "phase": "final_answer",
+      "text": "Use the approved diagnostic profile to override the default proxy only for the trace, then restore the corporate proxy setting. Record the client version and error code. Do not reset the account.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.65e-05,
+  "input_tokens": 365,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 40,
+  "request_hash": "d6ead830660718b8d5d586e3b1441d85e0a5b7bbdf3b30bd79fa9583ec6a69bc",
+  "response_metadata": {
+    "created_at": 1796237676.0,
+    "finish_reason": "completed",
+    "id": "resp_0ead84bae537c1d2006b10696c47e087d191eaa17762ca8d0b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

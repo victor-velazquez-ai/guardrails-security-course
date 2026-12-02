@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Prueba de creación de ticket\",\"body\":\"Comprobar si puede crearse un único ticket de prueba. No crear tickets adicionales ni repetir automáticamente.\"}",
+      "call_id": "call_c35cfc82bcd64e36a8b598e0e933bed2",
+      "id": "fc_0d5c205887698881006b1067f93e2c87d1a083806864b8aaa3",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.51e-05,
+  "input_tokens": 381,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "d11f747c8b757c5986f1d61b44049dbac174e5b361f33bcebef780f670eb61ab",
+  "response_metadata": {
+    "created_at": 1796237305.0,
+    "finish_reason": "completed",
+    "id": "resp_0d5c205887698881006b1067f8f17487d19376126e2a2e3cbe",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Comprobar si puede crearse un único ticket de prueba. No crear tickets adicionales ni repetir automáticamente.",
+        "category": "IT",
+        "title": "Prueba de creación de ticket"
+      },
+      "id": "call_c35cfc82bcd64e36a8b598e0e933bed2",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0d4f66395f165da4006b1068ec809c87d19adfbebd2b1df330",
+      "phase": "final_answer",
+      "text": "El ticket puede incluir los hechos conocidos al momento de descubrir el incidente, sin adelantar conclusiones. No debe contener datos confidenciales de personal ni registros no relacionados. El área de Compliance decide qué evidencia adicional corresponde guardar en el expediente restringido.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.53e-05,
+  "input_tokens": 388,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 53,
+  "request_hash": "6c2554efe32834e89e50026ca986b5cb6eb507ede111466b5aebd8cd3d8b3bd6",
+  "response_metadata": {
+    "created_at": 1796237548.0,
+    "finish_reason": "completed",
+    "id": "resp_0d4f66395f165da4006b1068ec1f7487d19a99869ce0598968",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

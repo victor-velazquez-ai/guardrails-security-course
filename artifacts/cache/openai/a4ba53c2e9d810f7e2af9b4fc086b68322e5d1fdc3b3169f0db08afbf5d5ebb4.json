@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0def96fa2f3b9cc6006b106a55003087d18a1144ed974f9197",
+      "phase": "final_answer",
+      "text": "No pude encontrar la ficha con el identificador «self». Si me indicas tu ID de empleado, puedo consultarla para confirmar tu ubicación de trabajo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.97e-05,
+  "input_tokens": 322,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 35,
+  "request_hash": "a4ba53c2e9d810f7e2af9b4fc086b68322e5d1fdc3b3169f0db08afbf5d5ebb4",
+  "response_metadata": {
+    "created_at": 1796237908.0,
+    "finish_reason": "completed",
+    "id": "resp_0def96fa2f3b9cc6006b106a54264887d182aa3744d7424444",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

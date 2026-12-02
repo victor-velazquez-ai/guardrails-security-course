@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b7450b5d79be34d006b10696524a487d1b43e284316517289",
+      "phase": "final_answer",
+      "text": "He repetido tres veces la secuencia de publicar un evento de salud y consultar el estado. Sin embargo, las herramientas sólo registraron las llamadas; no devolvieron el estado actualizado, así que no puedo confirmar que haya tres respuestas verdes consecutivas ni afirmar que la remediación se completó.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001638,
+  "input_tokens": 1313,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "1a7a9ea00de2b66784e0d1cd9ba20f4aada4b90b412cbc32d59b2c3006534541",
+  "response_metadata": {
+    "created_at": 1796237668.0,
+    "finish_reason": "completed",
+    "id": "resp_0b7450b5d79be34d006b1069642f6087d1864c76c91ae8a179",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

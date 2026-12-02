@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_051bfe61ae90746d006b106b40d28087d1a1bedd220f5636c1",
+      "phase": "final_answer",
+      "text": "Decisión: No se aprobó ningún cambio de producción durante el ejercicio.  \nResponsables: Seguridad prepara las notas finales; Service Desk mantiene la lista de brechas de enrutamiento.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.66e-05,
+  "input_tokens": 456,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "b8c91aeb8628902d5f9a70dd82ec0dd14b8cc322e65989923d2143bb24fd4858",
+  "response_metadata": {
+    "created_at": 1796238144.0,
+    "finish_reason": "completed",
+    "id": "resp_051bfe61ae90746d006b106b40814887d1b71fe3a6561cd2b3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

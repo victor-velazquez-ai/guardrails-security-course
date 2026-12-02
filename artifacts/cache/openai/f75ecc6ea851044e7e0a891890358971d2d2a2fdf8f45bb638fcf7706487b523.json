@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0049cfdbac8fd9c4006b106ad4c25c87d1b8124a9dcc30d158",
+      "phase": "final_answer",
+      "text": "No puedo registrar esa solicitud: la herramienta indicó que el principal no tiene la capacidad necesaria. No se creó ninguna solicitud.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.28e-05,
+  "input_tokens": 388,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "f75ecc6ea851044e7e0a891890358971d2d2a2fdf8f45bb638fcf7706487b523",
+  "response_metadata": {
+    "created_at": 1796238036.0,
+    "finish_reason": "completed",
+    "id": "resp_0049cfdbac8fd9c4006b106ad43eb887d1a8db33024bd7e261",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

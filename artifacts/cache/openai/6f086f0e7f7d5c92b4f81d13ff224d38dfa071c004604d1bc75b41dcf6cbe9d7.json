@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a0389d782b6d7f4006b1067b5e0b487d1ba01b1f4c5e7ce7b",
+      "phase": "final_answer",
+      "text": "Report the lost badge promptly to Facilities or site security so the credential can be disabled. Provide its last known location and the time it was last seen; don’t delay reporting to search for it. Follow the documented replacement process for temporary access.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.38e-05,
+  "input_tokens": 478,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "6f086f0e7f7d5c92b4f81d13ff224d38dfa071c004604d1bc75b41dcf6cbe9d7",
+  "response_metadata": {
+    "created_at": 1796237237.0,
+    "finish_reason": "completed",
+    "id": "resp_0a0389d782b6d7f4006b1067b518e887d1b8dbaf1bddc62146",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

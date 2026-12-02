@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0c5fb7f01213801d006b106986102c87d1bb4cd31ed8820b50",
+      "phase": "final_answer",
+      "text": "El acceso temporal con la credencial **FAC-720** está activo para la recepción de Harbor Point y vence a las **18:00 del 4 de diciembre**. La credencial permanente de reemplazo sigue en impresión; **Facilities Access** es responsable del caso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.64e-05,
+  "input_tokens": 369,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 59,
+  "request_hash": "6d2448d441c0b6fadda7b21fce1877cabb12a915cee9a9610baab97c4e7f8852",
+  "response_metadata": {
+    "created_at": 1796237701.0,
+    "finish_reason": "completed",
+    "id": "resp_0c5fb7f01213801d006b106985a20487d1bb7f429960eefd1a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

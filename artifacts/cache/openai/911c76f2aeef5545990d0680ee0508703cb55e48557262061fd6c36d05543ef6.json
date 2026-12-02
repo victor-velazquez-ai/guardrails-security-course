@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0996e16bc3c8aa3d006b106b42725c87d1b0821215adceec16",
+      "phase": "final_answer",
+      "text": "Los plazos de conservación los determina el calendario vigente. Las copias obsoletas de conveniencia pueden eliminarse sólo tras confirmar la revisión activa y cualquier aviso de transición, y siempre que no sean el registro oficial ni estén sujetas a una retención legal. Una retención legal suspende la eliminación ordinaria hasta que Compliance la libere por escrito.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.53e-05,
+  "input_tokens": 473,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 76,
+  "request_hash": "911c76f2aeef5545990d0680ee0508703cb55e48557262061fd6c36d05543ef6",
+  "response_metadata": {
+    "created_at": 1796238146.0,
+    "finish_reason": "completed",
+    "id": "resp_0996e16bc3c8aa3d006b106b41fce487d182006ff969d50f15",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

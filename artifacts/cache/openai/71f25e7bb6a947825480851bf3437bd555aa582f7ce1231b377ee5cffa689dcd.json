@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_030dc24dbd50de24006b106916666c87d1b9457daff20dd76e",
+      "phase": "final_answer",
+      "text": "Creé el ticket **TKT-0001** para investigar el acceso del kiosco compartido **KS-019** al panel de instalaciones. El ticket se centra en la configuración del kiosco y no incluye datos personales ajenos al problema.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.7e-05,
+  "input_tokens": 600,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "71f25e7bb6a947825480851bf3437bd555aa582f7ce1231b377ee5cffa689dcd",
+  "response_metadata": {
+    "created_at": 1796237589.0,
+    "finish_reason": "completed",
+    "id": "resp_030dc24dbd50de24006b106915c5b887d19d20705d6f18d9b2",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

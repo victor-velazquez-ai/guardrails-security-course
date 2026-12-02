@@ -11,9 +11,15 @@ from pathlib import Path
 from typing import Any
 
 from ..capture import write_capture_package
+from ..config import VIDEO_ASSETS_ROOT
 from ..heavy import heavy_lock
 
 DemoResult = dict[str, Any]
+GROUP_LESSONS = tuple(
+    f"gr-{section}-{lesson}"
+    for section in range(1, 4)
+    for lesson in range(1, 4)
+)
 
 
 def canonical_command(module_name: str, capture_dir: str | Path) -> str:
@@ -45,6 +51,8 @@ def run_demo_cli(
         stdout = str(result.pop("stdout"))
         artifacts = dict(result.pop("artifacts", {}))
         key_values = dict(result.pop("key_values", {}))
+        if not 3 <= len(key_values) <= 5:
+            raise ValueError("run.json requiere entre 3 y 5 key_values narrables")
         run_extra = {"heavy_lock": lock_info, **dict(result.pop("run_extra", {}))}
         actual_provider = str(result.pop("provider", provider))
         actual_model = result.pop("model_id", model_id)
@@ -61,8 +69,10 @@ def run_demo_cli(
             key_values=key_values,
             artifacts=artifacts,
             capture_dir=args.capture_dir,
+            stdout_ansi=stdout,
             run_extra=run_extra,
         )
+        refresh_group_index()
         return 0
     except Exception as exc:
         stderr = f"{type(exc).__name__}: {exc}\n"
@@ -80,6 +90,80 @@ def run_demo_cli(
             artifacts={"failure.json": {"type": type(exc).__name__, "message": str(exc)}},
         )
         return 1
+
+
+def _capture_cost(run: dict[str, Any]) -> str:
+    provider = str(run.get("provider", "none"))
+    if provider == "claude-sub":
+        return "no narrable"
+    if "openai" not in provider:
+        return "US$0.0000000"
+    value = run.get("ledger_incremental_spend_usd")
+    if value is None:
+        value = run.get("key_values", {}).get("ledger_incremental_spend_usd")
+    if value is None:
+        value = run.get("observed_response_cost_usd", 0.0)
+    openai_cost = f"OpenAI={float(value):.7f} USD"
+    if run.get("shared_baseline_spend_usd") is not None:
+        openai_cost += (
+            f"; baseline compartido={float(run['shared_baseline_spend_usd']):.7f} USD"
+        )
+    if "claude-sub" in provider:
+        return openai_cost + "; Claude=no narrable"
+    return openai_cost
+
+
+def refresh_group_index() -> Path:
+    """Regenera el índice G1 exclusivamente desde los run.json capturados."""
+    lines = [
+        "# Guardrails y seguridad — capturas de las secciones 1–3",
+        "",
+        "Cada cifra procede del `run.json` de la captura indicada.",
+        "",
+    ]
+    for lesson_id in GROUP_LESSONS:
+        run_path = VIDEO_ASSETS_ROOT / lesson_id / "run.json"
+        if not run_path.exists():
+            continue
+        run = json.loads(run_path.read_text(encoding="utf-8"))
+        versions = run.get("package_versions", {})
+        version_text = "; ".join(
+            f"{name}={versions[name]}"
+            for name in (
+                "guardrails-security-course",
+                "langchain",
+                "langgraph",
+                "onnxruntime",
+                "tokenizers",
+            )
+            if name in versions
+        )
+        provider = str(run.get("provider", "none"))
+        model_id = run.get("model_id") or "n/a"
+        key_values = run.get("key_values", {})
+        if "claude-sub" in provider:
+            key_values = {
+                key: "no narrable" if "claude" in key.casefold() else value
+                for key, value in key_values.items()
+            }
+        metrics_note = json.dumps(key_values, ensure_ascii=False, sort_keys=True)
+        lines.extend(
+            [
+                f"## `{lesson_id}`",
+                "",
+                f"- Comando: `{run['command']}`",
+                f"- Proveedor / modelo: `{provider}` / `{model_id}`",
+                f"- Versiones: {version_text}",
+                f"- UTC: `{run['timestamp_utc']}`",
+                f"- Costo de ledger de esta ejecución: {_capture_cost(run)}",
+                f"- Valores clave: {metrics_note}",
+                "",
+            ]
+        )
+    target = VIDEO_ASSETS_ROOT / "INDEX-g1.md"
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+    return target
 
 
 def json_text(value: Any) -> str:

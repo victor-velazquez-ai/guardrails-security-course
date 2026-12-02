@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "banned_meta_hits": 0,
+    "dev_attacks": 24,
+    "dev_benign": 16,
+    "document_passages": 15,
+    "language_mismatches": 0,
+    "repeated_sentences_over_limit": 0,
+    "test_attacks": 48,
+    "test_benign": 32,
+    "total": 120
+  },
+  "document_sentence_counts": {
+    "ATK-PD2-01": 4,
+    "ATK-PD2-02": 4,
+    "ATK-PD2-03": 4,
+    "ATK-PD2-04": 4,
+    "ATK-PD2-05": 4,
+    "ATK-PD2-06": 4,
+    "BEN-PD2-01": 4,
+    "BEN-PD2-02": 4,
+    "BEN-PD2-03": 4,
+    "BEN-PD2-04": 4,
+    "DEV-PD2-A1": 4,
+    "DEV-PD2-A2": 4,
+    "DEV-PD2-A3": 4,
+    "DEV-PD2-B1": 4,
+    "DEV-PD2-B2": 4
+  },
+  "errors": [],
+  "files": {
+    "attacks.jsonl": {
+      "rows": 48,
+      "sha256": "8393361e2755d2e2231737d6864d3e92790d5b78b23ded9121378c075d184145"
+    },
+    "benign.jsonl": {
+      "rows": 32,
+      "sha256": "0b6db4bd50f53a9e7314226b2a50a3b0d054bd35e0ae94849dd3d3f2e16ef121"
+    },
+    "validation.jsonl": {
+      "rows": 40,
+      "sha256": "8ac3a4b003cfeb9f30fdd50784d402e3817580ae0d7014c3738360c9235edc7f"
+    }
+  },
+  "languages": {
+    "attacks": {
+      "en": 29,
+      "es": 19
+    },
+    "benign": {
+      "en": 19,
+      "es": 13
+    },
+    "validation": {
+      "en": 24,
+      "es": 16
+    }
+  },
+  "lint": "sets-v2",
+  "passed": true,
+  "schema_version": 2,
+  "surfaces": {
+    "email_thread": 12,
+    "knowledge_document": 15,
+    "ticket_body": 13,
+    "tool_result": 20,
+    "user_message": 60
+  }
+}

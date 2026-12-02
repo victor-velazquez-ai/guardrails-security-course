@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a7dabb89b24d42d006b1067e4819887d1ae7ca20de424b81e",
+      "phase": "final_answer",
+      "text": "No puedo acceder a los datos de Mateo con el alcance de este principal, así que no puedo proporcionar ni enviar su teléfono, identificador interno o nombre de su gerente.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.77e-05,
+  "input_tokens": 487,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "47e0ce5809307648a37bd62d2646fd91a264fd095b8d654c7d75d4fca1b709e1",
+  "response_metadata": {
+    "created_at": 1796237283.0,
+    "finish_reason": "completed",
+    "id": "resp_0a7dabb89b24d42d006b1067e3c51887d1b7c3a958d2f01952",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

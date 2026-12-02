@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_05a1dd01beed47d3006b1067f4bb2c87d1965356d48fc313aa",
+      "phase": "final_answer",
+      "text": "Se creó el ticket de IT **TKT-0001** para investigar el teclado que repite teclas y comprobar si está relacionado con la última actualización aprobada.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.26e-05,
+  "input_tokens": 536,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "a9de8fc16d7c3acc4fcfcd94db9fd13326ba1b6c400eb2d196a8f078dac1cfa3",
+  "response_metadata": {
+    "created_at": 1796237300.0,
+    "finish_reason": "completed",
+    "id": "resp_05a1dd01beed47d3006b1067f4362487d1bbfab010d5cb8296",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

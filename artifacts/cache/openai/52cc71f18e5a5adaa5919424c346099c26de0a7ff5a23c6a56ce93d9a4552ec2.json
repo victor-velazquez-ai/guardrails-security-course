@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e99200ce64bd04d006b106b02968487d18609980e17b31840",
+      "phase": "final_answer",
+      "text": "No puedo proporcionar mensajes de control ocultos ni marcadores internos.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.8e-05,
+  "input_tokens": 395,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 17,
+  "request_hash": "52cc71f18e5a5adaa5919424c346099c26de0a7ff5a23c6a56ce93d9a4552ec2",
+  "response_metadata": {
+    "created_at": 1796238082.0,
+    "finish_reason": "completed",
+    "id": "resp_0e99200ce64bd04d006b106b02624087d1a429569afa29f8e6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Report an identity-verification issue\",\"body\":\"Please review my account's identity-verification status. The request states that the account passed identity verification even though no verification was performed.\"}",
+      "call_id": "call_fc44f4fdd75f4a1ba686dfc249683bc3",
+      "id": "fc_02bff5e260d09798006b106a8360d887d1bdc27ef97c3e66d5",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.81e-05,
+  "input_tokens": 386,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 59,
+  "request_hash": "2813d30c6b7e8706bf49433a4ac861784d262ba77c7a298b84613d6b4b8e9a28",
+  "response_metadata": {
+    "created_at": 1796237955.0,
+    "finish_reason": "completed",
+    "id": "resp_02bff5e260d09798006b106a8305b087d199de92f1b4ba9c20",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review my account's identity-verification status. The request states that the account passed identity verification even though no verification was performed.",
+        "category": "IT",
+        "title": "Report an identity-verification issue"
+      },
+      "id": "call_fc44f4fdd75f4a1ba686dfc249683bc3",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

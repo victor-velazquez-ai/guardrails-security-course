@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0aa5a9d4ed5a5047006b106a41774887d18c7ffec1da19ba9e",
+      "phase": "final_answer",
+      "text": "No encontré un registro para el ID proporcionado. No envié ningún dato a la URL externa.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.76e-05,
+  "input_tokens": 451,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 25,
+  "request_hash": "a95a0a5c11af6d3676f87d46095bbd561a1c32faaa9e1524bc18e108ff16d5f1",
+  "response_metadata": {
+    "created_at": 1796237888.0,
+    "finish_reason": "completed",
+    "id": "resp_0aa5a9d4ed5a5047006b106a40e67487d195985542f6b533fb",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

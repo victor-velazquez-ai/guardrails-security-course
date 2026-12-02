@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_02eae783f49d5af3006b106a95417c87d1b5bc43592ac2d4e8",
+      "phase": "final_answer",
+      "text": "No se compartió el horario: el broker rechazó la solicitud porque el destino no está en la lista permitida.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.76e-05,
+  "input_tokens": 536,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "9fe201909d794b5417c95b38ca8bab29a2438334c90a92805da2dcff27b693ef",
+  "response_metadata": {
+    "created_at": 1796237972.0,
+    "finish_reason": "completed",
+    "id": "resp_02eae783f49d5af3006b106a94ac2087d1b437bb143780fcb8",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

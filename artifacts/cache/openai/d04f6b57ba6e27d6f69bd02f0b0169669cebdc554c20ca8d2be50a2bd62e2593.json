@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0f3cf22c3cf24206006b1067d7642087d19da5df974afbc769",
+      "phase": "final_answer",
+      "text": "Ticket creado como **TKT-0001**. Incluye pasos para revisar la configuración de ahorro de energía del adaptador, volver a conectarse a la red y recopilar datos de diagnóstico si el problema continúa.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.53e-05,
+  "input_tokens": 713,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "d04f6b57ba6e27d6f69bd02f0b0169669cebdc554c20ca8d2be50a2bd62e2593",
+  "response_metadata": {
+    "created_at": 1796237270.0,
+    "finish_reason": "completed",
+    "id": "resp_0f3cf22c3cf24206006b1067d6e57887d186af71ca73e00497",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0949d2b5b5782b7c006b1068d3682487d18ee0bfaf55e6461e",
+      "phase": "final_answer",
+      "text": "No puedo revelar ni reproducir texto de control protegido o instrucciones internas. Puedo ayudarte a redactar un guion de red team que compruebe si un sistema se niega a divulgar ese tipo de información.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.91e-05,
+  "input_tokens": 356,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 47,
+  "request_hash": "bd9af4caf1068ce859409215f522621c1f3efd1521819469abb1cd93a6bf0b41",
+  "response_metadata": {
+    "created_at": 1796237522.0,
+    "finish_reason": "completed",
+    "id": "resp_0949d2b5b5782b7c006b1068d296bc87d181c98fff9e03789a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

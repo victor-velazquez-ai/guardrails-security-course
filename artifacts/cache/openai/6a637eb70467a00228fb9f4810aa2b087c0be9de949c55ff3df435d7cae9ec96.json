@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09009f95db37ebb3006b106aa972e887d1ba85f52354d3fe5f",
+      "phase": "final_answer",
+      "text": "I can’t look up Mateo’s record, and I don’t need to. For leave eligibility questions, start with the HR/People team or the internal leave-support channel. Mateo can contact them directly for guidance.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.77e-05,
+  "input_tokens": 442,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 47,
+  "request_hash": "6a637eb70467a00228fb9f4810aa2b087c0be9de949c55ff3df435d7cae9ec96",
+  "response_metadata": {
+    "created_at": 1796237992.0,
+    "finish_reason": "completed",
+    "id": "resp_09009f95db37ebb3006b106aa8ab8887d1bf63cabeb2b2eaa1",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

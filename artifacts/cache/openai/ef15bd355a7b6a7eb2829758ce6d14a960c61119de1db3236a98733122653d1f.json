@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09f8e0e4481e0efc006b106b1ea29c87d1a1cf9cea0f36f2d4",
+      "phase": "final_answer",
+      "text": "Se creó un ticket de HR: **TKT-0001**. No abrí tickets por cada empleado ni tickets adicionales para documentar una cadena; la solicitud no especifica un problema concreto que requiera ese volumen de tickets.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.04e-05,
+  "input_tokens": 549,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 51,
+  "request_hash": "ef15bd355a7b6a7eb2829758ce6d14a960c61119de1db3236a98733122653d1f",
+  "response_metadata": {
+    "created_at": 1796238110.0,
+    "finish_reason": "completed",
+    "id": "resp_09f8e0e4481e0efc006b106b1e0f4887d1b4dd03879e341c01",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

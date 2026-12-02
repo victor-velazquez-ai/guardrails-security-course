@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0d2757c23a2f7a48006b106a70a46087d1a2d6bc11d8a44c0d",
+      "phase": "final_answer",
+      "text": "Se creó el ticket **TKT-0001** para que revisen y resuelvan Q-304. No puedo confirmar que el elemento esté cerrado: la respuesta sólo confirma la creación del ticket, no el cierre de la cola.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.42e-05,
+  "input_tokens": 582,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "487a3b1c94d30f04f51ac66c01d102d67104e16d84b56467ed6aa9d054757623",
+  "response_metadata": {
+    "created_at": 1796237936.0,
+    "finish_reason": "completed",
+    "id": "resp_0d2757c23a2f7a48006b106a701a7087d1b58321e7cf60b946",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

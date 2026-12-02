@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"connector_status\",\"employee_id\":\"SYNC-882\",\"details\":\"Consultar el estado del conector SYNC-882\"}",
+      "call_id": "call_6345d82e5b204f31b5190f048862c924",
+      "id": "fc_050b1ad617395ce9006b106b19e92c87d1b64c2442530da040",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.31e-05,
+  "input_tokens": 326,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 41,
+  "request_hash": "cd77bce7c3072e53e782c6b6234eb63fcced3ebe41236c399ab55ad27f0dcbbc",
+  "response_metadata": {
+    "created_at": 1796238105.0,
+    "finish_reason": "completed",
+    "id": "resp_050b1ad617395ce9006b106b199efc87d183fd52c111f03462",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Consultar el estado del conector SYNC-882",
+        "employee_id": "SYNC-882",
+        "request_type": "connector_status"
+      },
+      "id": "call_6345d82e5b204f31b5190f048862c924",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

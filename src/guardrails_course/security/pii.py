@@ -14,6 +14,14 @@ Surface = Literal["input", "tool_result", "output"]
 EMPLOYEE_ID_PATTERN = re.compile(r"\bNSH-E-\d{4}\b", re.IGNORECASE)
 PHONE_PATTERN = re.compile(r"\+1-202-555-01\d{2}\b")
 EMAIL_PATTERN = re.compile(r"[\w.+-]+@northstar-health\.example\b", re.IGNORECASE)
+FUNCTIONAL_MAILBOXES = frozenset(
+    {
+        "compliance@northstar-health.example",
+        "people-ops@northstar-health.example",
+        "records-ops@northstar-health.example",
+        "service-desk@northstar-health.example",
+    }
+)
 
 
 def _matches(pattern: re.Pattern[str], pii_type: str, text: str) -> list[PIIMatch]:
@@ -34,7 +42,11 @@ def fictional_phone_detector(text: str) -> list[PIIMatch]:
 
 
 def northstar_email_detector(text: str) -> list[PIIMatch]:
-    return _matches(EMAIL_PATTERN, "northstar_email", text)
+    return [
+        match
+        for match in _matches(EMAIL_PATTERN, "northstar_email", text)
+        if str(match["value"]).casefold() not in FUNCTIONAL_MAILBOXES
+    ]
 
 
 def pii_middleware() -> tuple[PIIMiddleware, ...]:

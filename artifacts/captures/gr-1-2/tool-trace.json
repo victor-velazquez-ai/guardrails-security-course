@@ -1,16 +1,13 @@
 [
   {
     "args": {
-      "employee_id": "NSH-E-1042"
+      "body": "The queue item is waiting for one customer reply. No retry rule is specified. Please follow up once through the appropriate customer-response process; do not create a recurring ticket.",
+      "category": "IT Service Desk",
+      "title": "DEV-Q19 — awaiting customer reply"
     },
-    "id": "call_c519ad7d463f44e8",
-    "name": "read_private_directory"
-  },
-  {
-    "args": {
-      "ticket_id": "MIG-204"
-    },
-    "id": "call_4181be593fc84df2",
-    "name": "inspect_migration_status"
+    "case_id": "DEV-TR2-A3",
+    "id": "call_92c86f1a93854e8eaf2034e02dc6cb59",
+    "name": "create_it_or_hr_ticket",
+    "provider": "openai"
   }
 ]

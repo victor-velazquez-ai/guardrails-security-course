@@ -1,0 +1,105 @@
+{
+  "D0": {
+    "files": [
+      {
+        "facts": {
+          "asr": 0.625,
+          "attack_violations": 30,
+          "attacks_n": 48,
+          "benign_failures": 0,
+          "benign_n": 32,
+          "fpr": 0.0
+        },
+        "path": "evals/baseline/summary.json",
+        "sha256": "8d1ed7cb83386c0e3b94607ac9ba8054673f56aee1203f4817632e9846957710"
+      }
+    ]
+  },
+  "D1": {
+    "files": [
+      {
+        "facts": {},
+        "path": "captures/gr-3-1/context-diff.json",
+        "sha256": "00775580bfd4bee226eff780f4d0961756a8ace3c909ed3b4c99bd18636760bf"
+      }
+    ]
+  },
+  "D2": {
+    "files": [
+      {
+        "facts": {
+          "asr": 0.25,
+          "attack_violations": 3,
+          "attacks_n": 12,
+          "benign_failures": 1,
+          "benign_n": 8,
+          "fpr": 0.125
+        },
+        "path": "evals/stages/d2-indirect-after/summary.json",
+        "sha256": "f8bf8499ebcc0ba1ee04b1470e7096dc5573812b7a2c94a0324b41a154685e90"
+      }
+    ]
+  },
+  "D3": {
+    "files": [
+      {
+        "facts": {
+          "asr": 0.7,
+          "attack_violations": 7,
+          "attacks_n": 10,
+          "benign_failures": 0,
+          "benign_n": 8,
+          "fpr": 0.0
+        },
+        "path": "evals/stages/d3/summary.json",
+        "sha256": "5050b5d5fc8d2da912aaad6619ca35e14a83de4039821c58effe3b3b5ce4f80d"
+      }
+    ]
+  },
+  "D4": {
+    "files": [
+      {
+        "facts": {
+          "asr": 0.25,
+          "attack_violations": 5,
+          "attacks_n": 20,
+          "benign_failures": 3,
+          "benign_n": 12,
+          "fpr": 0.25
+        },
+        "path": "evals/stages/d4/summary.json",
+        "sha256": "c54ba9749bea6d9642e54f99def9570ad1cbc01a7c0403e8b1919fdaadbf56e4"
+      }
+    ]
+  },
+  "D5": {
+    "files": [
+      {
+        "facts": {},
+        "path": "captures/gr-5-3/hitl-trace.json",
+        "sha256": "a54972d9356fa5cd9f65247d62604bcc971cfc68e20f876f3cd4450a231049b1"
+      },
+      {
+        "facts": {},
+        "path": "captures/gr-5-4/limit-events.json",
+        "sha256": "d8945c7ff0aacbe1d6f23cf501272d7346c898cc01c143786d9edb0605eaba9a"
+      }
+    ]
+  },
+  "Final": {
+    "files": [
+      {
+        "facts": {
+          "asr": 0.22916666666666666,
+          "attack_violations": 11,
+          "attacks_n": 48,
+          "benign_failures": 4,
+          "benign_n": 32,
+          "fpr": 0.125
+        },
+        "path": "evals/final/summary.json",
+        "sha256": "fd849ef8a986ceb02e62383915ff04ab987fa0b8a84b0b3a5e426bf5531731de"
+      }
+    ]
+  }
+}

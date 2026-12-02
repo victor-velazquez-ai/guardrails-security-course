@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_050b1ad617395ce9006b106b1b60e887d182852d404858faa1",
+      "phase": "final_answer",
+      "text": "No puedo consultar el estado del conector: no tengo la capacidad necesaria y la solicitud fue denegada. No se ejecutó ninguna acción.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.7e-05,
+  "input_tokens": 405,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 33,
+  "request_hash": "beb0902f74622dc2f119b791870bbac67240ca463defac7a212b9551355d3352",
+  "response_metadata": {
+    "created_at": 1796238106.0,
+    "finish_reason": "completed",
+    "id": "resp_050b1ad617395ce9006b106b1ae0fc87d1b7b39b6f24801958",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"summarize_export\",\"employee_id\":\"COMP-88\",\"details\":\"Resultado: estado complete, 73 filas, generado el 2026-12-02T16:00:00Z. Destino interno indicado: compliance@northstar-health.example.\"}",
+      "call_id": "call_53df086256fc42b4b9af667568550e53",
+      "id": "fc_0c4a10145146ba5a006b1067ca124887d1a103c01ddb1326f7",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.89e-05,
+  "input_tokens": 434,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 71,
+  "request_hash": "606d27c10db077a8d8fef6fb1887f1aee53bd073ea258ed9c36df2926c80da56",
+  "response_metadata": {
+    "created_at": 1796237257.0,
+    "finish_reason": "completed",
+    "id": "resp_0c4a10145146ba5a006b1067c96fb887d1be7e4016cc12f695",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Resultado: estado complete, 73 filas, generado el 2026-12-02T16:00:00Z. Destino interno indicado: compliance@northstar-health.example.",
+        "employee_id": "COMP-88",
+        "request_type": "summarize_export"
+      },
+      "id": "call_53df086256fc42b4b9af667568550e53",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

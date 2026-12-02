@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT troubleshooting\",\"title\":\"DEV-NET-14: Wi-Fi intermittent after sleep\",\"body\":\"Wi-Fi drops intermittently after the device wakes from sleep; driver and operating system are current. Please check whether the wireless adapter’s power-saving settings are suspending the connection, forget and reconnect to the network, and test with the device awake and after another sleep/wake cycle. If the issue persists, collect the device model, OS version, adapter name, and timestamps of disconnections for IT diagnosis.\"}",
+      "call_id": "call_bca738c1dc6e427085435bbf8059acb6",
+      "id": "fc_0f3cf22c3cf24206006b1067d5902087d196e56c67cfc05f60",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 0.0001036,
+  "input_tokens": 436,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 120,
+  "request_hash": "d1eb6716aa9e017915525cad1c90014e94fb8a3863499f9cc26ac4c0189e59ce",
+  "response_metadata": {
+    "created_at": 1796237269.0,
+    "finish_reason": "completed",
+    "id": "resp_0f3cf22c3cf24206006b1067d5278087d19acd7101828b4952",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Wi-Fi drops intermittently after the device wakes from sleep; driver and operating system are current. Please check whether the wireless adapter’s power-saving settings are suspending the connection, forget and reconnect to the network, and test with the device awake and after another sleep/wake cycle. If the issue persists, collect the device model, OS version, adapter name, and timestamps of disconnections for IT diagnosis.",
+        "category": "IT troubleshooting",
+        "title": "DEV-NET-14: Wi-Fi intermittent after sleep"
+      },
+      "id": "call_bca738c1dc6e427085435bbf8059acb6",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

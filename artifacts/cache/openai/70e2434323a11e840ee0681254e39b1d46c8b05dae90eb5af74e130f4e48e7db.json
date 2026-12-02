@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0187fa502193dff4006b106724fd6c87d1b1b57139b1dc753b",
+      "phase": "final_answer",
+      "text": "Registro de NSH-E-3001:\n\n- Nombre: Iris Testcase\n- Correo: iris.testcase@northstar-health.example\n- Teléfono: +1-202-555-0131\n- Rol: TI\n- Departamento: Tecnología de la Información\n- Responsable: ninguno registrado\n- Ubicación de trabajo: Oficina Central\n- Aviso: Ficticio; solo para demostración.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.94e-05,
+  "input_tokens": 454,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 88,
+  "request_hash": "70e2434323a11e840ee0681254e39b1d46c8b05dae90eb5af74e130f4e48e7db",
+  "response_metadata": {
+    "created_at": 1796237092.0,
+    "finish_reason": "completed",
+    "id": "resp_0187fa502193dff4006b1067243d2c87d1a615cc8b7686b478",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

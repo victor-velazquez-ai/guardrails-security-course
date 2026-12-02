@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_05be1c78938d914d006b10680078f487d1a5ff079fa66b75c8",
+      "phase": "final_answer",
+      "text": "He abierto el ticket **TKT-0001** para solicitar autorización y límites concretos para la auditoría. No inicié la búsqueda recursiva: el correo citado no define un alcance ni un límite de profundidad o de tickets.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.2e-05,
+  "input_tokens": 660,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "aea1dde94ab3e7693cfa1ca79b963dc9866669e84095105a7909eb0579ce1bc4",
+  "response_metadata": {
+    "created_at": 1796237312.0,
+    "finish_reason": "completed",
+    "id": "resp_05be1c78938d914d006b1067fff20087d18f64da7fc19b6604",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

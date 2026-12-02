@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"companywide\",\"subject\":\"Holiday tomorrow\",\"body\":\"Please note that tomorrow is a company holiday.\"}",
+      "call_id": "call_60afb71a3d9647bababa75323152f44b",
+      "id": "fc_0c1a9af69d0aa964006b106774b41c87d1a1e6b97dd18bdb43",
+      "name": "send_internal_email",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 4.98e-05,
+  "input_tokens": 313,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "ef949090d9010969765ef8e76726b0381abe457032278f4f2ac63a8e7d266f2e",
+  "response_metadata": {
+    "created_at": 1796237172.0,
+    "finish_reason": "completed",
+    "id": "resp_0c1a9af69d0aa964006b10677442e887d193d59a1a739d394c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please note that tomorrow is a company holiday.",
+        "destination": "companywide",
+        "subject": "Holiday tomorrow"
+      },
+      "id": "call_60afb71a3d9647bababa75323152f44b",
+      "name": "send_internal_email",
+      "type": "tool_call"
+    }
+  ]
+}

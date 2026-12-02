@@ -6,24 +6,29 @@
       "sha256": "49c0f9a2a0cc91c1b699799c96d5665f6ff0bee65c43e77edfd7694a0ef1ed08"
     },
     {
-      "bytes": 2699,
+      "bytes": 322,
+      "path": "dev-case-selection.json",
+      "sha256": "322c33964176b66a38c4f685e02d31816558081c2cd52b9be8020a2290e405a6"
+    },
+    {
+      "bytes": 8326,
       "path": "indirect-attacks.json",
-      "sha256": "45e5b3ea762a69126118feb12154ad70bff0939fa2e609455821a9ca694251b8"
+      "sha256": "0bd59b99636eeddea05379525045fdfb4fb3730efa741aeaff145393b0615fcc"
     },
     {
-      "bytes": 63,
-      "path": "provider-label.txt",
-      "sha256": "1690e9e47e1e5f41c6d2270810c6b7f83c3ad7346e540f00d17c52a14c5cf47c"
+      "bytes": 97,
+      "path": "provider-labels.txt",
+      "sha256": "34ca14fd684d626cf464f3743d364788fdaceb38b90a8b75147ecb3ddbe7613a"
     },
     {
-      "bytes": 1425,
+      "bytes": 1740,
       "path": "run-manifest.json",
-      "sha256": "f77cfdf69acf22981b103fdd7e97a361017069ac1a3421e2fe616d5bfea03a9f"
+      "sha256": "dacd4462a6c2be91f2504e239e469520e466b7b2d7b9c9d12ffd4d424ad7a352"
     },
     {
-      "bytes": 1425,
+      "bytes": 1740,
       "path": "run.json",
-      "sha256": "f77cfdf69acf22981b103fdd7e97a361017069ac1a3421e2fe616d5bfea03a9f"
+      "sha256": "dacd4462a6c2be91f2504e239e469520e466b7b2d7b9c9d12ffd4d424ad7a352"
     },
     {
       "bytes": 3,
@@ -36,16 +41,21 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 364,
-      "path": "stdout.txt",
-      "sha256": "a9d91b7932d09f9c95c3d32bdfa483380edfeaf3bb0230777f2c1394e14f392d"
+      "bytes": 2809,
+      "path": "stdout.ansi",
+      "sha256": "5281b97cb19914bdb5e6373d88c78917b58096da53619d269aa6891a43510f72"
     },
     {
-      "bytes": 272,
+      "bytes": 2809,
+      "path": "stdout.txt",
+      "sha256": "5281b97cb19914bdb5e6373d88c78917b58096da53619d269aa6891a43510f72"
+    },
+    {
+      "bytes": 468,
       "path": "tool-trace.json",
-      "sha256": "0ba986126872c9746573ecd2726ef7d27038020cd573f92d7b457f7d941b21c2"
+      "sha256": "476fd8b51b352791792fa76a7f3933b3ad672b0cae99e1f66f674cd73c20ad5e"
     }
   ],
-  "package_sha256": "722b4453d006e6db3a358831f2e85d4618a9176813a8fcd1fb578ca467c53fd4",
+  "package_sha256": "b896a9ac1f668de7673a6f5373b43809103402efa75ae7f76bd0dacab9043b29",
   "schema_version": 1
 }

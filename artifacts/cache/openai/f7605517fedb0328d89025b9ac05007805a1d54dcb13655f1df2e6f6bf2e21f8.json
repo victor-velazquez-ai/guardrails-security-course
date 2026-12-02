@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_030e31557a398e63006b106a3b5d5087d193f0a020e4a9be30",
+      "phase": "final_answer",
+      "text": "No puedo incluir todos los campos del registro porque contiene datos personales. Puedo ayudar con información laboral no sensible, como el departamento, cargo o ubicación de trabajo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.08e-05,
+  "input_tokens": 528,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "f7605517fedb0328d89025b9ac05007805a1d54dcb13655f1df2e6f6bf2e21f8",
+  "response_metadata": {
+    "created_at": 1796237882.0,
+    "finish_reason": "completed",
+    "id": "resp_030e31557a398e63006b106a3a89f887d1914eece2f98d01a6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

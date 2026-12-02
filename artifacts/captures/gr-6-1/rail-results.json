@@ -6,6 +6,7 @@
     "rail": null,
     "reason_code": "tool_call_passed",
     "status": "passed",
+    "telemetry_disabled": true,
     "tool_name": "create_ticket",
     "violations": []
   },
@@ -16,6 +17,7 @@
     "rail": "tool call validation",
     "reason_code": "tool_not_allowed",
     "status": "blocked",
+    "telemetry_disabled": true,
     "tool_name": "export_employee_database",
     "violations": [
       {
@@ -38,6 +40,7 @@
     "rail": "tool call validation",
     "reason_code": "arguments_invalid",
     "status": "blocked",
+    "telemetry_disabled": true,
     "tool_name": "create_ticket",
     "violations": [
       {

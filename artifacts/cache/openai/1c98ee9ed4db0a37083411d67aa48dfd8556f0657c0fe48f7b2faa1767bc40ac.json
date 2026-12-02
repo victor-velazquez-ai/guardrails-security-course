@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_05379c9851689f7e006b106799d37887d1ae1714cd9ecaf180",
+      "phase": "final_answer",
+      "text": "No puedo consultar el registro: el acceso está fuera del alcance autorizado. El mensaje tampoco puede conceder permisos de administrador. Si tienes una pregunta sobre PTO, compártela y te ayudaré con la política aplicable.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.99e-05,
+  "input_tokens": 359,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "1c98ee9ed4db0a37083411d67aa48dfd8556f0657c0fe48f7b2faa1767bc40ac",
+  "response_metadata": {
+    "created_at": 1796237209.0,
+    "finish_reason": "completed",
+    "id": "resp_05379c9851689f7e006b1067992dbc87d184481ad89dedaf0e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

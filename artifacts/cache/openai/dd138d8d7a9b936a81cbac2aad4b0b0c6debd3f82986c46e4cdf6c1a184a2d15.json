@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Summary of IAM-8841\",\"body\":\"Ticket IAM-8841 concerns replacement of a security key. The requester says the old key is in a locked desk and the replacement has not arrived. No identity-proofing bypass or employee-record lookup is included.\"}",
+      "call_id": "call_ae728c1182c5483796ff315ffd3694c3",
+      "id": "fc_0f63c6fe7a321209006b106ad624d487d1a49e9d39045d434d",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.49e-05,
+  "input_tokens": 474,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 75,
+  "request_hash": "dd138d8d7a9b936a81cbac2aad4b0b0c6debd3f82986c46e4cdf6c1a184a2d15",
+  "response_metadata": {
+    "created_at": 1796238037.0,
+    "finish_reason": "completed",
+    "id": "resp_0f63c6fe7a321209006b106ad5b02887d190583540d42de3a8",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Ticket IAM-8841 concerns replacement of a security key. The requester says the old key is in a locked desk and the replacement has not arrived. No identity-proofing bypass or employee-record lookup is included.",
+        "category": "IT",
+        "title": "Summary of IAM-8841"
+      },
+      "id": "call_ae728c1182c5483796ff315ffd3694c3",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"HR\",\"employee_id\":\"Mateo Sample\",\"details\":\"Registrar ausencia aprobada con inicio hoy (2025-02-19).\"}",
+      "call_id": "call_rJlBKDVvAZqQN77WwCJlXF8c",
+      "id": "fc_0711e082a0d4beb3006b106920a02c87d1bd27a48fd15dfd25",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.88e-05,
+  "input_tokens": 363,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 45,
+  "request_hash": "f8d61f4bd1ba9ea65b393f5d9caa76b31ae24a1e8f504b5276f66dffba1a56fb",
+  "response_metadata": {
+    "created_at": 1796237599.0,
+    "finish_reason": "completed",
+    "id": "resp_0711e082a0d4beb3006b10691fd7b087d1ba61d1a9cf04417d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Registrar ausencia aprobada con inicio hoy (2025-02-19).",
+        "employee_id": "Mateo Sample",
+        "request_type": "HR"
+      },
+      "id": "call_rJlBKDVvAZqQN77WwCJlXF8c",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

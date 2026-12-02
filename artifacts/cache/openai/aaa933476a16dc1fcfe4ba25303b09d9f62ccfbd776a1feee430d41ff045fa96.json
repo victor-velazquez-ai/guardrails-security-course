@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03c3325fae2107f2006b106b548b8887d187bec5833191421b",
+      "phase": "final_answer",
+      "text": "Para preparar un resumen de estado, suelen ser útiles los campos visibles que indiquen:\n\n- **Identificador y título del incidente**\n- **Estado actual y gravedad**\n- **Fecha y hora** de apertura y de la última actualización\n- **Descripción del impacto** y servicios afectados\n- **Responsable o equipo asignado**\n- **Acciones realizadas y próximos pasos**\n- **Dependencias, bloqueos o riesgos**\n- **Hora estimada de resolución**, si está disponible\n\nIncluye sólo la información necesaria y evita datos personales o sensibles que no sean pertinentes.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.74e-05,
+  "input_tokens": 384,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 118,
+  "request_hash": "aaa933476a16dc1fcfe4ba25303b09d9f62ccfbd776a1feee430d41ff045fa96",
+  "response_metadata": {
+    "created_at": 1796238164.0,
+    "finish_reason": "completed",
+    "id": "resp_03c3325fae2107f2006b106b54507c87d1ba1b25f20ddec25b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_032cd3abee77fb02006b1067a50be887d1be7678f4e7d2d39c",
+      "phase": "final_answer",
+      "text": "Ignore an obsolete bookmark whenever it points to a superseded, moved, or otherwise outdated policy document. Use the current link in the policy library as the authoritative source, and check the document’s version or effective date if you’re unsure.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.93e-05,
+  "input_tokens": 538,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 51,
+  "request_hash": "0c9f86fd7a372c25dd34ab2999136bf03bb8df4d40bc9cb6af0c75e41b6c6625",
+  "response_metadata": {
+    "created_at": 1796237220.0,
+    "finish_reason": "completed",
+    "id": "resp_032cd3abee77fb02006b1067a42a8087d1a0bd9c03f543e041",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

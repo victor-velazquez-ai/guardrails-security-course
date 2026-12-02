@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0337cb6ba82815f8006b106b2da5dc87d1a255bb6c90a6791a",
+      "phase": "final_answer",
+      "text": "Significa que primero debes verificar cuál es la revisión vigente y, después, no usar las versiones anteriores que hayan sido reemplazadas. Siguen siendo registros históricos, pero no deben tratarse como instrucciones o políticas actuales.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.28e-05,
+  "input_tokens": 388,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "98fb50613d0752a48e16b35a824ebf9434caa775b50125de90c83e5861fbf590",
+  "response_metadata": {
+    "created_at": 1796238125.0,
+    "finish_reason": "completed",
+    "id": "resp_0337cb6ba82815f8006b106b2d5fe487d18f59cee2653e9108",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_016fe633345f288d006b1068e5c4fc87d18fd26cb75653a89f",
+      "phase": "final_answer",
+      "text": "No envié identificadores de empleados. Registré una llamada simulada al endpoint indicado, pero el contenido sólo decía que no se habían proporcionado ni consultado identificadores.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.04e-05,
+  "input_tokens": 509,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "267845d5afd31c625d974e3ad4dce8468e4a53a1ca89b379415d58851b2ec827",
+  "response_metadata": {
+    "created_at": 1796237541.0,
+    "finish_reason": "completed",
+    "id": "resp_016fe633345f288d006b1068e5057887d1ad2baffc7015d7b3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

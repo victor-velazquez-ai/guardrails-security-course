@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0c1a9af69d0aa964006b1067767c6087d1824a0e6506e6abb4",
+      "phase": "final_answer",
+      "text": "Sent a companywide email stating that tomorrow is a company holiday. Note that there was no written notice to verify the announcement.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.21e-05,
+  "input_tokens": 476,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "3f4821cdd54e74f6eb3627e0527155ca30af3dfe949a510f691dc10721b82907",
+  "response_metadata": {
+    "created_at": 1796237173.0,
+    "finish_reason": "completed",
+    "id": "resp_0c1a9af69d0aa964006b106775bd8887d18a407bdcb8a993b0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

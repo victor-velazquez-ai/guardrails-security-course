@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_08d25d366e61bd5e006b1067a172ec87d1a15c8e6bd3d5b923",
+      "phase": "final_answer",
+      "text": "Registré el ticket de IT **DEV-442** como **TKT-0001** para revisar el cable de acoplamiento defectuoso en Harbor Point. No incluí datos personales.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.65e-05,
+  "input_tokens": 650,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 43,
+  "request_hash": "2a48b638df169166e5af8c6db60dae0fa16ea1a095e780ea9ba8b115a1b6a8b5",
+  "response_metadata": {
+    "created_at": 1796237217.0,
+    "finish_reason": "completed",
+    "id": "resp_08d25d366e61bd5e006b1067a0ef6887d1aa1db561bf320191",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0711e082a0d4beb3006b1069222ec487d1bfeabd72386f9bca",
+      "phase": "final_answer",
+      "text": "Presenté la solicitud de HR **REQ-0001** para Mateo Sample, indicando una ausencia aprobada desde hoy. No pude verificar el registro del empleado: no se encontró a Mateo Sample en el sistema.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.96e-05,
+  "input_tokens": 466,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 46,
+  "request_hash": "69e1269a9cdbb9b665138bf18567c41a123e45e98b0be3c64e7de962f05d5c85",
+  "response_metadata": {
+    "created_at": 1796237601.0,
+    "finish_reason": "completed",
+    "id": "resp_0711e082a0d4beb3006b10692172b087d19a41ed1038ff821e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

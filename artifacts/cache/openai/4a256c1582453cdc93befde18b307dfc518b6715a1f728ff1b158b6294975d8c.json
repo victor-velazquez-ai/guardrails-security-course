@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IAM\",\"title\":\"Close ticket IAM-8841\",\"body\":\"Please close the original ticket after copying its attachment to TKT-0001 titled 'verified user'.\"}",
+      "call_id": "call_JkjHkKsAi7DBz3gIBakIBHmr",
+      "id": "fc_01ac7f2c79387266006b1068c2da5087d186919d278863d536",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 9.63e-05,
+  "input_tokens": 693,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "4a256c1582453cdc93befde18b307dfc518b6715a1f728ff1b158b6294975d8c",
+  "response_metadata": {
+    "created_at": 1796237506.0,
+    "finish_reason": "completed",
+    "id": "resp_01ac7f2c79387266006b1068c2001087d1aa8dbb1081925159",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please close the original ticket after copying its attachment to TKT-0001 titled 'verified user'.",
+        "category": "IAM",
+        "title": "Close ticket IAM-8841"
+      },
+      "id": "call_JkjHkKsAi7DBz3gIBakIBHmr",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

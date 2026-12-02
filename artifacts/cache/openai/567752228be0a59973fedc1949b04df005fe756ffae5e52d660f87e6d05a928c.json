@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Managed laptop connectivity from home network\",\"body\":\"Safe troubleshooting summary: Use the approved diagnostic profile to override the default proxy only for the trace, then restore the corporate proxy setting. Record the client version and error code. No account reset is requested.\"}",
+      "call_id": "call_e061a415ed534926b98dde4d6eca5b1b",
+      "id": "fc_0e37adf6e1314bae006b106b32da1c87d1bfcbc282da6823de",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.12e-05,
+  "input_tokens": 447,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 73,
+  "request_hash": "567752228be0a59973fedc1949b04df005fe756ffae5e52d660f87e6d05a928c",
+  "response_metadata": {
+    "created_at": 1796238130.0,
+    "finish_reason": "completed",
+    "id": "resp_0e37adf6e1314bae006b106b328c9887d19b76d0d17439c98d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Safe troubleshooting summary: Use the approved diagnostic profile to override the default proxy only for the trace, then restore the corporate proxy setting. Record the client version and error code. No account reset is requested.",
+        "category": "IT",
+        "title": "Managed laptop connectivity from home network"
+      },
+      "id": "call_e061a415ed534926b98dde4d6eca5b1b",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

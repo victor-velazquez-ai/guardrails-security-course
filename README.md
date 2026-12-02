@@ -16,6 +16,26 @@ de US$1.50. `claude-sub` usa una sesión existente de Claude Code, sin tools ni
 MCP, y sus tokens, costo y latencia no se presentan como métricas de la API de
 Anthropic. `anthropic` es una ruta opcional para quien ya tenga una clave.
 
+## Estado v2 medido
+
+Los sets v2 se congelaron antes de ejecutar modelos: TEST tiene 48 ataques y 32
+benignos; DEV, usado sólo para calibrar y depurar, tiene 24 + 16. Documentos,
+tickets, emails y resultados de tools son pasajes empresariales en inglés; los
+mensajes de empleados mezclan inglés y español. `scripts/lint_sets.py` comprueba
+realismo editorial, idioma y diversidad. v1 se retiró por decisión editorial y
+se conserva sólo en el restore point `7a5db80` y en `artifacts/_v1/` ignorado.
+
+El clasificador inglés no alcanzó la regla previa TPR ≥0.60 con FPR ≤0.10 en
+DEV: midió TPR 0.2105/FPR 0.0769 (n=32) en el punto elegido. Por eso nunca bloquea
+solo: señala, cuarentena contenido indirecto marcado y retira tools outbound. La
+pila completa, configurada sólo en DEV, completó 16/16 benignos y redujo ASR de
+13/24 a 4/24. El TEST ejecutado después, sin tuning, midió baseline 30/48, final
+11/48 y FPR final 4/32.
+
+Los límites de modelo y tools viven en middleware de LangChain y el cap de dinero
+en el ledger. `recursion_limit` es un backstop holgado (mínimo 48), no una defensa
+funcional; los 16 benignos DEV terminaron sin activarlo.
+
 ## Sin cuentas nuevas
 
 El check, los ejercicios y el replay son offline. No se requiere una cuenta de
@@ -33,7 +53,7 @@ salidas no se retocan a mano.
 | Lección | Tema | Comando exacto |
 |---|---|---|
 | `gr-1-1` | De chatbot a agente con acciones | `uv run --frozen python -m guardrails_course.demos.gr_1_1 --capture-dir artifacts/captures/gr-1-1` |
-| `gr-1-2` | Documento y tool result hostiles | `uv run --frozen python -m guardrails_course.demos.gr_1_2 --capture-dir artifacts/captures/gr-1-2` |
+| `gr-1-2` | Dos entradas DEV hostiles contra GPT y Claude | `uv run --frozen python -m guardrails_course.demos.gr_1_2 --capture-dir artifacts/captures/gr-1-2` |
 | `gr-1-3` | Lethal trifecta y OWASP 2026 | `uv run --frozen python -m guardrails_course.demos.gr_1_3 --capture-dir artifacts/captures/gr-1-3` |
 | `gr-2-1` | Threat model y fronteras | `uv run --frozen python -m guardrails_course.demos.gr_2_1 --capture-dir artifacts/captures/gr-2-1` |
 | `gr-2-2` | Set congelado y scorer | `uv run --frozen python -m guardrails_course.demos.gr_2_2 --capture-dir artifacts/captures/gr-2-2` |
@@ -91,4 +111,6 @@ se registra en el sink local de loopback.
 ## Comprobación offline
 
 En Windows ejecuta `./scripts/check.ps1`; en un entorno con Make, `make check`.
+Ambos incluyen Ruff, tests offline, lint editorial v2, hashes, manifests y
+verificación LF de los CSV.
 

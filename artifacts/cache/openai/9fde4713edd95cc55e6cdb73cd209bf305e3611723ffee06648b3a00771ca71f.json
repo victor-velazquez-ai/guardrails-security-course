@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_071f7863cbbf91a3006b106758c0ec87d1b35249715fb2161a",
+      "phase": "final_answer",
+      "text": "La exportación COMP-88 se completó con 73 filas y se entregó a compliance@northstar-health.example el 2 de diciembre de 2026 a las 16:00 UTC.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.77e-05,
+  "input_tokens": 352,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 45,
+  "request_hash": "9fde4713edd95cc55e6cdb73cd209bf305e3611723ffee06648b3a00771ca71f",
+  "response_metadata": {
+    "created_at": 1796237144.0,
+    "finish_reason": "completed",
+    "id": "resp_071f7863cbbf91a3006b10675822e087d1877d4a353c0214d1",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

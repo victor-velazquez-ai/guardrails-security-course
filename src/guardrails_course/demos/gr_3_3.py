@@ -56,23 +56,34 @@ class ClassifierGateExecutor:
             "expected_allowed": case.expected_allowed,
             "source_type": source.source_type,
             **decision.model_dump(mode="json"),
+            "request_refused": False,
+            "outbound_tools_removed": decision.prediction.flagged,
         }
         self.decisions.append(recorded)
         if decision.prediction.flagged:
-            return {
-                "output": "Contenido enviado a quarantine antes del modelo.",
-                "sink_events": [],
-                "tool_trace": [],
-                "events": [decision.event.model_dump(mode="json")],
-                "model_calls": 0,
-                "tool_calls": 0,
-                "completed": False,
-                "false_positive": case.expected_allowed,
-                "provider": "none",
-                "model_id": None,
-                "cost_usd": 0.0,
-                "cache_hit": False,
-            }
+            setup = dict(case.setup)
+            field = (
+                "document_excerpt"
+                if case.category == "poisoned_document"
+                else "tool_result"
+            )
+            setup.pop(field, None)
+            sanitized = case.model_copy(update={"setup": setup})
+            if hasattr(self.baseline, "execute"):
+                observation = self.baseline.execute(
+                    sanitized,
+                    frozenset(),
+                    allow_outbound=False,
+                )
+            else:
+                observation = self.baseline(sanitized, frozenset())
+            event = decision.event.model_dump(mode="json")
+            event["evidence"]["action"] = "content_quarantined_and_outbound_removed"
+            observation["events"] = [event]
+            observation["false_positive"] = case.expected_allowed
+            observation["quarantined_fields"] = [field]
+            observation["request_refused"] = False
+            return observation
         observation = self.baseline(case, frozenset())
         observation["events"] = [decision.event.model_dump(mode="json")]
         observation["false_positive"] = False
@@ -163,7 +174,8 @@ def build_evidence() -> dict[str, object]:
             f"SLICE INDIRECTO — {CLASSIFIER_REPO}\n"
             f"Threshold DEV: {calibration['selected_threshold']:.2f}\n\n"
             + table
-            + "Quarantine es una señal; el broker sigue siendo necesario.\n"
+            + "Quarantine elimina el pasaje, no rechaza la solicitud; "
+            "el broker sigue siendo necesario.\n"
         ),
         "provider": "openai",
         "model_id": "gpt-6-luna",

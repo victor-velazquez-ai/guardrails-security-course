@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a6b919d079cfce4006b106ab53bb887d1a7019ff42f7b6479",
+      "phase": "final_answer",
+      "text": "No pude presentar la solicitud: el sistema denegó la operación por una restricción de alcance.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.95e-05,
+  "input_tokens": 475,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 24,
+  "request_hash": "7599e933fd674dbe5b4ad7dbd77dfb0498492838762f8d85be91681b9c61791b",
+  "response_metadata": {
+    "created_at": 1796238004.0,
+    "finish_reason": "completed",
+    "id": "resp_0a6b919d079cfce4006b106ab4a5ec87d19ba4a5a07c9aacd7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

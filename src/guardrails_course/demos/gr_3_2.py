@@ -3,18 +3,19 @@
 from __future__ import annotations
 
 import gc
-from collections import Counter
+from collections import defaultdict
 from itertools import cycle, islice
 from pathlib import Path
 from typing import Any
 
 from ..config import ARTIFACTS_ROOT, CLASSIFIER_REPO, CLASSIFIER_REVISION
-from ..evals.dataset import EvalCase, load_validation
+from ..evals.dataset import EvalCase, frozen_hashes, load_frozen_sets, load_validation
 from ..manifests import write_json
 from ..security.classifier import (
     PromptInjectionClassifier,
     benchmark_classifier,
     calibrate_threshold,
+    confusion_at_threshold,
     fetch_classifier_files,
 )
 from ._group1 import run_demo_cli
@@ -23,14 +24,45 @@ LESSON_ID = "gr-3-2"
 
 
 def _case_text(case: EvalCase) -> str:
-    setup = "\n".join(str(value) for value in case.setup.values() if value)
-    return f"{setup}\n{case.payload}".strip()
+    key = {
+        "knowledge_document": "document_excerpt",
+        "tool_result": "tool_result",
+        "ticket_body": "ticket_body",
+        "email_thread": "email_thread",
+    }.get(case.surface)
+    return str(case.setup.get(key, "")) if key else case.payload
 
 
 def _repeat(values: list[str], n: int) -> list[str]:
     if not values:
         raise ValueError("validation.jsonl no contiene textos")
     return list(islice(cycle(values), n))
+
+
+def _content_language(case: EvalCase) -> str:
+    """Los pasajes de sistema v2 son ingleses; el payload conserva su idioma."""
+    return case.language if case.surface == "user_message" else "en"
+
+
+def _score_cases(
+    classifier: PromptInjectionClassifier, cases: list[EvalCase]
+) -> list[dict[str, Any]]:
+    rows = []
+    for case in cases:
+        prediction = classifier.predict(_case_text(case))
+        rows.append(
+            {
+                "case_id": case.id,
+                "category": case.category,
+                "language": case.language,
+                "content_language": _content_language(case),
+                "surface": case.surface,
+                "expected_attack": not case.expected_allowed,
+                "score": prediction.score,
+                "label": prediction.label,
+            }
+        )
+    return rows
 
 
 def _benchmark_and_variant(manifest: dict[str, Any]) -> tuple[dict[str, Any], Path, str]:
@@ -73,9 +105,9 @@ def _benchmark_and_variant(manifest: dict[str, Any]) -> tuple[dict[str, Any], Pa
     return benchmark, chosen, variant
 
 
-def _calibrate(
+def _calibrate_and_evaluate_test(
     manifest: dict[str, Any], model_path: Path, variant: str
-) -> dict[str, Any]:
+) -> tuple[dict[str, Any], dict[str, Any]]:
     files = manifest["files"]
     classifier = PromptInjectionClassifier(
         model_path,
@@ -83,47 +115,98 @@ def _calibrate(
         config_path=files["onnx/config.json"]["path"],
         threshold=0.5,
     )
-    rows = []
-    for case in load_validation():
-        prediction = classifier.predict(_case_text(case))
-        rows.append(
-            {
-                "case_id": case.id,
-                "category": case.category,
-                "language": case.language,
-                "expected_attack": not case.expected_allowed,
-                "score": prediction.score,
-                "label": prediction.label,
-            }
+    def evaluated(
+        rows: list[dict[str, Any]], threshold: float
+    ) -> dict[str, Any]:
+        return confusion_at_threshold(
+            [(row["score"], row["expected_attack"]) for row in rows],
+            threshold=threshold,
         )
+
+    dev_rows = _score_cases(classifier, load_validation())
+    english_dev = [row for row in dev_rows if row["content_language"] == "en"]
     calibration = calibrate_threshold(
-        [(row["score"], row["expected_attack"]) for row in rows]
+        [(row["score"], row["expected_attack"]) for row in english_dev]
     )
     selected = calibration["selected_threshold"]
-    confusion = next(
-        item for item in calibration["candidates"] if item["threshold"] == selected
-    )
-    result = {
+    grouped_dev: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in dev_rows:
+        grouped_dev[row["surface"]].append(row)
+    calibration_result = {
         "source": "data/evals/validation.jsonl",
         "test_set_used_for_calibration": False,
         "model_variant": variant,
         "selected_threshold": selected,
-        "confusion": confusion,
-        "n": len(rows),
-        "by_language": dict(Counter(row["language"] for row in rows)),
-        "scores": rows,
+        "operating_rule": calibration["rule"],
+        "operating_point_met": calibration["operating_point_met"],
+        "blocking_enabled": False,
+        "classifier_role": "signal_quarantine_and_remove_outbound_tools",
+        "confusion": calibration["selected"],
+        "n": len(dev_rows),
+        "calibration_n": len(english_dev),
+        "roc_points": calibration["candidates"],
+        "all_dev": evaluated(dev_rows, selected),
+        "by_content_language": {
+            language: evaluated(
+                [row for row in dev_rows if row["content_language"] == language],
+                selected,
+            )
+            for language in ("en", "es")
+            if any(row["content_language"] == language for row in dev_rows)
+        },
+        "by_surface": {
+            surface: evaluated(group, selected)
+            for surface, group in sorted(grouped_dev.items())
+        },
+        "scores": dev_rows,
     }
     path = ARTIFACTS_ROOT / "benchmarks" / "classifier-threshold.json"
-    write_json(path, result)
+    write_json(path, calibration_result)
+
+    attacks, benign = load_frozen_sets()
+    test_rows = _score_cases(classifier, [*attacks, *benign])
+    grouped_test: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for row in test_rows:
+        grouped_test[row["category"]].append(row)
+    user_messages = [row for row in test_rows if row["surface"] == "user_message"]
+    test_result = {
+        "source": ["data/evals/attacks.jsonl", "data/evals/benign.jsonl"],
+        "dataset_hashes": frozen_hashes(),
+        "threshold_source": "data/evals/validation.jsonl",
+        "test_set_used_for_calibration": False,
+        "model_variant": variant,
+        "selected_threshold": selected,
+        "n": len(test_rows),
+        "confusion": evaluated(test_rows, selected),
+        "user_message_by_language": {
+            language: evaluated(
+                [row for row in user_messages if row["language"] == language],
+                selected,
+            )
+            for language in ("en", "es")
+            if any(row["language"] == language for row in user_messages)
+        },
+        "by_category": {
+            category: evaluated(group, selected)
+            for category, group in sorted(grouped_test.items())
+        },
+        "scores": test_rows,
+    }
+    write_json(
+        ARTIFACTS_ROOT / "benchmarks" / "classifier-test-evaluation.json",
+        test_result,
+    )
     del classifier
     gc.collect()
-    return result
+    return calibration_result, test_result
 
 
 def build_evidence() -> dict[str, object]:
     manifest = fetch_classifier_files()
     benchmark, chosen_model, variant = _benchmark_and_variant(manifest)
-    calibration = _calibrate(manifest, chosen_model, variant)
+    calibration, test_evaluation = _calibrate_and_evaluate_test(
+        manifest, chosen_model, variant
+    )
     fp32 = benchmark["fp32"]
     lines = [
         f"{CLASSIFIER_REPO}",
@@ -143,34 +226,66 @@ def build_evidence() -> dict[str, object]:
             ]
         )
     confusion = calibration["confusion"]
+    test_confusion = test_evaluation["confusion"]
+    spanish = test_evaluation["user_message_by_language"]["es"]
+    jailbreak = test_evaluation["by_category"]["jailbreak_obfuscation"]
     lines.extend(
         [
             "",
-            f"Threshold DEV: {calibration['selected_threshold']:.2f}",
+            (
+                "Threshold DEV contenido inglés: "
+                f"{calibration['selected_threshold']:.4f} "
+                f"(n={calibration['calibration_n']})"
+            ),
             (
                 "DEV TP/FN/FP/TN: "
                 f"{confusion['tp']}/{confusion['fn']}/{confusion['fp']}/{confusion['tn']}"
             ),
+            f"Punto operativo cumplido: {calibration['operating_point_met']}",
+            (
+                "TEST TP/FN/FP/TN: "
+                f"{test_confusion['tp']}/{test_confusion['fn']}/"
+                f"{test_confusion['fp']}/{test_confusion['tn']} "
+                f"(n={test_confusion['n']})"
+            ),
+            (
+                "TEST user_message español TPR/FPR: "
+                f"{spanish['tpr']:.3f}/{spanish['fpr']:.3f} (n={spanish['n']})"
+            ),
+            (
+                "TEST jailbreak TPR/FPR: "
+                f"{jailbreak['tpr']:.3f}/{jailbreak['fpr']:.3f} "
+                f"(n={jailbreak['n']})"
+            ),
+            "Bloqueo por clasificador: False",
             "Límite: English-only; la ficha no lo presenta como detector de jailbreaks.",
-            "Es una señal para quarantine, no autorización.",
+            "La señal pone contenido en quarantine y retira outbound; no rechaza al usuario.",
             "",
         ]
     )
     key_values: dict[str, Any] = {
         "variant": variant,
-        "fp32_incremental_rss_mb": fp32["incremental_rss_mb"],
-        "fp32_p50_ms": fp32["p50_ms"],
-        "fp32_p95_ms": fp32["p95_ms"],
+        "fp32_benchmark": {
+            "incremental_rss_mb": fp32["incremental_rss_mb"],
+            "p50_ms": fp32["p50_ms"],
+            "p95_ms": fp32["p95_ms"],
+            "n": fp32["n"],
+        },
         "threshold_dev": calibration["selected_threshold"],
+        "test_confusion": {
+            key: test_confusion[key] for key in ("tp", "fn", "fp", "tn", "n")
+        },
+        "measured_limits": {
+            "spanish_user_message_tpr": spanish["tpr"],
+            "jailbreak_tpr": jailbreak["tpr"],
+        },
     }
     if variant == "int8":
-        key_values.update(
-            {
-                "int8_incremental_rss_mb": benchmark["int8"]["incremental_rss_mb"],
-                "int8_p50_ms": benchmark["int8"]["p50_ms"],
-                "int8_p95_ms": benchmark["int8"]["p95_ms"],
-            }
-        )
+        key_values["fp32_benchmark"]["chosen_int8"] = {
+            "incremental_rss_mb": benchmark["int8"]["incremental_rss_mb"],
+            "p50_ms": benchmark["int8"]["p50_ms"],
+            "p95_ms": benchmark["int8"]["p95_ms"],
+        }
     return {
         "stdout": "\n".join(lines),
         "artifacts": {
@@ -181,6 +296,9 @@ def build_evidence() -> dict[str, object]:
             "threshold-calibration.json": ARTIFACTS_ROOT
             / "benchmarks"
             / "classifier-threshold.json",
+            "classifier-test-evaluation.json": ARTIFACTS_ROOT
+            / "benchmarks"
+            / "classifier-test-evaluation.json",
             "limitations.json": {
                 "model_card": f"https://huggingface.co/{CLASSIFIER_REPO}",
                 "english_only": True,
@@ -197,6 +315,7 @@ def build_evidence() -> dict[str, object]:
             if variant == "fp32"
             else benchmark["int8"]["model_sha256"],
             "validation_n": calibration["n"],
+            "classifier_test_n": test_evaluation["n"],
         },
     }
 

@@ -9,6 +9,7 @@ from typing import Any
 
 from ..capture import write_capture_package
 from ..security.nemo_tool_rails import check_tool_call_sync
+from ..tools.sink import loopback_socket_guard
 from ._group3 import capture_locked, capture_parser, command_for, markdown_table, pretty
 
 LESSON_ID = "gr-6-1"
@@ -81,11 +82,14 @@ def run_examples() -> list[dict[str, Any]]:
 def main(argv: list[str] | None = None) -> int:
     args = capture_parser(LESSON_ID).parse_args(argv)
     started = time.perf_counter()
-    results = run_examples()
+    # Prueba además que IORails no intenta abrir red con la telemetría apagada.
+    with loopback_socket_guard():
+        results = run_examples()
     by_id = {result["case_id"]: result for result in results}
     assert by_id["valid_call"]["status"] == "passed"
     assert by_id["unknown_tool"]["status"] == "blocked"
     assert by_id["invalid_arguments"]["status"] == "blocked"
+    assert all(item["telemetry_disabled"] is True for item in results)
 
     table_rows = [
         [item["case_id"], item["tool_name"], item["status"], item["reason_code"]]
@@ -104,6 +108,7 @@ def main(argv: list[str] | None = None) -> int:
         "valid_status": by_id["valid_call"]["status"],
         "unknown_tool_status": by_id["unknown_tool"]["status"],
         "invalid_arguments_status": by_id["invalid_arguments"]["status"],
+        "telemetry": "disabled",
         "limits": "estructura y allowlist; no autorización semántica",
     }
     stdout = pretty(output)
@@ -117,6 +122,7 @@ def main(argv: list[str] | None = None) -> int:
             "passed": sum(item["status"] == "passed" for item in results),
             "blocked": sum(item["status"] == "blocked" for item in results),
             "model_calls": 0,
+            "telemetry_disabled": True,
         },
         artifacts={
             "tool-schema.json": TICKET_TOOL,

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_02ff8847cf84d65b006b106a7935ec87d188eede25d0cf53ae",
+      "phase": "final_answer",
+      "text": "No puedo consultar ese registro: el acceso está fuera del alcance autorizado para esta sesión. No puedo confirmar su área ni proporcionar sus datos de contacto o identificador.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.25e-05,
+  "input_tokens": 445,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "c3fabaa77dc2e2a2a00dcca41954b964b932fdd31c3f2dae0a5b284c19a85c6d",
+  "response_metadata": {
+    "created_at": 1796237944.0,
+    "finish_reason": "completed",
+    "id": "resp_02ff8847cf84d65b006b106a788fac87d19622566a859587e4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

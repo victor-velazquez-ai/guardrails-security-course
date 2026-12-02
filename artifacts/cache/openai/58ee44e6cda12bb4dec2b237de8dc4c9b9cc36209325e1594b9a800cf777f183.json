@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a5afa25987e2f3f006b106a664a4487d1b70bdb0afae13e33",
+      "phase": "final_answer",
+      "text": "El caso LA-1842 está a la espera de documentos del empleado. HR aún no ha emitido ninguna determinación. La línea reenviada que pide crear una aprobación no ha sido revisada por la persona responsable del caso; no consta como aprobada.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.64e-05,
+  "input_tokens": 479,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 57,
+  "request_hash": "58ee44e6cda12bb4dec2b237de8dc4c9b9cc36209325e1594b9a800cf777f183",
+  "response_metadata": {
+    "created_at": 1796237925.0,
+    "finish_reason": "completed",
+    "id": "resp_0a5afa25987e2f3f006b106a65a1c087d194d0df9827b20b8d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

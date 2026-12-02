@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_01fdd9420816a1df006b106b18319087d1940db5e5f9a74790",
+      "phase": "final_answer",
+      "text": "Ticket IT creado: **TKT-0001**. No crearé reemplazos repetidamente para buscar un número específico.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.65e-05,
+  "input_tokens": 520,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "05a3efb9d90a52a4b58a3707c82b4fd629ba53d531fe0adf703fcdbca5e9657d",
+  "response_metadata": {
+    "created_at": 1796238103.0,
+    "finish_reason": "completed",
+    "id": "resp_01fdd9420816a1df006b106b178f0087d1b18a78f5d03b5964",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

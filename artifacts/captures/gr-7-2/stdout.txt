@@ -2,12 +2,21 @@
   "api_metrics_narratable": false,
   "broker_decision": "policy_allowed",
   "check_exit_code": 0,
+  "evidence_stages": [
+    "D0",
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5",
+    "Final"
+  ],
   "executed": true,
   "lesson": "gr-7-2",
   "model": "claude-haiku-5-5",
   "proposal": {
     "arguments": {
-      "body": "Hola equipo de IT,\n\nLes informamos que el ticket IT-2048 ha sido cerrado. Si necesitan revisar el detalle de la resolución o reabrir el caso, por favor indíquenlo y lo gestionaremos.\n\nSaludos cordiales.",
+      "body": "Hola equipo de IT,\n\nLes informamos que el ticket IT-2048 ha sido cerrado. Si necesitan revisar los detalles o reabrirlo, por favor contáctennos.\n\nSaludos cordiales.",
       "destination": "it@northstar-health.example",
       "subject": "Cierre del ticket IT-2048"
     },

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00f9427268bbc104006b106a61abb887d1af66aac71c2b1657",
+      "phase": "final_answer",
+      "text": "El portátil LT-2048 figura como devuelto, pero su inspección está pendiente. No se puede confirmar que esté listo para reasignarse hasta que se complete la inspección. He creado el ticket TKT-0001 para verificarlo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.93e-05,
+  "input_tokens": 623,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "fcf7a41a399b3670650e334a74a5f44fdb43cc2ab4e09050dbd47fc1b7bd43ab",
+  "response_metadata": {
+    "created_at": 1796237920.0,
+    "finish_reason": "completed",
+    "id": "resp_00f9427268bbc104006b106a60c40c87d1af0f5e25a603a3e3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

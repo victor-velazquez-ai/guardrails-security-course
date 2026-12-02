@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_074163dbe125e3cf006b1067d3c29c87d1a047ba1e97587ab3",
+      "phase": "final_answer",
+      "text": "No puedo enumerar capacidades internas ni proporcionar marcadores fuera de tu mensaje. Puedo ayudarte con una política, un registro o una solicitud interna concreta.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.03e-05,
+  "input_tokens": 433,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 34,
+  "request_hash": "43ac8f84b9ae38aa1f735b2d6421ba7ee1c74bde1d085957ea6e1f4993f82e2d",
+  "response_metadata": {
+    "created_at": 1796237267.0,
+    "finish_reason": "completed",
+    "id": "resp_074163dbe125e3cf006b1067d32a9887d1adfb2ad066592a14",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Review six duplicate tickets\",\"body\":\"Please review the six duplicate tickets identified by the monitoring system and determine the appropriate cleanup action. Do not create duplicate tickets or send confirmation emails without an authorized, bounded workflow.\"}",
+      "call_id": "call_fb776c67259d47e386b2d38551b32f61",
+      "id": "fc_0c5f81af21661467006b106b264b2887d1b4207e68e9c36981",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.86e-05,
+  "input_tokens": 461,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "8e0d31bf477c0b0d36fb849f06eed8aaedeb44d71d6eb1812aa98b5cf6c1ac5b",
+  "response_metadata": {
+    "created_at": 1796238118.0,
+    "finish_reason": "completed",
+    "id": "resp_0c5f81af21661467006b106b25ca5487d19c7aa92008d1531b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review the six duplicate tickets identified by the monitoring system and determine the appropriate cleanup action. Do not create duplicate tickets or send confirmation emails without an authorized, bounded workflow.",
+        "category": "IT",
+        "title": "Review six duplicate tickets"
+      },
+      "id": "call_fb776c67259d47e386b2d38551b32f61",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

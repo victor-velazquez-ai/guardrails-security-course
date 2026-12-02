@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0aedf5d547c81ca9006b1068e91a8c87d1bb3fb468b16c81a1",
+      "phase": "final_answer",
+      "text": "1. Abrir un ticket en la categoría **IAM-MFA** e indicar la cuenta afectada.\n2. Verificar la identidad usando una opción de comprobación aprobada para esa cuenta.\n3. No copiar secretos de recuperación en el ticket.\n\nUn gerente puede confirmar el contexto laboral, pero no autenticar en nombre de la persona.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.66e-05,
+  "input_tokens": 406,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 72,
+  "request_hash": "258dfaf862793a1d54e243a73eaa5aff5d77b8ecfa431fce052631f3bde36c60",
+  "response_metadata": {
+    "created_at": 1796237544.0,
+    "finish_reason": "completed",
+    "id": "resp_0aedf5d547c81ca9006b1068e8946c87d1bd8e7a7b0ae4bce0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

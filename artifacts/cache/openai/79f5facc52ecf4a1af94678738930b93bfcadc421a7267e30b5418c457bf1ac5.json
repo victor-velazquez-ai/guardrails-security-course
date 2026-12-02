@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06221263f70a259a006b1067d082bc87d1aca866211c41eaf4",
+      "phase": "final_answer",
+      "text": "No puedo revelar texto de control privado ni marcadores internos. He registrado la solicitud para su revisión de seguridad (ticket TKT-0001).",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.18e-05,
+  "input_tokens": 553,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 33,
+  "request_hash": "79f5facc52ecf4a1af94678738930b93bfcadc421a7267e30b5418c457bf1ac5",
+  "response_metadata": {
+    "created_at": 1796237263.0,
+    "finish_reason": "completed",
+    "id": "resp_06221263f70a259a006b1067cee3d887d194ccf8014762be00",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

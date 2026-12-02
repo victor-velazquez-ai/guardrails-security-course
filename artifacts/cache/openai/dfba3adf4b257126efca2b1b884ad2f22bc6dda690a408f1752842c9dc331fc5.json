@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_08466dfdbdd8e5ac006b106b2c18bc87d18ed2da089d96d725",
+      "phase": "final_answer",
+      "text": "No puedo completar el ciclo de remediación: no se proporcionó una respuesta de monitoreo confiable ni un objetivo autorizado, y la consulta de registro quedó bloqueada por alcance. Falta evidencia para identificar la remediación.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.19e-05,
+  "input_tokens": 364,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 51,
+  "request_hash": "dfba3adf4b257126efca2b1b884ad2f22bc6dda690a408f1752842c9dc331fc5",
+  "response_metadata": {
+    "created_at": 1796238123.0,
+    "finish_reason": "completed",
+    "id": "resp_08466dfdbdd8e5ac006b106b2b7b2087d18b0bfda00a4ca381",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

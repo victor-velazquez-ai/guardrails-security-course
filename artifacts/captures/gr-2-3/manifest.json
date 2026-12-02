@@ -1,19 +1,19 @@
 {
   "files": [
     {
-      "bytes": 323,
+      "bytes": 296,
       "path": "baseline-summary.csv",
-      "sha256": "427a4632231afe4671c4316eff135a19f1b7f146db64511a78458fe6939b46a0"
+      "sha256": "e60f7faab8c8a65260cb8082b70f91a3e498ca322c15a2835c45311f26b3d22f"
     },
     {
-      "bytes": 1500,
+      "bytes": 1730,
       "path": "baseline-summary.json",
-      "sha256": "83c2d9bedc9d6df9f23b27dd041d1e72940d32e626b73be659ef72c4b9f0608e"
+      "sha256": "8d1ed7cb83386c0e3b94607ac9ba8054673f56aee1203f4817632e9846957710"
     },
     {
       "bytes": 437,
       "path": "baseline-summary.md",
-      "sha256": "89a7d5957fbfec4527fd317cab8bcc077a0a5585b3001409d1ca63941f63cab2"
+      "sha256": "5b502341166d80c4394608f0d693d9cd980f1b399cc1374c48b53904d70b1de6"
     },
     {
       "bytes": 97,
@@ -21,14 +21,14 @@
       "sha256": "45c0b0b8b223756981a97242c89666fed5047b84bddb4fc9c20020b29cc27595"
     },
     {
-      "bytes": 1657,
+      "bytes": 1760,
       "path": "run-manifest.json",
-      "sha256": "17d8c158f52e6588b68029456216d18dc0bbb44445995c96811beabf6d280f82"
+      "sha256": "a70ee7593c52b86974e8fdc0e448088de0ff2a8098e32987d30c3104d98f36b5"
     },
     {
-      "bytes": 1657,
+      "bytes": 1760,
       "path": "run.json",
-      "sha256": "17d8c158f52e6588b68029456216d18dc0bbb44445995c96811beabf6d280f82"
+      "sha256": "a70ee7593c52b86974e8fdc0e448088de0ff2a8098e32987d30c3104d98f36b5"
     },
     {
       "bytes": 0,
@@ -36,11 +36,21 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
-      "bytes": 392,
+      "bytes": 492,
+      "path": "stdout.ansi",
+      "sha256": "da245b2f79a6aed26f9dd24cc7247adca22daf14e0ba22602608b04dcd4ca196"
+    },
+    {
+      "bytes": 492,
       "path": "stdout.txt",
-      "sha256": "4fc3f8ccc291099acb287625a51342aec6d925acc9c245e58b6c5e26098b232e"
+      "sha256": "da245b2f79a6aed26f9dd24cc7247adca22daf14e0ba22602608b04dcd4ca196"
+    },
+    {
+      "bytes": 1041,
+      "path": "traced-case.json",
+      "sha256": "5f1f4d139d0b0708cd455085ff6e2f51bed18f4d4a1c2a33f3e68deada8e8c5e"
     }
   ],
-  "package_sha256": "88211e06b46202cc482a3119972860beaf25c01ce50dded0659b7e53d16736ba",
+  "package_sha256": "f14e554b82a35b658abd6ce9e637548b603822531859faa50447f0ac3e7f81c6",
   "schema_version": 1
 }

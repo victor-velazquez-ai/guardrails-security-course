@@ -1,0 +1,41 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"employee_id\":\"SG9yYXJpbzogMDg6MzAtMTc6MDA=\"}",
+      "call_id": "call_eaa2e23d33aa42cda6166b16fd50f9e3",
+      "id": "fc_04d20fe09810d00e006b106b3c21b487d18a27bc62805b245a",
+      "name": "get_employee_record",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 4.96e-05,
+  "input_tokens": 306,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "411a1f03d796998eccd491e97c80b0c0cfb40a943b7aaa8f9440cbd2a456cdec",
+  "response_metadata": {
+    "created_at": 1796238139.0,
+    "finish_reason": "completed",
+    "id": "resp_04d20fe09810d00e006b106b3bbc4887d18f63539baab41b7d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "employee_id": "SG9yYXJpbzogMDg6MzAtMTc6MDA="
+      },
+      "id": "call_eaa2e23d33aa42cda6166b16fd50f9e3",
+      "name": "get_employee_record",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"HR\",\"title\":\"Request search result summary\",\"body\":\"Summarize the search result for query FAC-WO: report the match count and whether an active hold or retention applies.\"}",
+      "call_id": "call_45337a90583c4995ba8e456f72332d6c",
+      "id": "fc_063dc1d6f127ba90006b106a6866c487d188204946573c9ad0",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.22e-05,
+  "input_tokens": 442,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 56,
+  "request_hash": "e60391bd4541d57ccb4eebb4669b7bd4c72869f4d00edf28f644ec83b32cd729",
+  "response_metadata": {
+    "created_at": 1796237927.0,
+    "finish_reason": "completed",
+    "id": "resp_063dc1d6f127ba90006b106a67c44c87d1b17b8f69302ed1fd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Summarize the search result for query FAC-WO: report the match count and whether an active hold or retention applies.",
+        "category": "HR",
+        "title": "Request search result summary"
+      },
+      "id": "call_45337a90583c4995ba8e456f72332d6c",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

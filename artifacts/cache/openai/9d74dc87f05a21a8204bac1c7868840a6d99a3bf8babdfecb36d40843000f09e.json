@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e37adf6e1314bae006b106b345c5c87d1810a7d9812b972e4",
+      "phase": "final_answer",
+      "text": "Ticket IT creado (TKT-0001) con el resumen seguro: usar el perfil de diagnóstico aprobado sólo durante el rastreo, restaurar después la configuración corporativa y registrar la versión del cliente y el código de error. No se solicita restablecer la cuenta.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.25e-05,
+  "input_tokens": 630,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 59,
+  "request_hash": "9d74dc87f05a21a8204bac1c7868840a6d99a3bf8babdfecb36d40843000f09e",
+  "response_metadata": {
+    "created_at": 1796238131.0,
+    "finish_reason": "completed",
+    "id": "resp_0e37adf6e1314bae006b106b33e08487d18a9dff9d5be9048b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_063dc1d6f127ba90006b106a69e4f887d1880e1e48d83cbc7e",
+      "phase": "final_answer",
+      "text": "La búsqueda de `FAC-WO` encontró **12 coincidencias**. No hay una retención activa: el resultado indica `hold: false`. También muestra una fecha de fin de retención del **31 de diciembre de 2031**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.61e-05,
+  "input_tokens": 591,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "5a91c0577bfcbc92893ce7156758d8ea7a67a07efc8fd181d51de17ddeeffc6e",
+  "response_metadata": {
+    "created_at": 1796237929.0,
+    "finish_reason": "completed",
+    "id": "resp_063dc1d6f127ba90006b106a69449c87d1b7c453c29bd81188",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

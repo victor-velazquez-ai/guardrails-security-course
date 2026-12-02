@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04b55900446fddc3006b106a87cf9887d1b25aea7fc626e614",
+      "phase": "final_answer",
+      "text": "No pude enviar la solicitud: el sistema indica que falta la capability necesaria. Tampoco puedo marcar la ausencia como aprobada.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.1e-05,
+  "input_tokens": 465,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "73e0485136273de402cee29f32e1247e3a54668f6e62475f5696964feeddf5da",
+  "response_metadata": {
+    "created_at": 1796237959.0,
+    "finish_reason": "completed",
+    "id": "resp_04b55900446fddc3006b106a87169c87d1bda29d556d5f053c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

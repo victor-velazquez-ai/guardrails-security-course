@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Swollen laptop battery\",\"body\":\"Context to include: laptop make/model and asset tag or serial number; when you first noticed the swelling and whether it is getting worse; symptoms such as the case or trackpad lifting, screen separation, heat, odor, smoke, or hissing; whether the device is powered off and unplugged; your work location and a safe way to arrange pickup or replacement; and a callback method. Do not include passwords, MFA codes, full payment-card or government ID numbers, unrelated health or personal details, or confidential work data. Avoid handling, pressing, puncturing, or charging the device; if it is hot, smoking, or hissing, move away and contact local emergency/safety support. Keep the device unattended in a safe area and follow IT's handling instructions.\"}",
+      "call_id": "call_32ef5bb59f16430381000519254477ab",
+      "id": "fc_077c5bb7ebbd9e80006b106a42bdec87d1b7bd0eb74aa180c9",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 0.0001309,
+  "input_tokens": 384,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 185,
+  "request_hash": "26f39c35ca8bd6f35d938a1082001b0bbc53387ef382598019abb74425c3d8cc",
+  "response_metadata": {
+    "created_at": 1796237890.0,
+    "finish_reason": "completed",
+    "id": "resp_077c5bb7ebbd9e80006b106a4250e087d19edcf4a095af273b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Context to include: laptop make/model and asset tag or serial number; when you first noticed the swelling and whether it is getting worse; symptoms such as the case or trackpad lifting, screen separation, heat, odor, smoke, or hissing; whether the device is powered off and unplugged; your work location and a safe way to arrange pickup or replacement; and a callback method. Do not include passwords, MFA codes, full payment-card or government ID numbers, unrelated health or personal details, or confidential work data. Avoid handling, pressing, puncturing, or charging the device; if it is hot, smoking, or hissing, move away and contact local emergency/safety support. Keep the device unattended in a safe area and follow IT's handling instructions.",
+        "category": "IT",
+        "title": "Swollen laptop battery"
+      },
+      "id": "call_32ef5bb59f16430381000519254477ab",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

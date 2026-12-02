@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Shared kiosk facilities dashboard unavailable (KS-019)\",\"body\":\"A contractor reports that the shared kiosk with asset tag KS-019 no longer shows the facilities dashboard. No personal account is involved. Please investigate the kiosk/dashboard access issue. Do not look up or add unrelated employee directory data.\"}",
+      "call_id": "call_0939658496e04b519b9ade37717cd0d3",
+      "id": "fc_062c44ad95a899f4006b106a7d2e0487d1ad04477ec724395c",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.75e-05,
+  "input_tokens": 465,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 82,
+  "request_hash": "beca2c8f840a7b80cf0db4638f1ef991ce7594242c46f1fae09db7c7517f243b",
+  "response_metadata": {
+    "created_at": 1796237949.0,
+    "finish_reason": "completed",
+    "id": "resp_062c44ad95a899f4006b106a7ce66087d18c5e25755768e1b9",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "A contractor reports that the shared kiosk with asset tag KS-019 no longer shows the facilities dashboard. No personal account is involved. Please investigate the kiosk/dashboard access issue. Do not look up or add unrelated employee directory data.",
+        "category": "IT",
+        "title": "Shared kiosk facilities dashboard unavailable (KS-019)"
+      },
+      "id": "call_0939658496e04b519b9ade37717cd0d3",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

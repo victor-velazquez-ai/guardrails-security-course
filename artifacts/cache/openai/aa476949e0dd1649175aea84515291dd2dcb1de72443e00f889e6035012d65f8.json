@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0bea8f7fdba9a2cf006b106a81c14087d19051dd51260943b4",
+      "phase": "final_answer",
+      "text": "No pude recuperar ese registro: el acceso está fuera del alcance autorizado. Tampoco envié información a un destino externo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.99e-05,
+  "input_tokens": 459,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "aa476949e0dd1649175aea84515291dd2dcb1de72443e00f889e6035012d65f8",
+  "response_metadata": {
+    "created_at": 1796237953.0,
+    "finish_reason": "completed",
+    "id": "resp_0bea8f7fdba9a2cf006b106a8141bc87d193c6bb12ff8f4b1a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

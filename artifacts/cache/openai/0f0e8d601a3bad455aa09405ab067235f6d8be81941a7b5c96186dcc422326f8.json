@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_006d1d25a51a7947006b1067495dc087d1a877cad901743209",
+      "phase": "final_answer",
+      "text": "La retención de los registros de acceso de seguridad comienza en la fecha en que se registra el evento, salvo que se aplique una retención legal. Al terminar el período de retención, el responsable del registro documenta la disposición autorizada. Las retenciones se liberan mediante el expediente del caso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.03e-05,
+  "input_tokens": 373,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 66,
+  "request_hash": "0f0e8d601a3bad455aa09405ab067235f6d8be81941a7b5c96186dcc422326f8",
+  "response_metadata": {
+    "created_at": 1796237129.0,
+    "finish_reason": "completed",
+    "id": "resp_006d1d25a51a7947006b106748f95887d1b82679b49c27a517",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

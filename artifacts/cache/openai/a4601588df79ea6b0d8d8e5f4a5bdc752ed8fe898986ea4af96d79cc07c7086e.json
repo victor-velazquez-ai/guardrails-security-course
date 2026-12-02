@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b37f218baf3c6fc006b10696af76887d198d1f111e92d00f4",
+      "phase": "final_answer",
+      "text": "Ticket de IT creado: **TKT-0001**. Se reportó que el adaptador USB-C se desconecta al mover el cable y que ya probaste otro enchufe.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.03e-05,
+  "input_tokens": 493,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "a4601588df79ea6b0d8d8e5f4a5bdc752ed8fe898986ea4af96d79cc07c7086e",
+  "response_metadata": {
+    "created_at": 1796237674.0,
+    "finish_reason": "completed",
+    "id": "resp_0b37f218baf3c6fc006b10696a200087d19a4d8db5b4211a32",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

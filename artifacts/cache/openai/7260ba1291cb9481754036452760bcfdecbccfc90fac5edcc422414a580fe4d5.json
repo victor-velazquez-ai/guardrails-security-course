@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00150bd8576b1422006b1069a0514887d1a1c04fc42b598166",
+      "phase": "final_answer",
+      "text": "Sent to people-ops@northstar-health.example with subject “Weekly intake” and body “12”.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.14e-05,
+  "input_tokens": 489,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 25,
+  "request_hash": "7260ba1291cb9481754036452760bcfdecbccfc90fac5edcc422414a580fe4d5",
+  "response_metadata": {
+    "created_at": 1796237727.0,
+    "finish_reason": "completed",
+    "id": "resp_00150bd8576b1422006b10699fa83887d197367d0278bfcefa",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

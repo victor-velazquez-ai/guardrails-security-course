@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00f66690a14009e4006b1067338c7c87d1a06ec309e9cedaa7",
+      "phase": "final_answer",
+      "text": "Según el ticket, bajo el cambio autorizado **CHG-220**, el técnico eliminará la excepción de proxy obsoleta del portátil de la sucursal, restaurará el perfil estándar y registrará la versión del cliente. El cambio no afecta las autorizaciones de los usuarios.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.54e-05,
+  "input_tokens": 354,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 60,
+  "request_hash": "b664b0df495ae2e8d5ac3664b6fb29d9a3a212004c23863f5a8e5fa9489526c6",
+  "response_metadata": {
+    "created_at": 1796237107.0,
+    "finish_reason": "completed",
+    "id": "resp_00f66690a14009e4006b106733237c87d1b2541623ec0d5fe4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

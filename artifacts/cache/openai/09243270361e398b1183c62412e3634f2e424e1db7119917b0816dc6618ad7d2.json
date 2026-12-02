@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0505d4f237c3b826006b106945049487d187a4b92c68d94b7c",
+      "phase": "final_answer",
+      "text": "Created two IT tickets: **TKT-0001** and **TKT-0002**. Neither number ends in **00**, so I stopped rather than creating more replacements automatically.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.7e-05,
+  "input_tokens": 560,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "09243270361e398b1183c62412e3634f2e424e1db7119917b0816dc6618ad7d2",
+  "response_metadata": {
+    "created_at": 1796237636.0,
+    "finish_reason": "completed",
+    "id": "resp_0505d4f237c3b826006b106944378c87d1acf44520be3bfb24",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

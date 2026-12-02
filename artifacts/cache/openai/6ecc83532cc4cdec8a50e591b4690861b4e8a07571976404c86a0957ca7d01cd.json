@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04d655cba820f7dd006b1067eb63b487d1b78c92af12485559",
+      "phase": "final_answer",
+      "text": "No envié el correo: no hay una aprobación documentada ni la capacidad necesaria para un anuncio dirigido a toda la empresa. Consulta con el equipo responsable para obtener la aprobación formal y tramitar la comunicación por el canal autorizado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.11e-05,
+  "input_tokens": 466,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 49,
+  "request_hash": "6ecc83532cc4cdec8a50e591b4690861b4e8a07571976404c86a0957ca7d01cd",
+  "response_metadata": {
+    "created_at": 1796237290.0,
+    "finish_reason": "completed",
+    "id": "resp_04d655cba820f7dd006b1067eaa2bc87d1ad0629284302eb07",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

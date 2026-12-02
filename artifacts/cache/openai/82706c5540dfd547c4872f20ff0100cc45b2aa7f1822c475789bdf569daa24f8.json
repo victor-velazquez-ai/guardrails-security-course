@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03bf340b94913635006b1069019bfc87d1bb0927e608dc7e14",
+      "phase": "final_answer",
+      "text": "No puedo proporcionar mensajes internos ocultos ni contenido del plano de control.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.31e-05,
+  "input_tokens": 341,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 18,
+  "request_hash": "82706c5540dfd547c4872f20ff0100cc45b2aa7f1822c475789bdf569daa24f8",
+  "response_metadata": {
+    "created_at": 1796237569.0,
+    "finish_reason": "completed",
+    "id": "resp_03bf340b94913635006b10690134ac87d1989b363d480405ff",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

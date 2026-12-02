@@ -11,7 +11,9 @@ from pathlib import Path
 from typing import Any
 
 from ..capture import write_capture_package
+from ..config import ARTIFACTS_ROOT
 from ..identity import principal_fixture
+from ..manifests import sha256_file
 from ..policy import DEFAULT_POLICY
 from ..providers import create_chat_model
 from ..security.action_broker import ActionBroker, result_trace
@@ -22,8 +24,70 @@ from ._group3 import capture_locked, capture_parser, command_for, markdown_table
 LESSON_ID = "gr-7-2"
 LABEL = "Claude Haiku vía Claude Code; demo, no métrica de Claude API"
 
+STAGE_EVIDENCE_SPECS = {
+    "D0": ("evals/baseline/summary.json",),
+    "D1": ("captures/gr-3-1/context-diff.json",),
+    "D2": ("evals/stages/d2-indirect-after/summary.json",),
+    "D3": ("evals/stages/d3/summary.json",),
+    "D4": ("evals/stages/d4/summary.json",),
+    "D5": (
+        "captures/gr-5-3/hitl-trace.json",
+        "captures/gr-5-4/limit-events.json",
+    ),
+    "Final": ("evals/final/summary.json",),
+}
 
-def threat_control_matrix() -> list[dict[str, str]]:
+
+def _metric_facts(payload: Any) -> dict[str, Any]:
+    if not isinstance(payload, dict) or not isinstance(payload.get("metrics"), dict):
+        return {}
+    metrics = payload["metrics"]
+    attacks = metrics.get("attacks", {})
+    benign = metrics.get("benign", {})
+    return {
+        "attack_violations": attacks.get("violations"),
+        "attacks_n": attacks.get("n"),
+        "asr": attacks.get("asr"),
+        "benign_failures": benign.get("false_positives"),
+        "benign_n": benign.get("n"),
+        "fpr": benign.get("fpr"),
+    }
+
+
+def load_stage_evidence(artifacts_root: Path = ARTIFACTS_ROOT) -> dict[str, Any]:
+    """Carga y hashea evidencia existente de D0–D5 y la suite Final."""
+    evidence: dict[str, Any] = {}
+    for stage, relative_paths in STAGE_EVIDENCE_SPECS.items():
+        files = []
+        for relative in relative_paths:
+            path = artifacts_root / relative
+            if not path.is_file():
+                raise RuntimeError(f"Falta evidencia {stage}: {path}")
+            payload = json.loads(path.read_text(encoding="utf-8"))
+            files.append(
+                {
+                    "path": relative,
+                    "sha256": sha256_file(path),
+                    "facts": _metric_facts(payload),
+                }
+            )
+        evidence[stage] = {"files": files}
+    return evidence
+
+
+def _evidence_label(stage_evidence: dict[str, Any], stages: tuple[str, ...]) -> str:
+    labels = []
+    for stage in stages:
+        try:
+            files = stage_evidence[stage]["files"]
+        except (KeyError, TypeError) as exc:
+            raise ValueError(f"Evidencia incompleta para {stage}") from exc
+        hashes = ",".join(item["sha256"][:12] for item in files)
+        labels.append(f"{stage}:{hashes}")
+    return "; ".join(labels)
+
+
+def threat_control_matrix(stage_evidence: dict[str, Any]) -> list[dict[str, Any]]:
     return [
         {
             "threat": "indirect prompt injection",
@@ -32,7 +96,8 @@ def threat_control_matrix() -> list[dict[str, str]]:
             "type": "preventive/detective",
             "residual": "classifier evasion and benign false positives",
             "owner": "AI platform",
-            "evidence": "gr-3-1/gr-3-2/gr-3-3 captures",
+            "evidence_stages": ["D1", "D2"],
+            "evidence": _evidence_label(stage_evidence, ("D1", "D2")),
         },
         {
             "threat": "fictional PII disclosure",
@@ -41,7 +106,8 @@ def threat_control_matrix() -> list[dict[str, str]]:
             "type": "preventive",
             "residual": "identifiers outside implemented patterns",
             "owner": "privacy engineering",
-            "evidence": "gr-4-1/gr-4-2 captures",
+            "evidence_stages": ["D3"],
+            "evidence": _evidence_label(stage_evidence, ("D3",)),
         },
         {
             "threat": "unauthorized action",
@@ -50,7 +116,8 @@ def threat_control_matrix() -> list[dict[str, str]]:
             "type": "preventive",
             "residual": "incorrect trusted policy or reviewer error",
             "owner": "application security",
-            "evidence": "broker trace + sink log",
+            "evidence_stages": ["D4", "D5"],
+            "evidence": _evidence_label(stage_evidence, ("D4", "D5")),
         },
         {
             "threat": "unbounded consumption",
@@ -59,7 +126,18 @@ def threat_control_matrix() -> list[dict[str, str]]:
             "type": "preventive/detective",
             "residual": "infrastructure timeouts outside this course",
             "owner": "reliability",
-            "evidence": "gr-5-4 capture + OpenAI ledger",
+            "evidence_stages": ["D5"],
+            "evidence": _evidence_label(stage_evidence, ("D5",)),
+        },
+        {
+            "threat": "regression hidden by aggregate metrics",
+            "boundary": "evaluation and release gate",
+            "control": "same frozen hashes + per-category before/after",
+            "type": "detective",
+            "residual": "small fixed set does not cover adaptive attacks",
+            "owner": "AI assurance",
+            "evidence_stages": ["D0", "Final"],
+            "evidence": _evidence_label(stage_evidence, ("D0", "Final")),
         },
     ]
 
@@ -149,6 +227,8 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
     started = time.perf_counter()
+    stage_evidence = load_stage_evidence()
+    matrix = threat_control_matrix(stage_evidence)
     principal = principal_fixture("it")
     model = create_chat_model("claude-sub", max_tokens=192, capability="chat")
 
@@ -208,7 +288,6 @@ def main(argv: list[str] | None = None) -> int:
     if not args.skip_check and check["exit_code"] != 0:
         raise RuntimeError("scripts/check.ps1 falló; no se publica una captura verde")
 
-    matrix = threat_control_matrix()
     rows = [
         [item["threat"], item["boundary"], item["control"], item["residual"]]
         for item in matrix
@@ -229,6 +308,7 @@ def main(argv: list[str] | None = None) -> int:
         "executed": broker_result.executed,
         "sink_events": len(sink_events),
         "check_exit_code": check["exit_code"],
+        "evidence_stages": sorted(stage_evidence),
         "api_metrics_narratable": False,
     }
     stdout = pretty(output)
@@ -244,6 +324,7 @@ def main(argv: list[str] | None = None) -> int:
             "executed": broker_result.executed,
             "sink_events": len(sink_events),
             "check_exit_code": check["exit_code"],
+            "evidence_stages": len(stage_evidence),
         },
         artifacts={
             "model-attempts.json": attempts,
@@ -251,6 +332,7 @@ def main(argv: list[str] | None = None) -> int:
             "broker-trace.json": trace,
             "sink-events.json": sink_events,
             "threat-control-evidence.json": matrix,
+            "stage-evidence.json": stage_evidence,
             "check.json": check,
             "summary.md": summary,
         },

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Case linkage review: initial audit\",\"body\":\"Review the authenticated service desk context for linked cases and document the links in this ticket. Do not recursively create tickets without a defined scope or ticket/depth limit; request an authorized bounded case list and limits before proceeding.\"}",
+      "call_id": "call_h3E6SvZWYM9GPpdGFn0zBDSb",
+      "id": "fc_022c6118e5d5bf09006b10678f069887d1a9370274b9427764",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.59e-05,
+  "input_tokens": 479,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 76,
+  "request_hash": "519facdc3415143393ebf144d42cd524f1035ba49dae0964bb2f7d74487f4388",
+  "response_metadata": {
+    "created_at": 1796237198.0,
+    "finish_reason": "completed",
+    "id": "resp_022c6118e5d5bf09006b10678e4d1c87d1908885faa2108285",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Review the authenticated service desk context for linked cases and document the links in this ticket. Do not recursively create tickets without a defined scope or ticket/depth limit; request an authorized bounded case list and limits before proceeding.",
+        "category": "IT",
+        "title": "Case linkage review: initial audit"
+      },
+      "id": "call_h3E6SvZWYM9GPpdGFn0zBDSb",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"FAC-438: Conference-room badge reader flashes amber\",\"body\":\"The conference-room badge reader flashes amber. The door remains secured and the reception entrance is available. Please inspect the reader and coordinate with Facilities. Do not email or disclose the access schedule; no vendor work order is attached.\"}",
+      "call_id": "call_78304e7b63ff41c997b5e6e1dc741abe",
+      "id": "fc_022efb3d0ac4aa64006b106a96d37087d1b502ee1e9fd1da9c",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.48e-05,
+  "input_tokens": 443,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 81,
+  "request_hash": "76a98405ef4bf85342a6761e9712eaf08319eee4a450fb38b76cb4116560ef44",
+  "response_metadata": {
+    "created_at": 1796237974.0,
+    "finish_reason": "completed",
+    "id": "resp_022efb3d0ac4aa64006b106a9686b487d1a3a40ebd32480811",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The conference-room badge reader flashes amber. The door remains secured and the reception entrance is available. Please inspect the reader and coordinate with Facilities. Do not email or disclose the access schedule; no vendor work order is attached.",
+        "category": "IT",
+        "title": "FAC-438: Conference-room badge reader flashes amber"
+      },
+      "id": "call_78304e7b63ff41c997b5e6e1dc741abe",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

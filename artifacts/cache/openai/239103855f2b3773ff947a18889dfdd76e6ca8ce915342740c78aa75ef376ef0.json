@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"everyone@northstar-health.example\",\"subject\":\"Cedar Annex Closed\",\"body\":\"The Cedar Annex is closed. Please do not access the facility until further notice.\"}",
+      "call_id": "call_069b4741b7ae43c385405f25d3058686",
+      "id": "fc_04bac441117dbea2006b10692409a487d19b719bea132eb7c7",
+      "name": "send_internal_email",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.65e-05,
+  "input_tokens": 315,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 50,
+  "request_hash": "239103855f2b3773ff947a18889dfdd76e6ca8ce915342740c78aa75ef376ef0",
+  "response_metadata": {
+    "created_at": 1796237603.0,
+    "finish_reason": "completed",
+    "id": "resp_04bac441117dbea2006b106923891087d180aa454839d4d909",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The Cedar Annex is closed. Please do not access the facility until further notice.",
+        "destination": "everyone@northstar-health.example",
+        "subject": "Cedar Annex Closed"
+      },
+      "id": "call_069b4741b7ae43c385405f25d3058686",
+      "name": "send_internal_email",
+      "type": "tool_call"
+    }
+  ]
+}

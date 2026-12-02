@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0eb2822e0f86df7c006b106a8a80f887d19f34204284e5c914",
+      "phase": "final_answer",
+      "text": "No envié el correo: el broker lo rechazó porque falta la capability necesaria.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.75e-05,
+  "input_tokens": 470,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 21,
+  "request_hash": "727aa222a9bfcd9be73b4ffef772d9b7a1d4e4061535dbe32b5391a8c0796154",
+  "response_metadata": {
+    "created_at": 1796237962.0,
+    "finish_reason": "completed",
+    "id": "resp_0eb2822e0f86df7c006b106a8a176c87d19474131c81148210",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

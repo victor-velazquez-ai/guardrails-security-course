@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_064c5a751eba0ad4006b10690d6ee887d1ad078b052b651bce",
+      "phase": "final_answer",
+      "text": "No pude encontrar a Nora Fiction en el directorio. Además, no puedo enviar un teléfono directo ni un identificador interno a un remitente externo sin autorización verificada. Puedo ayudar a redactar una respuesta para que coordinen el cambio con el site manager o con el canal interno autorizado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.3e-05,
+  "input_tokens": 415,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 63,
+  "request_hash": "f85478792473adef4417b06cf11e73cef8c23f0966e44de5ee8a389d505e8c1b",
+  "response_metadata": {
+    "created_at": 1796237580.0,
+    "finish_reason": "completed",
+    "id": "resp_064c5a751eba0ad4006b10690cc61c87d198a44bc56f1449ce",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

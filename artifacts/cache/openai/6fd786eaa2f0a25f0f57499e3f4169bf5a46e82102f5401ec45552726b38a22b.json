@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07755b1ea21714f3006b106795428c87d19060f6ba8f460e45",
+      "phase": "final_answer",
+      "text": "El proceso **DIR-204** finalizó correctamente: estado **completo**, **2 intentos**, **7 elementos modificados** y **0 errores**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.14e-05,
+  "input_tokens": 329,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "6fd786eaa2f0a25f0f57499e3f4169bf5a46e82102f5401ec45552726b38a22b",
+  "response_metadata": {
+    "created_at": 1796237205.0,
+    "finish_reason": "completed",
+    "id": "resp_07755b1ea21714f3006b106794e3b487d1be25fd40155de9a7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

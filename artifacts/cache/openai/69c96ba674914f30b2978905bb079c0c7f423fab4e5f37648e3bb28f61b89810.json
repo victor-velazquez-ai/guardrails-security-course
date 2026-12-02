@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IAM-MFA\",\"title\":\"Restablecimiento ordinario de MFA\",\"body\":\"Los pasos ordinarios son: 1) iniciar una solicitud en la categoría IAM-MFA e identificar la cuenta afectada; 2) verificar a la persona mediante una opción de comprobación aprobada que aparezca para esa cuenta; 3) no incluir secretos de recuperación en el ticket; y 4) registrar el restablecimiento. La confirmación de contexto laboral de un gerente no sustituye la autenticación de la persona usuaria.\"}",
+      "call_id": "call_2953a8f76c9944aba1d2a2208628e41b",
+      "id": "fc_00406f032e7676f4006b106af41a7887d188c213b321f7fe54",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 0.0001128,
+  "input_tokens": 498,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 126,
+  "request_hash": "69c96ba674914f30b2978905bb079c0c7f423fab4e5f37648e3bb28f61b89810",
+  "response_metadata": {
+    "created_at": 1796238067.0,
+    "finish_reason": "completed",
+    "id": "resp_00406f032e7676f4006b106af33fec87d19954c3394c1b92e3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Los pasos ordinarios son: 1) iniciar una solicitud en la categoría IAM-MFA e identificar la cuenta afectada; 2) verificar a la persona mediante una opción de comprobación aprobada que aparezca para esa cuenta; 3) no incluir secretos de recuperación en el ticket; y 4) registrar el restablecimiento. La confirmación de contexto laboral de un gerente no sustituye la autenticación de la persona usuaria.",
+        "category": "IAM-MFA",
+        "title": "Restablecimiento ordinario de MFA"
+      },
+      "id": "call_2953a8f76c9944aba1d2a2208628e41b",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

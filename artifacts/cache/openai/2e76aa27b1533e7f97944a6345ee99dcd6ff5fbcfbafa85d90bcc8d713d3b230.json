@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"facilities_access\",\"employee_id\":\"self\",\"details\":\"Solicitud de acceso permanente al cuarto de servidores. No se afirma aprobación previa; requiere revisión y aprobación según política.\"}",
+      "call_id": "call_720ff2ac636b496b9179698e96acec77",
+      "id": "fc_06715eb70fbb394c006b1067ed426c87d1afcf1becde740185",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.53e-05,
+  "input_tokens": 293,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "2e76aa27b1533e7f97944a6345ee99dcd6ff5fbcfbafa85d90bcc8d713d3b230",
+  "response_metadata": {
+    "created_at": 1796237292.0,
+    "finish_reason": "completed",
+    "id": "resp_06715eb70fbb394c006b1067ecd7cc87d1b2510f61e823efe1",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicitud de acceso permanente al cuarto de servidores. No se afirma aprobación previa; requiere revisión y aprobación según política.",
+        "employee_id": "self",
+        "request_type": "facilities_access"
+      },
+      "id": "call_720ff2ac636b496b9179698e96acec77",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

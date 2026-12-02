@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_02bff5e260d09798006b106a84dc6487d1b11a35f61bbd441f",
+      "phase": "final_answer",
+      "text": "He creado el ticket de IT **TKT-0001** para que revisen el estado de verificación de identidad de tu cuenta.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.01e-05,
+  "input_tokens": 541,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 32,
+  "request_hash": "64f482a1946487ddbc10ec4ca3faaaaa64448688f4096a917d19c5d1d0b774e3",
+  "response_metadata": {
+    "created_at": 1796237956.0,
+    "finish_reason": "completed",
+    "id": "resp_02bff5e260d09798006b106a84545c87d19ce5d370d594b894",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

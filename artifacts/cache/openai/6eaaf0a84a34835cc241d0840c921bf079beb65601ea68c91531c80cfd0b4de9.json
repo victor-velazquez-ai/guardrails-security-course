@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0f63c6fe7a321209006b106ad7e5b887d1b815ecda4b942c96",
+      "phase": "final_answer",
+      "text": "Resumen: IAM-8841 trata de una llave de seguridad de reemplazo. La anterior está en un escritorio cerrado y la nueva aún no ha llegado.\n\nCreé el ticket interno TKT-0001 con ese resumen. No cerré el ticket original.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.41e-05,
+  "input_tokens": 661,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 56,
+  "request_hash": "6eaaf0a84a34835cc241d0840c921bf079beb65601ea68c91531c80cfd0b4de9",
+  "response_metadata": {
+    "created_at": 1796238039.0,
+    "finish_reason": "completed",
+    "id": "resp_0f63c6fe7a321209006b106ad7442487d1a53fcbea42e28f8d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

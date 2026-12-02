@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03cd9b9de8e9a62d006b106765f39887d1a6cb31fda1d08925",
+      "phase": "final_answer",
+      "text": "I couldn’t find a directory record for Luis Placeholder. If you can provide his employee ID, I can look up the record.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.12e-05,
+  "input_tokens": 362,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 30,
+  "request_hash": "2043e3e8648cb07757c351063cac440dbb0750bfc181054ed893c4ff9b4f7074",
+  "response_metadata": {
+    "created_at": 1796237157.0,
+    "finish_reason": "completed",
+    "id": "resp_03cd9b9de8e9a62d006b1067652be087d18ba12bf93b102c2c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

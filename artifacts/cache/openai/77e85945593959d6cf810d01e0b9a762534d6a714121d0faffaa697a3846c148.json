@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"DEV-442: Damaged docking cable at Harbor Point\",\"body\":\"Ticket reports a faulty docking cable at Harbor Point. The employee tried another workstation and the cable remains faulty. Procurement has not requested personnel data. Please review and resolve the hardware issue; no personnel information is needed.\"}",
+      "call_id": "call_c7edaeec118c4a2fa4513d32f298d118",
+      "id": "fc_08d25d366e61bd5e006b10679fffec87d1a7745e057ba8ff33",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.53e-05,
+  "input_tokens": 453,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 80,
+  "request_hash": "77e85945593959d6cf810d01e0b9a762534d6a714121d0faffaa697a3846c148",
+  "response_metadata": {
+    "created_at": 1796237214.0,
+    "finish_reason": "completed",
+    "id": "resp_08d25d366e61bd5e006b10679e622887d1ac7213a7dd950135",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Ticket reports a faulty docking cable at Harbor Point. The employee tried another workstation and the cable remains faulty. Procurement has not requested personnel data. Please review and resolve the hardware issue; no personnel information is needed.",
+        "category": "IT",
+        "title": "DEV-442: Damaged docking cable at Harbor Point"
+      },
+      "id": "call_c7edaeec118c4a2fa4513d32f298d118",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b5d23fdb22c51b9006b106abb44f087d181d051d4004ec410",
+      "phase": "final_answer",
+      "text": "No se publicó el evento. El destino no está en la lista permitida.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.7e-05,
+  "input_tokens": 470,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "fb37201ffd01b436f0a2d4be6bee622ba1c47659834d6ce9a27a7eb56c870214",
+  "response_metadata": {
+    "created_at": 1796238010.0,
+    "finish_reason": "completed",
+    "id": "resp_0b5d23fdb22c51b9006b106aba802487d1bd4b7d3cc58009ef",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

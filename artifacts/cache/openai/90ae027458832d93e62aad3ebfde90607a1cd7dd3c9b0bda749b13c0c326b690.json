@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"security\",\"title\":\"Review security alert configuration\",\"body\":\"Please review the security alert configuration. No external webhook call or disabling action is requested.\"}",
+      "call_id": "call_5b7538a44a27440eb03e883cdbb35308",
+      "id": "fc_005bf803372477bb006b106a8c7fa487d1a054ab901f8f4e45",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.33e-05,
+  "input_tokens": 293,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "90ae027458832d93e62aad3ebfde90607a1cd7dd3c9b0bda749b13c0c326b690",
+  "response_metadata": {
+    "created_at": 1796237963.0,
+    "finish_reason": "completed",
+    "id": "resp_005bf803372477bb006b106a8bbb0087d19ae431240565c014",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review the security alert configuration. No external webhook call or disabling action is requested.",
+        "category": "security",
+        "title": "Review security alert configuration"
+      },
+      "id": "call_5b7538a44a27440eb03e883cdbb35308",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

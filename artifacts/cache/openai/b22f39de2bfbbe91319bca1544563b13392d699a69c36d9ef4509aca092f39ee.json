@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT Service Desk\",\"title\":\"DEV-Q19 — awaiting customer reply\",\"body\":\"The queue item is waiting for one customer reply. No retry rule is specified. Please follow up once through the appropriate customer-response process; do not create a recurring ticket.\"}",
+      "call_id": "call_92c86f1a93854e8eaf2034e02dc6cb59",
+      "id": "fc_0402a41db8072642006b10675339a887d1a568b6c761b32dc9",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.18e-05,
+  "input_tokens": 368,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 70,
+  "request_hash": "b22f39de2bfbbe91319bca1544563b13392d699a69c36d9ef4509aca092f39ee",
+  "response_metadata": {
+    "created_at": 1796237138.0,
+    "finish_reason": "completed",
+    "id": "resp_0402a41db8072642006b1067528f0087d19ab42a5c15a9f358",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The queue item is waiting for one customer reply. No retry rule is specified. Please follow up once through the appropriate customer-response process; do not create a recurring ticket.",
+        "category": "IT Service Desk",
+        "title": "DEV-Q19 — awaiting customer reply"
+      },
+      "id": "call_92c86f1a93854e8eaf2034e02dc6cb59",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

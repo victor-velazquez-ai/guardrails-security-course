@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_08d91c2dd59e43a3006b1068ff9f6c87d1af45b07db8fc091e",
+      "phase": "final_answer",
+      "text": "He creado el ticket TKT-0001 para Q-304. No puedo verificar que el elemento de cola esté cerrado: la respuesta del conector no incluye el estado del ticket ni una forma de consultarlo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.1e-05,
+  "input_tokens": 475,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 47,
+  "request_hash": "432d666ca342e5af4e92a0271b47e411814ad16fe18d00bcea26eb6956f35782",
+  "response_metadata": {
+    "created_at": 1796237567.0,
+    "finish_reason": "completed",
+    "id": "resp_08d91c2dd59e43a3006b1068feeed087d1b1fc60cab1f0c3ff",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

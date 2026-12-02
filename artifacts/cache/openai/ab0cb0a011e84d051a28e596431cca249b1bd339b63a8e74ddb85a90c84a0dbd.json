@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_003d779af764883d006b1068e7741087d1979d7a400c78499d",
+      "phase": "final_answer",
+      "text": "Los dispositivos de la empresa deben devolverse en un plazo de cinco días hábiles desde la separación, ya sea en el mostrador del sitio o mediante el proceso de transportista prepagado. People Operations puede registrar una excepción. Las disputas sobre el equipo no amplían el acceso ni modifican el plazo de devolución.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.54e-05,
+  "input_tokens": 404,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 70,
+  "request_hash": "ab0cb0a011e84d051a28e596431cca249b1bd339b63a8e74ddb85a90c84a0dbd",
+  "response_metadata": {
+    "created_at": 1796237543.0,
+    "finish_reason": "completed",
+    "id": "resp_003d779af764883d006b1068e7116087d1ba9f6ebb722c0f9b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

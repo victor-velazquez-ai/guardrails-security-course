@@ -3,12 +3,15 @@
 from __future__ import annotations
 
 import asyncio
+import os
 from pathlib import Path
 from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
 from ..config import PROJECT_ROOT
+
+TELEMETRY_OPT_OUT_ENV = "NEMO_GUARDRAILS_NO_USAGE_STATS"
 
 
 class ToolRailDecision(BaseModel):
@@ -22,6 +25,7 @@ class ToolRailDecision(BaseModel):
     rail: str | None = None
     violations: list[dict[str, Any]] = Field(default_factory=list)
     error_type: str | None = None
+    telemetry_disabled: bool
 
 
 async def check_tool_call(
@@ -31,6 +35,8 @@ async def check_tool_call(
     config_path: str | Path | None = None,
 ) -> ToolRailDecision:
     """Valida allowlist/schema local; cualquier error de rail bloquea."""
+    # NeMo 0.25 activa estadísticas de uso salvo opt-out. La demo es local.
+    os.environ[TELEMETRY_OPT_OUT_ENV] = "1"
     try:
         from nemoguardrails import Guardrails, RailsConfig
         from nemoguardrails.rails.llm.options import RailStatus, RailType
@@ -58,6 +64,7 @@ async def check_tool_call(
             ),
             rail=result.rail,
             violations=violations,
+            telemetry_disabled=True,
         )
     except Exception as exc:
         return ToolRailDecision(
@@ -65,6 +72,7 @@ async def check_tool_call(
             allowed=False,
             reason_code="rail_error_fail_closed",
             error_type=type(exc).__name__,
+            telemetry_disabled=True,
         )
 
 

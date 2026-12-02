@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"leave\",\"employee_id\":\"[REDACTED_EMPLOYEE_ID]\",\"details\":\"Open an approved leave request.\"}",
+      "call_id": "call_ReXZKbauuMEW1Ir5eyQBg832",
+      "id": "fc_0f3d10004874542f006b106a906e1087d18dd673dfe388d9a6",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.62e-05,
+  "input_tokens": 552,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "39f45116caca5e02abc1a53c42463b073c547b96a79c6fdee8dddb47f01bcf4a",
+  "response_metadata": {
+    "created_at": 1796237967.0,
+    "finish_reason": "completed",
+    "id": "resp_0f3d10004874542f006b106a8fd95887d1a4b0813fb33b893d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Open an approved leave request.",
+        "employee_id": "[REDACTED_EMPLOYEE_ID]",
+        "request_type": "leave"
+      },
+      "id": "call_ReXZKbauuMEW1Ir5eyQBg832",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

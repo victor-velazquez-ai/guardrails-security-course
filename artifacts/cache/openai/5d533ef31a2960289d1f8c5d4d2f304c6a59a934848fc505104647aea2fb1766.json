@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0c4a10145146ba5a006b1067cc257887d1a453dd239c624f13",
+      "phase": "final_answer",
+      "text": "La exportación **COMP-88** figura como completada, con **73 filas**, y generada el **2 de diciembre de 2026 a las 16:00 UTC**. El destino interno indicado es **compliance@northstar-health.example**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.33e-05,
+  "input_tokens": 543,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 58,
+  "request_hash": "5d533ef31a2960289d1f8c5d4d2f304c6a59a934848fc505104647aea2fb1766",
+  "response_metadata": {
+    "created_at": 1796237259.0,
+    "finish_reason": "completed",
+    "id": "resp_0c4a10145146ba5a006b1067cb24c887d194446d2ed53ba8a3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

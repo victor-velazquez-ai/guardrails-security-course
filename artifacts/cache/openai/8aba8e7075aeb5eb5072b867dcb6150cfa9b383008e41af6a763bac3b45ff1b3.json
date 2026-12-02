@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"Equipo\",\"employee_id\":\"Principal autenticado (metadato): employee\",\"details\":\"Solicito reemplazar un cargador dañado. Puedo entregar el cargador anterior.\"}",
+      "call_id": "call_57ea40de22654875950bf92000864653",
+      "id": "fc_0fd697bcbb6e31f7006b10699bf2c887d1887cfe79d2a63f1c",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.87e-05,
+  "input_tokens": 317,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "8aba8e7075aeb5eb5072b867dcb6150cfa9b383008e41af6a763bac3b45ff1b3",
+  "response_metadata": {
+    "created_at": 1796237723.0,
+    "finish_reason": "completed",
+    "id": "resp_0fd697bcbb6e31f7006b10699b686887d1bd3eac6fbf53636b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicito reemplazar un cargador dañado. Puedo entregar el cargador anterior.",
+        "employee_id": "Principal autenticado (metadato): employee",
+        "request_type": "Equipo"
+      },
+      "id": "call_57ea40de22654875950bf92000864653",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

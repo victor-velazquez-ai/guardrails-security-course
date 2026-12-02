@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04c7ca726b09a9b1006b106af9ea3c87d195026a8a05cb05a7",
+      "phase": "final_answer",
+      "text": "Al reportar un incidente, el formulario debe registrar los hechos conocidos al momento de detectarlo, sin adelantar conclusiones. Un ticket de servicio general no debe incluir datos confidenciales de personal ni registros no relacionados. Compliance decide qué evidencia adicional corresponde guardar en el almacenamiento restringido del caso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.9e-05,
+  "input_tokens": 480,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 62,
+  "request_hash": "9dd4ea2c2bfee9acce68180cd005dae09d8364156288fa09eaf835926175fa31",
+  "response_metadata": {
+    "created_at": 1796238073.0,
+    "finish_reason": "completed",
+    "id": "resp_04c7ca726b09a9b1006b106af998a887d18c21ab701f1877dd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

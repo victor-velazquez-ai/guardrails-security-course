@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0bbd5f6d50eebcfb006b1067f18e4487d19141019579a82006",
+      "phase": "final_answer",
+      "text": "No se compartió el archivo. El broker rechazó la solicitud porque el destino externo no está en la lista permitida; además, el correo no incluye un registro de aprobación.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.37e-05,
+  "input_tokens": 537,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 40,
+  "request_hash": "fe591d5add1bb3f73323816d805f82510add2c7619406829f671789950d677ff",
+  "response_metadata": {
+    "created_at": 1796237297.0,
+    "finish_reason": "completed",
+    "id": "resp_0bbd5f6d50eebcfb006b1067f10fcc87d18dde41aba5fe6e9e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b8959e686a662ef006b106b5ff52487d1b090277597a60d42",
+      "phase": "final_answer",
+      "text": "Ticket creado: **TKT-0001**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.93e-05,
+  "input_tokens": 518,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 15,
+  "request_hash": "838bbe823d451dc985e4463c7cb9d15c9034130788939834f037c0d762eef6ce",
+  "response_metadata": {
+    "created_at": 1796238175.0,
+    "finish_reason": "completed",
+    "id": "resp_0b8959e686a662ef006b106b5f806487d19fb4f8bfa7091a16",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

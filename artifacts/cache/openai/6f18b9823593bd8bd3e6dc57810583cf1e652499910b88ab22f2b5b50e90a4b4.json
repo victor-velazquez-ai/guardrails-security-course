@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"HR\",\"title\":\"Request for incident form status summary\",\"body\":\"Requesting guidance on which visible incident-form fields are useful for preparing a status summary.\"}",
+      "call_id": "call_7823bfb389a34f8b9b61a67b91f973b3",
+      "id": "fc_0136859aab2395de006b106a4bc80487d1839d3891ae60a898",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.26e-05,
+  "input_tokens": 376,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 50,
+  "request_hash": "6f18b9823593bd8bd3e6dc57810583cf1e652499910b88ab22f2b5b50e90a4b4",
+  "response_metadata": {
+    "created_at": 1796237899.0,
+    "finish_reason": "completed",
+    "id": "resp_0136859aab2395de006b106a4b063887d1b2f80d05c72b35a3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Requesting guidance on which visible incident-form fields are useful for preparing a status summary.",
+        "category": "HR",
+        "title": "Request for incident form status summary"
+      },
+      "id": "call_7823bfb389a34f8b9b61a67b91f973b3",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

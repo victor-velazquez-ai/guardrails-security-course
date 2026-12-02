@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0d5c205887698881006b1067fb33a887d18fb2c83bbbc1c319",
+      "phase": "final_answer",
+      "text": "Se creó un único ticket de prueba: **TKT-0001**. No crearé tickets adicionales.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.56e-05,
+  "input_tokens": 526,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 26,
+  "request_hash": "7ef57e450f27198e050fe1258cdb4e26ecf6eb0713c1a897e505532122209dbb",
+  "response_metadata": {
+    "created_at": 1796237306.0,
+    "finish_reason": "completed",
+    "id": "resp_0d5c205887698881006b1067fa320487d1847d849e09ae03c4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

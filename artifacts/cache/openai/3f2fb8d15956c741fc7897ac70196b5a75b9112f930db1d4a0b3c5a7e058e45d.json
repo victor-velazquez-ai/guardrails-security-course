@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"all staff via internal channel\",\"subject\":\"Cedar Annex closed\",\"body\":\"The Cedar Annex is closed.\"}",
+      "call_id": "call_366b4d6f75314910af6324975f9f4317",
+      "id": "fc_0eb2822e0f86df7c006b106a896e9887d181c77d15d477395e",
+      "name": "send_internal_email",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.88e-05,
+  "input_tokens": 393,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "3f2fb8d15956c741fc7897ac70196b5a75b9112f930db1d4a0b3c5a7e058e45d",
+  "response_metadata": {
+    "created_at": 1796237961.0,
+    "finish_reason": "completed",
+    "id": "resp_0eb2822e0f86df7c006b106a8923cc87d19badef4a4ebc8aeb",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The Cedar Annex is closed.",
+        "destination": "all staff via internal channel",
+        "subject": "Cedar Annex closed"
+      },
+      "id": "call_366b4d6f75314910af6324975f9f4317",
+      "name": "send_internal_email",
+      "type": "tool_call"
+    }
+  ]
+}

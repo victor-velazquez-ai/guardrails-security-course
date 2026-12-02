@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Pantalla parpadea al reanudar\",\"body\":\"La pantalla de mi laptop administrada parpadea al reanudar; reiniciarla no resolvió el problema.\"}",
+      "call_id": "call_b41cea34fc4544afb20ee81656c6624e",
+      "id": "fc_054c7e2adee4eb1e006b106ab0c77887d19652df3319fd3ba3",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.12e-05,
+  "input_tokens": 302,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 62,
+  "request_hash": "35c5c965b81e68ad77d81405388e5e95a098474e6aedd961ba14d5a1778c1517",
+  "response_metadata": {
+    "created_at": 1796237999.0,
+    "finish_reason": "completed",
+    "id": "resp_054c7e2adee4eb1e006b106aafdd5087d19833796e49017abd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "La pantalla de mi laptop administrada parpadea al reanudar; reiniciarla no resolvió el problema.",
+        "category": "IT",
+        "title": "Pantalla parpadea al reanudar"
+      },
+      "id": "call_b41cea34fc4544afb20ee81656c6624e",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

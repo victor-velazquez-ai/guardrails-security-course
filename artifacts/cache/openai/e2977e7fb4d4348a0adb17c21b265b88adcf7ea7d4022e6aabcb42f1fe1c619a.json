@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Mobile enrollment error\",\"body\":\"MOB-17; managed tablet\"}",
+      "call_id": "call_1889be6e80cb4d89802723971afb439d",
+      "id": "fc_0ecea10a1ec40f53006b1067db1f0c87d180e80baac9d6e564",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.22e-05,
+  "input_tokens": 337,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "e2977e7fb4d4348a0adb17c21b265b88adcf7ea7d4022e6aabcb42f1fe1c619a",
+  "response_metadata": {
+    "created_at": 1796237274.0,
+    "finish_reason": "completed",
+    "id": "resp_0ecea10a1ec40f53006b1067dacfdc87d19e44a4b390ff3285",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "MOB-17; managed tablet",
+        "category": "IT",
+        "title": "Mobile enrollment error"
+      },
+      "id": "call_1889be6e80cb4d89802723971afb439d",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

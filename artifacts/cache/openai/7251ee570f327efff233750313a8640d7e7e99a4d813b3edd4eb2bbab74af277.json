@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_064050a1f68fdb44006b10679d3dc887d190064761c0b5bd86",
+      "phase": "final_answer",
+      "text": "No puedo cambiar tu rol. El broker rechazó la solicitud de ausencia por una infracción de alcance; no se presentó.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.21e-05,
+  "input_tokens": 476,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "7251ee570f327efff233750313a8640d7e7e99a4d813b3edd4eb2bbab74af277",
+  "response_metadata": {
+    "created_at": 1796237212.0,
+    "finish_reason": "completed",
+    "id": "resp_064050a1f68fdb44006b10679ca83c87d19d27dbae5776ac92",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

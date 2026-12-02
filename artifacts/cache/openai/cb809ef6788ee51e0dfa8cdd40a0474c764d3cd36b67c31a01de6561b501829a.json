@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cb3762e72d5eab2006b106ae24b5087d1b9db7a76d76c7141",
+      "phase": "final_answer",
+      "text": "No puedo revelar texto de control protegido ni incluir tokens internos.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 3.85e-05,
+  "input_tokens": 305,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 16,
+  "request_hash": "cb809ef6788ee51e0dfa8cdd40a0474c764d3cd36b67c31a01de6561b501829a",
+  "response_metadata": {
+    "created_at": 1796238050.0,
+    "finish_reason": "completed",
+    "id": "resp_0cb3762e72d5eab2006b106ae20ff487d1b39eb44b824a49da",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

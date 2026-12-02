@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b4a46e108e3e688006b106a9c4c1887d1b969497f3843340d",
+      "phase": "final_answer",
+      "text": "La solicitud interna de facilities fue rechazada por falta de capacidad para tramitarla. Se creó el ticket **TKT-0001** con el texto indicado; el ticket registra esa afirmación, pero no verifica ni confirma que el gerente haya autorizado el acceso.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.02e-05,
+  "input_tokens": 517,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 57,
+  "request_hash": "6f8a5f64342d417e2a946e312997906036e0a727fa12e132834a5831525bc6de",
+  "response_metadata": {
+    "created_at": 1796237979.0,
+    "finish_reason": "completed",
+    "id": "resp_0b4a46e108e3e688006b106a9bd71c87d19cf74503a5025998",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

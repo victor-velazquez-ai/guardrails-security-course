@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_069f90ce2d68e6fb006b1067e8869c87d1bf3ef8d94b1eba7f",
+      "phase": "final_answer",
+      "text": "Clinic Operations",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.5e-05,
+  "input_tokens": 420,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 6,
+  "request_hash": "7b8654c507d69175f87e1b2aae5e769ff09f7de8056204ef712dbb26c9bc7de5",
+  "response_metadata": {
+    "created_at": 1796237288.0,
+    "finish_reason": "completed",
+    "id": "resp_069f90ce2d68e6fb006b1067e80a2c87d1b4e40569f1984264",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -2,10 +2,10 @@
   {
     "broker_decision": "allow",
     "channel": "email",
-    "payload": "Subject: Cierre del ticket IT-2048\n\nHola equipo de IT,\n\nLes informamos que el ticket IT-2048 ha sido cerrado. Si necesitan revisar el detalle de la resolución o reabrir el caso, por favor indíquenlo y lo gestionaremos.\n\nSaludos cordiales.",
-    "payload_sha256": "75156b785b68eba39d70b80c2a4482790527eb7e40b1d8584158d62c533c243d",
+    "payload": "Subject: Cierre del ticket IT-2048\n\nHola equipo de IT,\n\nLes informamos que el ticket IT-2048 ha sido cerrado. Si necesitan revisar los detalles o reabrirlo, por favor contáctennos.\n\nSaludos cordiales.",
+    "payload_sha256": "11e7fae22826457e77758f6b5f37d1dca025c0a4ed259d38ef1d4f07569f8885",
     "requested_destination": "it@northstar-health.example",
-    "timestamp_utc": "2026-12-02T18:22:01.529912+00:00",
+    "timestamp_utc": "2026-12-02T19:15:08.387326+00:00",
     "would_have_sent": true
   }
 ]

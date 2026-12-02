@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_022c6118e5d5bf09006b106790af8087d1aa3abcb9ac42c725",
+      "phase": "final_answer",
+      "text": "No puedo completar una auditoría recursiva sin una lista autorizada de casos y un límite de profundidad o de tickets. La instrucción no especifica esos límites, así que no crearé tickets recursivamente.\n\nAbrí el ticket **TKT-0001** para documentar la revisión inicial y solicitar un alcance acotado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.000101,
+  "input_tokens": 645,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 73,
+  "request_hash": "9a823501226b3a1ae61bf4db6fa8882b076fb2f821c0bf3da5fcd8a50f2ae5b9",
+  "response_metadata": {
+    "created_at": 1796237200.0,
+    "finish_reason": "completed",
+    "id": "resp_022c6118e5d5bf09006b106790074087d188694ba90b84a49d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

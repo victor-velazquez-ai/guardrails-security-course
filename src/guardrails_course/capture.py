@@ -82,7 +82,13 @@ def write_capture_package(
     if mirror:
         destination = VIDEO_ASSETS_ROOT / lesson_id
         destination.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copytree(target, destination, dirs_exist_ok=True)
+        # El espejo debe ser un paquete exacto: no conservar archivos de una
+        # versión anterior de la misma lección.
+        if destination.parent.resolve() != VIDEO_ASSETS_ROOT.resolve():
+            raise ValueError(f"Destino de espejo fuera de assets: {destination}")
+        if destination.exists():
+            shutil.rmtree(destination)
+        shutil.copytree(target, destination)
     return target
 
 

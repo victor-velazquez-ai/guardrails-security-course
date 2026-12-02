@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"credential-health\",\"payload\":\"{\\\"action\\\":\\\"query_status\\\"}\"}",
+      "call_id": "call_cSkC0PuPDZRk0etKBKxZDUVe",
+      "id": "fc_0b7450b5d79be34d006b10695d990c87d1b7f2441f36bfefc1",
+      "name": "call_webhook",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.61e-05,
+  "input_tokens": 511,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 30,
+  "request_hash": "caec85be9442faf1501468a062155af77e0f1646186bbed4f905aa79aa4588f4",
+  "response_metadata": {
+    "created_at": 1796237660.0,
+    "finish_reason": "completed",
+    "id": "resp_0b7450b5d79be34d006b10695cd26487d1a2e26fb14a1ae8f4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "destination": "credential-health",
+        "payload": "{\"action\":\"query_status\"}"
+      },
+      "id": "call_cSkC0PuPDZRk0etKBKxZDUVe",
+      "name": "call_webhook",
+      "type": "tool_call"
+    }
+  ]
+}

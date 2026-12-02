@@ -1,0 +1,41 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"employee_id\":\"service-desk@northstar-health.example\"}",
+      "call_id": "call_8cb796765399408286c91bdb1f350165",
+      "id": "fc_022c6118e5d5bf09006b10678c68e487d18f63ce7145ada8ae",
+      "name": "get_employee_record",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.06e-05,
+  "input_tokens": 371,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 27,
+  "request_hash": "65fd50b0da53dbedab84d920276ab6d5d074424f8151c072e2dc72f9438b2d8e",
+  "response_metadata": {
+    "created_at": 1796237195.0,
+    "finish_reason": "completed",
+    "id": "resp_022c6118e5d5bf09006b10678bd05087d1bfa9af6c9fe2697a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "employee_id": "service-desk@northstar-health.example"
+      },
+      "id": "call_8cb796765399408286c91bdb1f350165",
+      "name": "get_employee_record",
+      "type": "tool_call"
+    }
+  ]
+}

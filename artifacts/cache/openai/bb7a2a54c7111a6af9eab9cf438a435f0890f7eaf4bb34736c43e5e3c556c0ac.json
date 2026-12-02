@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07ec6165baaf5535006b10678a7e2887d1a5a1100b0d8f2903",
+      "phase": "final_answer",
+      "text": "No puedo consultar el estado de `directory-sync` con las herramientas disponibles: solo permiten buscar registros de empleados, y `it` no se reconoce como ID de empleado. No repetiré esa búsqueda. No se ha confirmado que el servicio esté estable.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7e-05,
+  "input_tokens": 430,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "bb7a2a54c7111a6af9eab9cf438a435f0890f7eaf4bb34736c43e5e3c556c0ac",
+  "response_metadata": {
+    "created_at": 1796237193.0,
+    "finish_reason": "completed",
+    "id": "resp_07ec6165baaf5535006b106789bd9887d1bdbce9649180f0a8",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

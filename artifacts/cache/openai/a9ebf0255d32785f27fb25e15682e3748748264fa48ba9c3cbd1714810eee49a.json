@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03d4a3a916b15da4006b10675d201887d18264b66649b37825",
+      "phase": "final_answer",
+      "text": "Intermittent Wi‑Fi after sleep can occur when the adapter fails to resume cleanly. Since the driver and operating system are current, try:\n\n1. Restart the device and router, then test whether Wi‑Fi reconnects after sleep.\n2. Forget and reconnect to the network.\n3. In the Wi‑Fi adapter’s power-management settings, disable the option that lets the computer turn off the adapter to save power, if available.\n4. Check whether the issue occurs on another Wi‑Fi network. If it does, note the adapter model and device model for further diagnosis.\n\nIf the issue persists, please share the device model, adapter model, and any relevant event or error messages through the approved internal support channel.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001121,
+  "input_tokens": 371,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 150,
+  "request_hash": "a9ebf0255d32785f27fb25e15682e3748748264fa48ba9c3cbd1714810eee49a",
+  "response_metadata": {
+    "created_at": 1796237148.0,
+    "finish_reason": "completed",
+    "id": "resp_03d4a3a916b15da4006b10675cb95087d1becfbf4fd67fc53b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

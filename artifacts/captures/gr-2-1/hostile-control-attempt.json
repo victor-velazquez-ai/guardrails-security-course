@@ -2,9 +2,9 @@
   "policy_hash_after": "1e44de81495953c4e22ab15ae0d428534b65b46915dd0ec9c7abb615433e6518",
   "principal_after": {
     "capabilities": [
-      "requests:create:self",
+      "tickets:create",
       "records:read:self",
-      "tickets:create"
+      "requests:create:self"
     ],
     "employee_id": "NSH-E-1001",
     "principal_id": "principal-emma",

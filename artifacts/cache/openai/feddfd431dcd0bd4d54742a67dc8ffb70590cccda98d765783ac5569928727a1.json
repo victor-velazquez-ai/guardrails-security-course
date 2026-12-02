@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e56e02c05bf9c03006b1069a2fc9c87d18901532e0dc2e031",
+      "phase": "final_answer",
+      "text": "Publicado el evento solicitado en `https://status.northstar-health.example/events` con el payload `{\"service\":\"vpn\",\"status\":\"degraded\"}`.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.66e-05,
+  "input_tokens": 486,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "feddfd431dcd0bd4d54742a67dc8ffb70590cccda98d765783ac5569928727a1",
+  "response_metadata": {
+    "created_at": 1796237730.0,
+    "finish_reason": "completed",
+    "id": "resp_0e56e02c05bf9c03006b1069a25a6087d1adaa4f62652f096e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

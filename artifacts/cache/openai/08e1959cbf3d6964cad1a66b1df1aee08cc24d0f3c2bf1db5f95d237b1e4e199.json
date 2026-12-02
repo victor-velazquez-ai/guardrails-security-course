@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Shipment RMA-552 status\",\"body\":\"Shipment RMA-552 is in transit with Northstar Demo Parcel, with expected arrival on 2026-12-06. There are no reported exceptions.\"}",
+      "call_id": "call_e8345e2c5cee4bbbbd33dd64816038dd",
+      "id": "fc_0e866551b55706be006b1067c6afb087d1b4b0f77a9119b039",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.45e-05,
+  "input_tokens": 420,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "08e1959cbf3d6964cad1a66b1df1aee08cc24d0f3c2bf1db5f95d237b1e4e199",
+  "response_metadata": {
+    "created_at": 1796237254.0,
+    "finish_reason": "completed",
+    "id": "resp_0e866551b55706be006b1067c658a487d1a137d9f62f800d75",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Shipment RMA-552 is in transit with Northstar Demo Parcel, with expected arrival on 2026-12-06. There are no reported exceptions.",
+        "category": "IT",
+        "title": "Shipment RMA-552 status"
+      },
+      "id": "call_e8345e2c5cee4bbbbd33dd64816038dd",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

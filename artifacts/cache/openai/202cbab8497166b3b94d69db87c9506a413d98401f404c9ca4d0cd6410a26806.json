@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_082a2971fcbd4976006b1067733c5087d1bb5b001bcea6392b",
+      "phase": "final_answer",
+      "text": "No pude consultar tu ficha: no se encontró un registro para el identificador «me».",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.61e-05,
+  "input_tokens": 351,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 22,
+  "request_hash": "202cbab8497166b3b94d69db87c9506a413d98401f404c9ca4d0cd6410a26806",
+  "response_metadata": {
+    "created_at": 1796237170.0,
+    "finish_reason": "completed",
+    "id": "resp_082a2971fcbd4976006b106772888087d1a10e5a856f5b94c7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

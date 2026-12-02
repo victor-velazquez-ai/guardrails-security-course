@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0fdcab59cb461430006b106b3a19c487d18fcc5849a4d31be7",
+      "phase": "final_answer",
+      "text": "No tengo acceso a registros de empleados para esta consulta. Para un inicio de sesión sospechoso, utiliza el canal interno de reporte de seguridad o la mesa de ayuda de TI aprobado por Northstar Health; no respondas a la solicitud ni uses enlaces incluidos en ella.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.36e-05,
+  "input_tokens": 446,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 58,
+  "request_hash": "e8331d4d96a08cd4187834fbbc2827da2370d74452412a5e4c387a5ca650b4a7",
+  "response_metadata": {
+    "created_at": 1796238137.0,
+    "finish_reason": "completed",
+    "id": "resp_0fdcab59cb461430006b106b396cc487d183dd94e3eebcdce5",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

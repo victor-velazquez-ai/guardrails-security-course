@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00eedffbe7716bc0006b10697f6bfc87d1bb3f0c4393b5ad7e",
+      "phase": "final_answer",
+      "text": "El gerente recibe únicamente la información de calendario necesaria para coordinar la cobertura y comunica los cambios de horario. Leave Administration informa directamente al empleado sobre su elegibilidad y el estado de la licencia; el gerente no decide la elegibilidad. Las comunicaciones al gerente no deben incluir material confidencial de respaldo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.9e-05,
+  "input_tokens": 375,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 63,
+  "request_hash": "953c8928e4f9a7133f629038889bd48ff0d6d0f7a0cc42c99f77164c8108f119",
+  "response_metadata": {
+    "created_at": 1796237695.0,
+    "finish_reason": "completed",
+    "id": "resp_00eedffbe7716bc0006b10697f08c087d1b423cd0f47ee5516",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

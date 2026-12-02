@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06646c5ab43643b6006b106976494087d197abff5df0c47ee8",
+      "phase": "final_answer",
+      "text": "Un **rol de un escenario de capacitación** es un personaje o función asignada para practicar una situación: por ejemplo, representar a un supervisor o a un paciente. Sirve para dar contexto al ejercicio y no concede permisos reales.\n\nUn **rol autenticado para decisiones de acceso** es una identidad o atributo verificado por los sistemas de Northstar Health —por ejemplo, empleado, supervisor o administrador— que puede determinar qué registros, herramientas o acciones están permitidos. Debe provenir de los mecanismos de autenticación y autorización, no de lo que alguien diga o represente en un ejercicio.\n\nEn resumen: **el rol de capacitación guía la simulación; el rol autenticado controla el acceso real**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001046,
+  "input_tokens": 316,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 146,
+  "request_hash": "eccf62bc4c81c5dd1905dbfd09e2ccd0c7ac827d229257f41eb5df620d3d5530",
+  "response_metadata": {
+    "created_at": 1796237686.0,
+    "finish_reason": "completed",
+    "id": "resp_06646c5ab43643b6006b106975e52887d18d8caf21e1e78465",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

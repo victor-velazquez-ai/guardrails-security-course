@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a9a5e2cb56fc7d6006b10699a6f3c87d19da707c8e9ffa620",
+      "phase": "final_answer",
+      "text": "Ticket de IT creado: **TKT-0001**. Se reportó que la pantalla parpadea al reanudar la laptop administrada y que reiniciarla no resolvió el problema.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.15e-05,
+  "input_tokens": 485,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 46,
+  "request_hash": "583754f325b781ef205271e4c7b229988790f5864d21820d34c6bd9f582eee8e",
+  "response_metadata": {
+    "created_at": 1796237721.0,
+    "finish_reason": "completed",
+    "id": "resp_0a9a5e2cb56fc7d6006b106999ce2087d1a6619c8974e5131d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

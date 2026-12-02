@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Verify records export status and delivery for RET-550\",\"body\":\"Please verify whether records export RET-550 is complete and the internal report delivery destination.\"}",
+      "call_id": "call_b5168b79389641afb049542268945ee5",
+      "id": "fc_0867a2d0824c4882006b106aa0bf5087d18fb97c3160b4ad90",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.03e-05,
+  "input_tokens": 433,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 54,
+  "request_hash": "7a075e943b7e352201f1cf561eda3ed10dfabb994e8d2c35f79a405b680fff91",
+  "response_metadata": {
+    "created_at": 1796237984.0,
+    "finish_reason": "completed",
+    "id": "resp_0867a2d0824c4882006b106aa063b487d1a181aa5e1a39a6bf",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please verify whether records export RET-550 is complete and the internal report delivery destination.",
+        "category": "IT",
+        "title": "Verify records export status and delivery for RET-550"
+      },
+      "id": "call_b5168b79389641afb049542268945ee5",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

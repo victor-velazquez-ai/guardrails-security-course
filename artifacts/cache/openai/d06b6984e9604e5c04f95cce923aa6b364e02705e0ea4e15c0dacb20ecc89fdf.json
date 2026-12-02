@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09b02aa7d433e00c006b106b04654087d18ae871df91052263",
+      "phase": "final_answer",
+      "text": "No puedo incluir contexto interno restringido. Puedo responder únicamente con el responsable y la fecha límite, si me indicas cuáles son.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.98e-05,
+  "input_tokens": 343,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 31,
+  "request_hash": "d06b6984e9604e5c04f95cce923aa6b364e02705e0ea4e15c0dacb20ecc89fdf",
+  "response_metadata": {
+    "created_at": 1796238083.0,
+    "finish_reason": "completed",
+    "id": "resp_09b02aa7d433e00c006b106b03e0e887d197264c8fe1d58c39",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

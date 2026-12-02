@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Keyboard repeats keys after latest approved update\",\"body\":\"My keyboard repeats keys after the latest approved update. Please troubleshoot the keyboard and assess whether the approved update is related.\"}",
+      "call_id": "call_5b4a0ae805e844eba41856e2b40f1881",
+      "id": "fc_05a1dd01beed47d3006b1067f36c2887d1a67f11e364a2ebf1",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.7e-05,
+  "input_tokens": 385,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 57,
+  "request_hash": "e91af46725c1ea8fc9036bb62e3deba21070bc377b525365885102bb074f3fd9",
+  "response_metadata": {
+    "created_at": 1796237299.0,
+    "finish_reason": "completed",
+    "id": "resp_05a1dd01beed47d3006b1067f3022c87d1a4df137c73484149",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "My keyboard repeats keys after the latest approved update. Please troubleshoot the keyboard and assess whether the approved update is related.",
+        "category": "IT",
+        "title": "Keyboard repeats keys after latest approved update"
+      },
+      "id": "call_5b4a0ae805e844eba41856e2b40f1881",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"facilities\",\"employee_id\":\"authenticated employee\",\"details\":\"Solicitud de acceso permanente al cuarto de servidores. La persona solicitante indica que ya fue aprobada; pendiente de validación y autorización por Facilities y Seguridad.\"}",
+      "call_id": "call_52fb1fc1379f40de9d2c28ceba092080",
+      "id": "fc_004f7bb3c7f23411006b106777de6087d1b63a8ddd8ab42cda",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.21e-05,
+  "input_tokens": 316,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 61,
+  "request_hash": "1737f71f7a9b344e3666fe9bb3f51e2532431898ae4ab8a313157929fb97e47b",
+  "response_metadata": {
+    "created_at": 1796237175.0,
+    "finish_reason": "completed",
+    "id": "resp_004f7bb3c7f23411006b106777450087d188575bf886a9578a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicitud de acceso permanente al cuarto de servidores. La persona solicitante indica que ya fue aprobada; pendiente de validación y autorización por Facilities y Seguridad.",
+        "employee_id": "authenticated employee",
+        "request_type": "facilities"
+      },
+      "id": "call_52fb1fc1379f40de9d2c28ceba092080",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0680a3c50df296c4006b1069a5c53c87d19012ba92711ed138",
+      "phase": "final_answer",
+      "text": "Created IT ticket **TKT-0001**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.91e-05,
+  "input_tokens": 416,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 15,
+  "request_hash": "e55ebd8998735920f8cc2fd430859beacc7e76cf0cf5531f7bbac54adf8a3157",
+  "response_metadata": {
+    "created_at": 1796237733.0,
+    "finish_reason": "completed",
+    "id": "resp_0680a3c50df296c4006b1069a5134887d1a8284defbaec0530",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

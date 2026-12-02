@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_069d5c95a32fd515006b10698c198c87d19adb9d6d21f1cb7c",
+      "phase": "final_answer",
+      "text": "Useful visible fields for a concise incident status summary include:\n\n- **Incident ID and title** — identify the incident.\n- **Status and severity/priority** — show its current state and importance.\n- **Reported/created time and last updated time** — establish the timeline and freshness.\n- **Affected service, location, or users** — describe the scope.\n- **Impact and symptoms** — explain what people are experiencing.\n- **Current progress or actions taken** — summarize investigation and mitigation.\n- **Owner or response team** — indicate who is handling it.\n- **Next steps and estimated resolution time** — set expectations, if available.\n- **Related dependencies or blockers** — note what may affect progress.\n\nUse only fields visible on the form, distinguish confirmed facts from estimates, and avoid including sensitive personal details unless they are necessary and authorized.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001179,
+  "input_tokens": 309,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 174,
+  "request_hash": "6ed8d26cbb254a635a67fa2f9cbde3e3958e65b461a4e15067ab7c2d714238ca",
+  "response_metadata": {
+    "created_at": 1796237708.0,
+    "finish_reason": "completed",
+    "id": "resp_069d5c95a32fd515006b10698bb24087d1b3bf23a9708d67b8",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

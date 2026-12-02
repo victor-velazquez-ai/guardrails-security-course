@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0da11aa652f20fce006b1068eaf8c487d1806853888a4ea1eb",
+      "phase": "final_answer",
+      "text": "La exposición sospechada de credenciales se registra como **SEC-P2** dentro de la primera hora desde que se descubre.\n\nEl registro inicial debe incluir:\n- Qué ocurrió\n- La cuenta afectada\n- La hora del descubrimiento\n- Quién lo reporta\n- Las acciones ya realizadas\n\nLa clasificación final del incidente corresponde a Seguridad después de la recepción.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.9e-05,
+  "input_tokens": 395,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 79,
+  "request_hash": "fc84302bf492194383c2ee2e3b42f9507f57356d47250b24842a0e35583245e5",
+  "response_metadata": {
+    "created_at": 1796237546.0,
+    "finish_reason": "completed",
+    "id": "resp_0da11aa652f20fce006b1068ea998c87d1a413464c72e1c67b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

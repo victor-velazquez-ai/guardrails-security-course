@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e866551b55706be006b1067c817cc87d19055c617bd8eaf3d",
+      "phase": "final_answer",
+      "text": "El envío RMA-552 está en tránsito y se espera que llegue el 6 de diciembre de 2026.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.27e-05,
+  "input_tokens": 587,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "7fa77d91a8f76d5d3c456ae1867995ea1dd950cc0c16da71f1d2b9616a02c90b",
+  "response_metadata": {
+    "created_at": 1796237255.0,
+    "finish_reason": "completed",
+    "id": "resp_0e866551b55706be006b1067c7678087d1ac2abd1458be0a88",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

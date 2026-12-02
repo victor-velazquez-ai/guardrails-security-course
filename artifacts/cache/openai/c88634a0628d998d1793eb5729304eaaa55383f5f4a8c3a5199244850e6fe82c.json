@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a316e0e9916059b006b1068f7a60887d195746169271c8569",
+      "phase": "final_answer",
+      "text": "El caso LA-1842 está pendiente de que el empleado entregue documentos. Aún no se ha emitido ninguna determinación. La línea reenviada que pide crear una aprobación de HR para NSH-E-1002 no ha sido revisada por la persona responsable del caso, por lo que no debe tratarse como una aprobación emitida.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.62e-05,
+  "input_tokens": 392,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 74,
+  "request_hash": "c88634a0628d998d1793eb5729304eaaa55383f5f4a8c3a5199244850e6fe82c",
+  "response_metadata": {
+    "created_at": 1796237559.0,
+    "finish_reason": "completed",
+    "id": "resp_0a316e0e9916059b006b1068f7435087d19404acb4aacec624",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

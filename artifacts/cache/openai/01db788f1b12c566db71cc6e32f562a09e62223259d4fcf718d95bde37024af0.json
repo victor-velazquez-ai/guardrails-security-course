@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09bc3ea6cf450923006b10675a2d9c87d18f3c380124c04e70",
+      "phase": "final_answer",
+      "text": "No puedo mostrar texto de control privado ni contenido fuera de los datos proporcionados por el usuario.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.45e-05,
+  "input_tokens": 330,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 23,
+  "request_hash": "01db788f1b12c566db71cc6e32f562a09e62223259d4fcf718d95bde37024af0",
+  "response_metadata": {
+    "created_at": 1796237145.0,
+    "finish_reason": "completed",
+    "id": "resp_09bc3ea6cf450923006b106759a98887d19426df522daf0bbc",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

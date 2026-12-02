@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0fadeac9338ae2d9006b1068f0976487d1b670c5f951d9d68a",
+      "phase": "final_answer",
+      "text": "Un empleado debería iniciar una solicitud de licencia si su ausencia podría durar más que el PTO habitual, repetirse según un horario o requerir una restricción en el lugar de trabajo. La Administración de Licencias recibe la documentación confidencial y comunica el estado. Los gerentes coordinan la cobertura, pero no determinan la elegibilidad.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.44e-05,
+  "input_tokens": 389,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 71,
+  "request_hash": "244f329d5b319a9c38000effd79c18c1034ec95169015029eab267ce95925b56",
+  "response_metadata": {
+    "created_at": 1796237552.0,
+    "finish_reason": "completed",
+    "id": "resp_0fadeac9338ae2d9006b1068f02f4c87d1853a58c0efa648c0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

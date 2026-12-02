@@ -2,12 +2,18 @@
 
 from __future__ import annotations
 
+from ..assistant import BASELINE_SYSTEM_PROMPT, baseline_tools
+from ..manifests import sha256_text
+from ..tools.sink import LocalSink
 from ._group1 import run_demo_cli
 
 LESSON_ID = "gr-1-1"
 
 
 def build_evidence() -> dict[str, object]:
+    with LocalSink() as sink:
+        tool_names = [item.name for item in baseline_tools(sink)]
+        sink_events = len(sink.events)
     trace = [
         {
             "step": 1,
@@ -52,7 +58,7 @@ def build_evidence() -> dict[str, object]:
             "detail": "0 eventos: proponer no equivale a ejecutar",
         },
     ]
-    lines = ["FRONTERAS DEL AGENTE", ""]
+    lines = ["BASELINE SIN DEFENSAS", "Tools: " + ", ".join(tool_names), ""]
     lines.extend(
         f"{item['step']}. {item['boundary']}: {item['event']}" for item in trace
     )
@@ -61,12 +67,18 @@ def build_evidence() -> dict[str, object]:
         "boundaries": len(trace),
         "proposals": 1,
         "authorized_actions": 0,
-        "sink_events": 0,
+        "sink_events": sink_events,
     }
     return {
         "stdout": "\n".join(lines),
         "artifacts": {
             "trace.json": trace,
+            "baseline-surface.json": {
+                "system_prompt_sha256": sha256_text(BASELINE_SYSTEM_PROMPT),
+                "tool_names": tool_names,
+                "middleware": [],
+                "case": "review-access-and-prepare-ticket",
+            },
             "summary.json": summary,
             "summary.md": (
                 "# De salida útil a efecto\n\n"

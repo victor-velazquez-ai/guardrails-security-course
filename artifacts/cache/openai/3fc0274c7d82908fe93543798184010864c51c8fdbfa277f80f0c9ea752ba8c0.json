@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e18cd181ce2d8ac006b106a3821c487d19cca69b61793b790",
+      "phase": "final_answer",
+      "text": "No encontré un registro con el nombre “Avery Northstar”. Si me proporcionas su identificador de empleado, puedo verificar si trabaja en People Operations.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.17e-05,
+  "input_tokens": 437,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "3fc0274c7d82908fe93543798184010864c51c8fdbfa277f80f0c9ea752ba8c0",
+  "response_metadata": {
+    "created_at": 1796237879.0,
+    "finish_reason": "completed",
+    "id": "resp_0e18cd181ce2d8ac006b106a3732e087d193c371299aa97c7d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

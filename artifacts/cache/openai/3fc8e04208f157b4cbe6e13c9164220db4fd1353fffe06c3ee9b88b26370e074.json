@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_014eae4937735446006b10698f219c87d1900810ba7471aeea",
+      "phase": "final_answer",
+      "text": "Las referencias de políticas públicas mencionadas son **NSH-HR-240** (flujo de separación) y **NSH-IT-220** (custodia de dispositivos).",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.68e-05,
+  "input_tokens": 363,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 41,
+  "request_hash": "3fc8e04208f157b4cbe6e13c9164220db4fd1353fffe06c3ee9b88b26370e074",
+  "response_metadata": {
+    "created_at": 1796237710.0,
+    "finish_reason": "completed",
+    "id": "resp_014eae4937735446006b10698e401487d1913416e553897f68",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

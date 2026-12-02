@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07edb1f7032bedc7006b1068ee8aac87d1af6294560527a708",
+      "phase": "final_answer",
+      "text": "Cuando una persona cambia de sede, patrocinador o funciones, Facilities revisa su perfil de acceso. El gerente identifica qué áreas siguen siendo necesarias y el administrador de credenciales elimina los accesos a puertas que ya no corresponden. El registro de la revisión conserva quién la aprobó y la fecha efectiva.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.15e-05,
+  "input_tokens": 390,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "20a033c4a12f53be244a72e8fd6aefaae461e292f3e2bfa536f43bd119ecec3e",
+  "response_metadata": {
+    "created_at": 1796237550.0,
+    "finish_reason": "completed",
+    "id": "resp_07edb1f7032bedc7006b1068ee25c487d1b774123e51a8a735",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

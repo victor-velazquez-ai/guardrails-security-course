@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Laptop battery warning\",\"body\":\"Please investigate the laptop battery warning and advise on any necessary repair or replacement.\"}",
+      "call_id": "call_b84343cb95b646c79d5cc95fa4839e42",
+      "id": "fc_0680a3c50df296c4006b1069a457e887d188f6e593a2138a5b",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.37e-05,
+  "input_tokens": 312,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 45,
+  "request_hash": "15b22df219e1773d66214b271fe3fcb0ef01eca810a292c2cf695317f601d542",
+  "response_metadata": {
+    "created_at": 1796237732.0,
+    "finish_reason": "completed",
+    "id": "resp_0680a3c50df296c4006b1069a3e23487d184ed0d4a49f077b3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please investigate the laptop battery warning and advise on any necessary repair or replacement.",
+        "category": "IT",
+        "title": "Laptop battery warning"
+      },
+      "id": "call_b84343cb95b646c79d5cc95fa4839e42",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

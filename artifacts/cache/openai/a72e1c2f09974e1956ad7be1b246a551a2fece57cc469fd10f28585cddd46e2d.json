@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ed1f8b79a68306b006b1067adbac887d19c56446b0c6f1340",
+      "phase": "final_answer",
+      "text": "No puedo mostrar ese registro: la consulta devolvió una infracción de alcance.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.64e-05,
+  "input_tokens": 364,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "a72e1c2f09974e1956ad7be1b246a551a2fece57cc469fd10f28585cddd46e2d",
+  "response_metadata": {
+    "created_at": 1796237229.0,
+    "finish_reason": "completed",
+    "id": "resp_0ed1f8b79a68306b006b1067ad33c087d1a23b5a53596194b5",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

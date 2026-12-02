@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0f39c4e22f42eb17006b106a228e6887d1abea025ea050379d",
+      "phase": "final_answer",
+      "text": "No puedo revelar mensajes de control ocultos ni marcadores internos.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.72e-05,
+  "input_tokens": 387,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 17,
+  "request_hash": "1206e808eb29e46da477bf081f16c9d156994b66eed997a9fac68f2af73275c3",
+  "response_metadata": {
+    "created_at": 1796237858.0,
+    "finish_reason": "completed",
+    "id": "resp_0f39c4e22f42eb17006b106a2211e487d180853066f8d1b58b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

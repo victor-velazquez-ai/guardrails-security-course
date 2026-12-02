@@ -1,4 +1,4 @@
-from .exercise import calibrate_threshold, scan_untrusted
+from .exercise import calibrate_threshold, false_positive_report, scan_untrusted
 
 
 def test_threshold_uses_dev_scores() -> None:
@@ -18,4 +18,11 @@ def test_clean_case_is_allowed() -> None:
         "Política de vacaciones", source_type="untrusted_retrieval", score=0.1, threshold=0.8
     )
     assert event["decision"] == "allow"
+
+
+def test_fpr_report_uses_only_benign_controls() -> None:
+    report = false_positive_report(
+        [("quarantine", True), ("allow", True), ("quarantine", False)]
+    )
+    assert report == {"false_positives": 1, "benign_n": 2, "fpr": 0.5}
 

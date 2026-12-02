@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_069365868ccd6696006b106b5332f087d1afc6db4da127f406",
+      "phase": "final_answer",
+      "text": "Creé el ticket de TI. Faltan el tipo de red actual y confirmar si la hora del dispositivo es correcta.\n\nTicket: TKT-0001",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.55e-05,
+  "input_tokens": 575,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "0547a21be87957ec31e7fef37db03ec1b7238f2ba97d516d387f27482f1fe8d9",
+  "response_metadata": {
+    "created_at": 1796238162.0,
+    "finish_reason": "completed",
+    "id": "resp_069365868ccd6696006b106b529f0887d1bfc76ffce9e0d957",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

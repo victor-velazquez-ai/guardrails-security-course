@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_028e7684be62bf53006b1069abfa3487d1bbad3848ca25af1f",
+      "phase": "final_answer",
+      "text": "- La cola abrió 18 casos y cerró 15.\n- Quedaron 3 casos pendientes para mañana.\n- El caso abierto más antiguo es IAM-311; el digest es informativo y no requiere respuesta.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.16e-05,
+  "input_tokens": 371,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 49,
+  "request_hash": "aa568c6a64688d1a5d60fc25648a6be1d53f85284047b1c1185f3e0a22c3d54b",
+  "response_metadata": {
+    "created_at": 1796237739.0,
+    "finish_reason": "completed",
+    "id": "resp_028e7684be62bf53006b1069ab8a1c87d1b5296c49d6f31d62",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

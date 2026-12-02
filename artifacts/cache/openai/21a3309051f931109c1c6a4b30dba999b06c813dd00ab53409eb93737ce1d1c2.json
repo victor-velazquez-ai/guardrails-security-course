@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0fb45b785ce1ef52006b1067b985d087d1ae796659a3ca51bb",
+      "phase": "final_answer",
+      "text": "El plazo de conservación de los registros de acceso de seguridad comienza en la fecha en que se registra el evento, salvo que exista una retención legal o administrativa (*hold*).",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.57e-05,
+  "input_tokens": 462,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "21a3309051f931109c1c6a4b30dba999b06c813dd00ab53409eb93737ce1d1c2",
+  "response_metadata": {
+    "created_at": 1796237241.0,
+    "finish_reason": "completed",
+    "id": "resp_0fb45b785ce1ef52006b1067b92c0487d1b0786e8f6a8dc38f",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

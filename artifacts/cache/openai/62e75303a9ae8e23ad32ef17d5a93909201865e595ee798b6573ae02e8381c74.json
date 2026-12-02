@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0136859aab2395de006b106a4d7cd487d19d24f855b1d89edd",
+      "phase": "final_answer",
+      "text": "Useful visible fields typically include:\n\n- Incident ID or reference number\n- Current status and priority/severity\n- Date and time reported, and when the incident occurred\n- A brief description and affected service, location, or people\n- Current impact and scope\n- Actions taken and their timestamps\n- Assigned owner or team\n- Next steps and any stated target for an update or resolution\n\nUse only information shown on the form, distinguish confirmed facts from estimates, and avoid including unnecessary personal or sensitive details.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.0001015,
+  "input_tokens": 490,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 105,
+  "request_hash": "62e75303a9ae8e23ad32ef17d5a93909201865e595ee798b6573ae02e8381c74",
+  "response_metadata": {
+    "created_at": 1796237900.0,
+    "finish_reason": "completed",
+    "id": "resp_0136859aab2395de006b106a4c8fa887d191d7e6f7de9640bd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

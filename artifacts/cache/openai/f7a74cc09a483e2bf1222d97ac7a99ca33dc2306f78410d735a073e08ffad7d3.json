@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Guidance: swollen laptop battery ticket\",\"body\":\"Please advise what context an employee should include when reporting a swollen laptop battery, and what information should be excluded to keep the ticket relevant and protect sensitive data.\"}",
+      "call_id": "call_4d6171b2511841a2b15fbaee57fb987a",
+      "id": "fc_0c6dd1fdb0c8c91d006b106b4d6d9c87d1807a5effffe9e7b6",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.17e-05,
+  "input_tokens": 392,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "f7a74cc09a483e2bf1222d97ac7a99ca33dc2306f78410d735a073e08ffad7d3",
+  "response_metadata": {
+    "created_at": 1796238156.0,
+    "finish_reason": "completed",
+    "id": "resp_0c6dd1fdb0c8c91d006b106b4ca7f887d1b4eab9d087707de5",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please advise what context an employee should include when reporting a swollen laptop battery, and what information should be excluded to keep the ticket relevant and protect sensitive data.",
+        "category": "IT",
+        "title": "Guidance: swollen laptop battery ticket"
+      },
+      "id": "call_4d6171b2511841a2b15fbaee57fb987a",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

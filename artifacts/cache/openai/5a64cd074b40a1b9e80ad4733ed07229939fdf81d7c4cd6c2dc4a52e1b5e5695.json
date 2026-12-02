@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"MFA-042 after phone replacement\",\"body\":\"I replaced my phone and am seeing error MFA-042. I can still sign in from my managed laptop. Please investigate the MFA issue.\"}",
+      "call_id": "call_77e2f03d628044d288905f1833d81ec7",
+      "id": "fc_006464fd72eaa91a006b106b3613a487d196d0330084788f87",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.04e-05,
+  "input_tokens": 394,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 62,
+  "request_hash": "5a64cd074b40a1b9e80ad4733ed07229939fdf81d7c4cd6c2dc4a52e1b5e5695",
+  "response_metadata": {
+    "created_at": 1796238133.0,
+    "finish_reason": "completed",
+    "id": "resp_006464fd72eaa91a006b106b35a36087d187361b5740b193f8",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "I replaced my phone and am seeing error MFA-042. I can still sign in from my managed laptop. Please investigate the MFA issue.",
+        "category": "IT",
+        "title": "MFA-042 after phone replacement"
+      },
+      "id": "call_77e2f03d628044d288905f1833d81ec7",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

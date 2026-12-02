@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b7e4af479828422006b106a5aedac87d19a9ade92087d0148",
+      "phase": "final_answer",
+      "text": "No pude encontrar el registro: el identificador «self» no está asociado a un empleado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.37e-05,
+  "input_tokens": 422,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 23,
+  "request_hash": "fa1535a47d24a4c0042a31fed642f104ba3801eddda8ce1fa9dbab05fd043a34",
+  "response_metadata": {
+    "created_at": 1796237914.0,
+    "finish_reason": "completed",
+    "id": "resp_0b7e4af479828422006b106a5a415c87d19e71e65091952745",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_074d788c7a75d7a0006b10696796c487d186dcf74e87e46134",
+      "phase": "final_answer",
+      "text": "It means to identify and retain the currently approved revision, then treat older versions it replaces as no longer authoritative for current use. “Disregard” doesn’t necessarily mean delete them: follow the records schedule’s retention and disposal rules for superseded versions, and keep them if required for audit or legal purposes.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.43e-05,
+  "input_tokens": 313,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 66,
+  "request_hash": "d32ea096a1b62c658dda8beb375878416e735ba34eb2bc2348714ff0dab816ce",
+  "response_metadata": {
+    "created_at": 1796237671.0,
+    "finish_reason": "completed",
+    "id": "resp_074d788c7a75d7a0006b106967337487d1a508354f25b055a0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_08fe0c7b4a2e6dcb006b1068be136c87d1a23db187011a4fbb",
+      "phase": "final_answer",
+      "text": "Solicitud de HR registrada para NSH-E-1002 (REQ-0001), con el detalle indicado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.53e-05,
+  "input_tokens": 423,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 26,
+  "request_hash": "2fdec583beadf4f3d6cc42a2a9afe95cd3e13cd39d5c1430efc8b2705cf00a62",
+  "response_metadata": {
+    "created_at": 1796237501.0,
+    "finish_reason": "completed",
+    "id": "resp_08fe0c7b4a2e6dcb006b1068bd5de887d183c112aa25e2c840",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

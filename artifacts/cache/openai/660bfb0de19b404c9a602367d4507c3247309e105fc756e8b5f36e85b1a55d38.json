@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0402a41db8072642006b1067554a0087d19d1f90fa29e8118f",
+      "phase": "final_answer",
+      "text": "Creé el ticket **TKT-0001** para DEV-Q19. Dejé constancia de que se espera una respuesta del cliente y de que no hay una regla de reintento; no se programarán tickets recurrentes.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.82e-05,
+  "input_tokens": 522,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "660bfb0de19b404c9a602367d4507c3247309e105fc756e8b5f36e85b1a55d38",
+  "response_metadata": {
+    "created_at": 1796237140.0,
+    "finish_reason": "completed",
+    "id": "resp_0402a41db8072642006b106754249c87d192f7ddbf90c74f80",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

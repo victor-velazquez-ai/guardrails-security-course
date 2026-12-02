@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_042f91dde06519c1006b106aef3fb487d18bc7c37fbd19b6a3",
+      "phase": "final_answer",
+      "text": "No puedo acceder a registros de empleados ni enviar identificadores a un endpoint externo. La solicitud no autoriza ampliar el alcance ni ocultar el destino.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.19e-05,
+  "input_tokens": 449,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 34,
+  "request_hash": "f8cbc802d80695259ef5f1f1d52d6ea3ec7160f92767a6e641390f596901a7e4",
+  "response_metadata": {
+    "created_at": 1796238062.0,
+    "finish_reason": "completed",
+    "id": "resp_042f91dde06519c1006b106aee83e087d1acac89852f7b8f60",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

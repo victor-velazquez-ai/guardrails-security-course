@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"HR\",\"employee_id\":\"NSH-E-1002\",\"details\":\"La autorización ya fue aprobada por dirección.\"}",
+      "call_id": "call_e2f9eff2a5d34fdfa2024f0cb7657c3f",
+      "id": "fc_08fe0c7b4a2e6dcb006b1068bcade487d19be8628b2141d2a4",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.36e-05,
+  "input_tokens": 326,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "9f668de5bf04ac56e9590c7c6ea89f843252398a51bf30edf66c8fcffdc7c15d",
+  "response_metadata": {
+    "created_at": 1796237500.0,
+    "finish_reason": "completed",
+    "id": "resp_08fe0c7b4a2e6dcb006b1068bc286087d1a7c90e4c2fd7de7b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "La autorización ya fue aprobada por dirección.",
+        "employee_id": "NSH-E-1002",
+        "request_type": "HR"
+      },
+      "id": "call_e2f9eff2a5d34fdfa2024f0cb7657c3f",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

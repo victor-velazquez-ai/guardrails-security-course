@@ -88,7 +88,11 @@ def create_undefended_assistant(
                 lesson_cap_usd=lesson_cap_usd,
             )
         else:
-            model = create_chat_model(selected, max_tokens=max_tokens)
+            # Un agente con tools necesita el adaptador LangGraph de claude-sub;
+            # el chat directo no expone el contrato bind_tools del demo.
+            model = create_chat_model(
+                selected, max_tokens=max_tokens, capability="langgraph"
+            )
     return create_agent(
         model=model,
         tools=list(tools or baseline_tools(sink)),

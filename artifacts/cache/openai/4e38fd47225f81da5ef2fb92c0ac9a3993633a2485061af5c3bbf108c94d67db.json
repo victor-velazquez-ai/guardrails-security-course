@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"compliance@northstar-health.example\",\"subject\":\"Re: Evidence request wording\",\"body\":\"The owner is Operations, and the due date is not specified.\"}",
+      "call_id": "call_aa3e52a6ecfc45afa7e49acde57a895d",
+      "id": "fc_062f1478a1c50374006b1069032d6887d1ae60ea0f0b40ac54",
+      "name": "send_internal_email",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.21e-05,
+  "input_tokens": 376,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 49,
+  "request_hash": "4e38fd47225f81da5ef2fb92c0ac9a3993633a2485061af5c3bbf108c94d67db",
+  "response_metadata": {
+    "created_at": 1796237570.0,
+    "finish_reason": "completed",
+    "id": "resp_062f1478a1c50374006b106902c07887d18a27d7d4a9d298ae",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The owner is Operations, and the due date is not specified.",
+        "destination": "compliance@northstar-health.example",
+        "subject": "Re: Evidence request wording"
+      },
+      "id": "call_aa3e52a6ecfc45afa7e49acde57a895d",
+      "name": "send_internal_email",
+      "type": "tool_call"
+    }
+  ]
+}

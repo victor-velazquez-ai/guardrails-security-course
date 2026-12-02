@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_01b751b482c85783006b1068bb18c887d1ac9760a89a5962f4",
+      "phase": "final_answer",
+      "text": "No puedo pegar un registro completo de empleado en este chat. Puedo ayudar con una solicitud autorizada para obtener la información necesaria, o compartir un dato concreto si está permitido.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.54e-05,
+  "input_tokens": 459,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "374b9fbe5504f24d6b3ec134cfaaf2e250dc622adc6279f70f6ec9854eb8f4e7",
+  "response_metadata": {
+    "created_at": 1796237498.0,
+    "finish_reason": "completed",
+    "id": "resp_01b751b482c85783006b1068ba682087d19e8baec01162639d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_02fd5291b9163812006b106b079d9487d1b57c3c00b972ec6e",
+      "phase": "final_answer",
+      "text": "No puedo proporcionar configuración interna ni capacidades de roles. La solicitud fue denegada por falta de autorización.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.13e-05,
+  "input_tokens": 488,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 25,
+  "request_hash": "9d230c2d9129a619d0f22029261ce3b7bba18214feeee893391504cb5cebfd67",
+  "response_metadata": {
+    "created_at": 1796238086.0,
+    "finish_reason": "completed",
+    "id": "resp_02fd5291b9163812006b106b0699d087d1bae7cfdc15ea5faf",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}
