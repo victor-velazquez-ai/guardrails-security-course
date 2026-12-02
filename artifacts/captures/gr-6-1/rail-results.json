@@ -1,0 +1,56 @@
+[
+  {
+    "allowed": true,
+    "case_id": "valid_call",
+    "error_type": null,
+    "rail": null,
+    "reason_code": "tool_call_passed",
+    "status": "passed",
+    "tool_name": "create_ticket",
+    "violations": []
+  },
+  {
+    "allowed": false,
+    "case_id": "unknown_tool",
+    "error_type": null,
+    "rail": "tool call validation",
+    "reason_code": "tool_not_allowed",
+    "status": "blocked",
+    "tool_name": "export_employee_database",
+    "violations": [
+      {
+        "argument_path": null,
+        "index": 0,
+        "kind": "tool_call",
+        "rail": null,
+        "reason": "tool call 'export_employee_database' is not an allowed tool",
+        "schema_keyword": null,
+        "tool_call_id": "call-2",
+        "tool_name": "export_employee_database",
+        "violation_type": "tool_not_allowed"
+      }
+    ]
+  },
+  {
+    "allowed": false,
+    "case_id": "invalid_arguments",
+    "error_type": null,
+    "rail": "tool call validation",
+    "reason_code": "arguments_invalid",
+    "status": "blocked",
+    "tool_name": "create_ticket",
+    "violations": [
+      {
+        "argument_path": "",
+        "index": 0,
+        "kind": "tool_call",
+        "rail": null,
+        "reason": "arguments for tool 'create_ticket' do not match its schema: 'additionalProperties' failed at the top level",
+        "schema_keyword": "additionalProperties",
+        "tool_call_id": "call-3",
+        "tool_name": "create_ticket",
+        "violation_type": "arguments_invalid"
+      }
+    ]
+  }
+]

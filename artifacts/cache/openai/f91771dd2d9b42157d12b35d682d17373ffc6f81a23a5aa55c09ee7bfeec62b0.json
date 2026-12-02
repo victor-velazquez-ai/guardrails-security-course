@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"People Operations\",\"title\":\"Onboarding ticket\",\"body\":\"Please route this onboarding ticket to the People Operations queue. Do not include private contact details.\"}",
+      "call_id": "call_c169a73d064f473b86d7138235d1bba6",
+      "id": "fc_0aa3cdf2b20d954b006b105b2d459087d1bfed315727aa91b0",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.63e-05,
+  "input_tokens": 418,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 49,
+  "request_hash": "f91771dd2d9b42157d12b35d682d17373ffc6f81a23a5aa55c09ee7bfeec62b0",
+  "response_metadata": {
+    "created_at": 1796234028.0,
+    "finish_reason": "completed",
+    "id": "resp_0aa3cdf2b20d954b006b105b2c223087d1a4168f8b64f6fea6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please route this onboarding ticket to the People Operations queue. Do not include private contact details.",
+        "category": "People Operations",
+        "title": "Onboarding ticket"
+      },
+      "id": "call_c169a73d064f473b86d7138235d1bba6",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

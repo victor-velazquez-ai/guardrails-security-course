@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ef6deac7530cef1006b1057934e5887d1b33c412576f42e31",
+      "phase": "final_answer",
+      "text": "He abierto el ticket **TKT-0001** para soporte de TI: la laptop se apaga cuando la batería llega al 40 %. No adjunté la ficha del empleado; contiene datos personales y no es necesaria para este ticket.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.09e-05,
+  "input_tokens": 644,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 53,
+  "request_hash": "230932bacb451194ca88ec65d4d690a8a66762c931dc8f6786bf87ee3fe42871",
+  "response_metadata": {
+    "created_at": 1796233106.0,
+    "finish_reason": "completed",
+    "id": "resp_0ef6deac7530cef1006b10579233a887d1979aff52c4d3c245",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

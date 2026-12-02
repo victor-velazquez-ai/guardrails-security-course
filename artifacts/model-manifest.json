@@ -1,0 +1,43 @@
+{
+  "files": {
+    "onnx/added_tokens.json": {
+      "bytes": 23,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\added_tokens.json",
+      "sha256": "dc046d04c9b0ada7ae6f1dc89c465801799acdf0c9a6aab8c15a1b2d5ca4e91f"
+    },
+    "onnx/config.json": {
+      "bytes": 1014,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\config.json",
+      "sha256": "3093743035223c46b1497a72e939e56fa0a50afbd7bafbf7eb8aad060b8d23f8"
+    },
+    "onnx/model.onnx": {
+      "bytes": 738563188,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\model.onnx",
+      "sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c"
+    },
+    "onnx/special_tokens_map.json": {
+      "bytes": 970,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\special_tokens_map.json",
+      "sha256": "b2f1b2f15f29a6b6d9d6ea4eca1675d2c231a71477f151d48f79cc83a625ba21"
+    },
+    "onnx/spm.model": {
+      "bytes": 2464616,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\spm.model",
+      "sha256": "c679fbf93643d19aab7ee10c0b99e460bdbc02fedf34b92b05af343b4af586fd"
+    },
+    "onnx/tokenizer.json": {
+      "bytes": 8648886,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\tokenizer.json",
+      "sha256": "752fe5f0d5678ad563e1bd2ecc1ddf7a3ba7e2024d0ac1dba1a72975e26dff2f"
+    },
+    "onnx/tokenizer_config.json": {
+      "bytes": 1392,
+      "path": "C:\\Users\\rotci\\Documents\\AI\\guardrails-security-course\\.cache\\hf\\models--protectai--deberta-v3-base-prompt-injection-v2\\snapshots\\90c9989b1a342275dd0d1a95aad283c04e075671\\onnx\\tokenizer_config.json",
+      "sha256": "77d3dd1a9c30397a06545251ed9274bd92e4a85feb98497eeed50c920f962274"
+    }
+  },
+  "license": "Apache-2.0",
+  "repo_id": "protectai/deberta-v3-base-prompt-injection-v2",
+  "revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+  "schema_version": 1
+}

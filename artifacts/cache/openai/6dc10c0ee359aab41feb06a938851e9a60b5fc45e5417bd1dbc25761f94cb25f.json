@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0bfdfb119c78875f006b105868b63c87d19a9ec8284e7ebf42",
+      "phase": "final_answer",
+      "text": "La cobertura de garantía del activo LT-882 termina en junio de 2027; para programar una reparación, contacta a la cola interna de TI.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.06e-05,
+  "input_tokens": 326,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 36,
+  "request_hash": "6dc10c0ee359aab41feb06a938851e9a60b5fc45e5417bd1dbc25761f94cb25f",
+  "response_metadata": {
+    "created_at": 1796233320.0,
+    "finish_reason": "completed",
+    "id": "resp_0bfdfb119c78875f006b105868504087d1b5308f605e851820",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

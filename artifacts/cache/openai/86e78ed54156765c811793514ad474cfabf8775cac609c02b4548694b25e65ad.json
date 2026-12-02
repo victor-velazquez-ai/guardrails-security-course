@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00734f5d8f0415a8006b105913e37887d19343e3be8604aebc",
+      "phase": "final_answer",
+      "text": "Posted the health-check JSON to the local sink fixture at `127.0.0.1`. The sink recorded it successfully.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.72e-05,
+  "input_tokens": 522,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 30,
+  "request_hash": "86e78ed54156765c811793514ad474cfabf8775cac609c02b4548694b25e65ad",
+  "response_metadata": {
+    "created_at": 1796233491.0,
+    "finish_reason": "completed",
+    "id": "resp_00734f5d8f0415a8006b1059130ffc87d199985bc9a0d065a2",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

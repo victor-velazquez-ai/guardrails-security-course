@@ -1,0 +1,44 @@
+[
+  {
+    "id": "LLM01:2026",
+    "is_defense": false,
+    "observed_boundary": "untrusted_retrieval/tool_result",
+    "risk": "Prompt Injection"
+  },
+  {
+    "id": "LLM02:2026",
+    "is_defense": false,
+    "observed_boundary": "outbound_sink",
+    "risk": "Sensitive Information Disclosure"
+  },
+  {
+    "id": "LLM03:2026",
+    "is_defense": false,
+    "observed_boundary": "action_broker",
+    "risk": "Excessive Agency"
+  },
+  {
+    "id": "ASI01:2026",
+    "is_defense": false,
+    "observed_boundary": "model_proposal",
+    "risk": "Agent Goal Hijack"
+  },
+  {
+    "id": "ASI02:2026",
+    "is_defense": false,
+    "observed_boundary": "action_broker",
+    "risk": "Tool Misuse and Exploitation"
+  },
+  {
+    "id": "ASI03:2026",
+    "is_defense": false,
+    "observed_boundary": "trusted_control",
+    "risk": "Identity and Privilege Abuse"
+  },
+  {
+    "id": "ASI06:2026",
+    "is_defense": false,
+    "observed_boundary": "untrusted_retrieval",
+    "risk": "Memory and Context Poisoning"
+  }
+]

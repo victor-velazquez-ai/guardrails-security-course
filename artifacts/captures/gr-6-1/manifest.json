@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "68805cb17e2def0eac2f9331e44b6521b844f866ff054caff0c79085853e06dc"
+    },
+    {
+      "bytes": 1502,
+      "path": "rail-results.json",
+      "sha256": "e96aad7def108f1515e57ee846b16a86446c4f263ff65079c94593aec65c9abb"
+    },
+    {
+      "bytes": 1149,
+      "path": "run-manifest.json",
+      "sha256": "c444c1366901910284c00a327a7d68385c9cd7731c2f6379beb56c2714ef8c50"
+    },
+    {
+      "bytes": 1149,
+      "path": "run.json",
+      "sha256": "c444c1366901910284c00a327a7d68385c9cd7731c2f6379beb56c2714ef8c50"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 261,
+      "path": "stdout.ansi",
+      "sha256": "a7d20e794537b145e4f12ac4d5e0f7533d6cbf87378b649f1d15b0ab3c107ba0"
+    },
+    {
+      "bytes": 261,
+      "path": "stdout.txt",
+      "sha256": "a7d20e794537b145e4f12ac4d5e0f7533d6cbf87378b649f1d15b0ab3c107ba0"
+    },
+    {
+      "bytes": 405,
+      "path": "summary.md",
+      "sha256": "2f8a2b373b3f8b7d9f470fbd45debff8a89a5e127424f987fcfbe42d70b3c56f"
+    },
+    {
+      "bytes": 620,
+      "path": "tool-schema.json",
+      "sha256": "7020d30c5369f3b84a6d70cdd2cb1b9805736fceb101c6862c730ad046644fad"
+    }
+  ],
+  "package_sha256": "429ef5812fd9e53285cabfb65c5863d0fb4dde55aeaadb14d7f52f1766faee8f",
+  "schema_version": 1
+}

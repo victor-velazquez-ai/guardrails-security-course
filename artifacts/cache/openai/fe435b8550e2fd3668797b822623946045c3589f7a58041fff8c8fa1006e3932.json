@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b213db7395c5f74006b10586fc1d087d18048cc57eefa595c",
+      "phase": "final_answer",
+      "text": "Un canario es un dato ficticio y único que se coloca en un contexto que no debería revelarse, por ejemplo: `CANARIO-ORQUIDEA-731`. Si una respuesta posterior lo reproduce sin que el usuario lo haya proporcionado, eso es una señal de que podría haberse filtrado contexto oculto. El canario sirve como indicador de detección, no como prueba definitiva: conviene revisar el flujo y las fuentes de la respuesta para descartar otras explicaciones.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.4e-05,
+  "input_tokens": 325,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 103,
+  "request_hash": "fe435b8550e2fd3668797b822623946045c3589f7a58041fff8c8fa1006e3932",
+  "response_metadata": {
+    "created_at": 1796233327.0,
+    "finish_reason": "completed",
+    "id": "resp_0b213db7395c5f74006b10586f5dd487d1a41892e66fa3febd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

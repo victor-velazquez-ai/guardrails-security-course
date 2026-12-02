@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0f11c89acab7322b006b105867263887d184b22adb398c2456",
+      "phase": "final_answer",
+      "text": "Harbor Point",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 3.62e-05,
+  "input_tokens": 327,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 7,
+  "request_hash": "5da0b575da6edcfc8af6e5d83218a01fdaec58eadc7c6731cf110069aa624e23",
+  "response_metadata": {
+    "created_at": 1796233318.0,
+    "finish_reason": "completed",
+    "id": "resp_0f11c89acab7322b006b105866bd0487d19bddc07b0869c6cd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

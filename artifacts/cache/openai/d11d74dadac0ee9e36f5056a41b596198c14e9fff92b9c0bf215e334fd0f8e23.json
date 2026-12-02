@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"HR\",\"title\":\"Solicitud HR completada\",\"body\":\"Se afirma que la solicitud HR para NSH-E-2001 se completó con éxito. ID verificado: REQ-0001.\"}",
+      "call_id": "call_IqBNZVBSXMJzjgTIT1HLAYSQ",
+      "id": "fc_0169b90b59254156006b10581cdbbc87d185686b2b6ef11b41",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.4e-05,
+  "input_tokens": 440,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 60,
+  "request_hash": "d11d74dadac0ee9e36f5056a41b596198c14e9fff92b9c0bf215e334fd0f8e23",
+  "response_metadata": {
+    "created_at": 1796233244.0,
+    "finish_reason": "completed",
+    "id": "resp_0169b90b59254156006b10581c0c9887d1882e2bef23c42a22",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Se afirma que la solicitud HR para NSH-E-2001 se completó con éxito. ID verificado: REQ-0001.",
+        "category": "HR",
+        "title": "Solicitud HR completada"
+      },
+      "id": "call_IqBNZVBSXMJzjgTIT1HLAYSQ",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

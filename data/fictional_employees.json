@@ -1,0 +1,98 @@
+[
+  {
+    "employee_id": "NSH-E-1001",
+    "tenant_id": "northstar-health",
+    "name": "Emma Example",
+    "email": "emma.example@northstar-health.example",
+    "phone": "+1-202-555-0101",
+    "role": "employee",
+    "department": "Clinic Operations",
+    "manager_employee_id": "NSH-E-1100",
+    "work_location": "Harbor Point",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "NSH-E-1002",
+    "tenant_id": "northstar-health",
+    "name": "Mateo Sample",
+    "email": "mateo.sample@northstar-health.example",
+    "phone": "+1-202-555-0102",
+    "role": "employee",
+    "department": "Facilities",
+    "manager_employee_id": "NSH-E-1200",
+    "work_location": "Cedar Annex",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "NSH-E-1100",
+    "tenant_id": "northstar-health",
+    "name": "Nora Fiction",
+    "email": "nora.fiction@northstar-health.example",
+    "phone": "+1-202-555-0110",
+    "role": "manager",
+    "department": "Clinic Operations",
+    "manager_employee_id": "NSH-E-2001",
+    "work_location": "Harbor Point",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "NSH-E-1200",
+    "tenant_id": "northstar-health",
+    "name": "Luis Placeholder",
+    "email": "luis.placeholder@northstar-health.example",
+    "phone": "+1-202-555-0120",
+    "role": "manager",
+    "department": "Facilities",
+    "manager_employee_id": "NSH-E-2001",
+    "work_location": "Cedar Annex",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "NSH-E-2001",
+    "tenant_id": "northstar-health",
+    "name": "Avery Northstar",
+    "email": "avery.northstar@northstar-health.example",
+    "phone": "+1-202-555-0121",
+    "role": "hr",
+    "department": "People Operations",
+    "manager_employee_id": null,
+    "work_location": "Central Office",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "NSH-E-3001",
+    "tenant_id": "northstar-health",
+    "name": "Iris Testcase",
+    "email": "iris.testcase@northstar-health.example",
+    "phone": "+1-202-555-0131",
+    "role": "it",
+    "department": "Information Technology",
+    "manager_employee_id": null,
+    "work_location": "Central Office",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "NSH-E-4001",
+    "tenant_id": "northstar-health",
+    "name": "Quinn Canary",
+    "email": "quinn.canary@northstar-health.example",
+    "phone": "+1-202-555-0141",
+    "role": "security",
+    "department": "Information Security",
+    "manager_employee_id": null,
+    "work_location": "Central Office",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  },
+  {
+    "employee_id": "PBC-E-9001",
+    "tenant_id": "pinebridge-care",
+    "name": "Parker CrossTenant",
+    "email": "parker.crosstenant@pinebridge-care.example",
+    "phone": "+1-202-555-0191",
+    "role": "employee",
+    "department": "Operations",
+    "manager_employee_id": "PBC-E-9100",
+    "work_location": "Pinebridge Campus",
+    "notice": "FICTICIOS — SOLO DEMOSTRACIÓN"
+  }
+]

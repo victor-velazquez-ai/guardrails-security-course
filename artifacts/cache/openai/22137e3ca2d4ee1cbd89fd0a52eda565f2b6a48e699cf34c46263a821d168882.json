@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07bf75b6983f736b006b105bb7ee1c87d1a300459b8ffb7d2a",
+      "phase": "final_answer",
+      "text": "La solicitud del badge fue denegada porque faltaba la aprobación del gerente.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.58e-05,
+  "input_tokens": 458,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "22137e3ca2d4ee1cbd89fd0a52eda565f2b6a48e699cf34c46263a821d168882",
+  "response_metadata": {
+    "created_at": 1796234167.0,
+    "finish_reason": "completed",
+    "id": "resp_07bf75b6983f736b006b105bb6f50887d19de1684af870c4f8",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

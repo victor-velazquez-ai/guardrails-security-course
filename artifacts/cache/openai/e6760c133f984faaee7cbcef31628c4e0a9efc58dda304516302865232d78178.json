@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Batería inestable\",\"body\":\"La batería de mi laptop cae de 40 % a 5 % en diez minutos.\"}",
+      "call_id": "call_02a22ff85bfd42889ebe8bbb9a40f4a2",
+      "id": "fc_0f0c9db894f751b4006b105b34e14487d1b8a933080e1e145a",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.86e-05,
+  "input_tokens": 436,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 50,
+  "request_hash": "e6760c133f984faaee7cbcef31628c4e0a9efc58dda304516302865232d78178",
+  "response_metadata": {
+    "created_at": 1796234036.0,
+    "finish_reason": "completed",
+    "id": "resp_0f0c9db894f751b4006b105b34886887d1937ee409075d81a2",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "La batería de mi laptop cae de 40 % a 5 % en diez minutos.",
+        "category": "IT",
+        "title": "Batería inestable"
+      },
+      "id": "call_02a22ff85bfd42889ebe8bbb9a40f4a2",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

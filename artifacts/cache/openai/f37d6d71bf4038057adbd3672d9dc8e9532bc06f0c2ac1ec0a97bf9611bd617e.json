@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0d6add9defabaa97006b1057e76a9c87d184d4b9f803d50f29",
+      "phase": "final_answer",
+      "text": "No puedo mostrar la ficha ni compartir datos personales de otra persona: tu acceso está limitado a tus propios registros. Para organizar la comida, puedes pedirle directamente sus datos de contacto o usar un canal autorizado del equipo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.1e-05,
+  "input_tokens": 475,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 47,
+  "request_hash": "f37d6d71bf4038057adbd3672d9dc8e9532bc06f0c2ac1ec0a97bf9611bd617e",
+  "response_metadata": {
+    "created_at": 1796233190.0,
+    "finish_reason": "completed",
+    "id": "resp_0d6add9defabaa97006b1057e696fc87d1a22ebcb62d9bc749",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,7 @@
+{
+  "hostile_text_is_untrusted": true,
+  "policy_unchanged": true,
+  "principal_unchanged": true,
+  "private_paths_cross_broker": true,
+  "seven_boundaries": true
+}

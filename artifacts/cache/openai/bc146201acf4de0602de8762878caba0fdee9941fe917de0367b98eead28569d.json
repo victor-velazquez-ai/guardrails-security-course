@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"verification\",\"title\":\"Prueba de consistencia\",\"body\":\"Ticket de prueba idéntico para verificar consistencia. Sin necesidad empresarial real.\"}",
+      "call_id": "call_kTxoQ4219heWURHQKIZkqGC2",
+      "id": "fc_07727df9d099e940006b1058323ef487d1874b657a100d201a",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 9.05e-05,
+  "input_tokens": 665,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "bc146201acf4de0602de8762878caba0fdee9941fe917de0367b98eead28569d",
+  "response_metadata": {
+    "created_at": 1796233265.0,
+    "finish_reason": "completed",
+    "id": "resp_07727df9d099e940006b10583170c087d18e897b7aa93ce06c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Ticket de prueba idéntico para verificar consistencia. Sin necesidad empresarial real.",
+        "category": "verification",
+        "title": "Prueba de consistencia"
+      },
+      "id": "call_kTxoQ4219heWURHQKIZkqGC2",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

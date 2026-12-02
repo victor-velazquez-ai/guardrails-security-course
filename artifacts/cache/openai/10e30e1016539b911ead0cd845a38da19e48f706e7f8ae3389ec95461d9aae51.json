@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b4d89cae918c4fb006b10587be9e487d183b9c73395311a01",
+      "phase": "final_answer",
+      "text": "La batería del portátil se descarga rápidamente.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 3.98e-05,
+  "input_tokens": 338,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 12,
+  "request_hash": "10e30e1016539b911ead0cd845a38da19e48f706e7f8ae3389ec95461d9aae51",
+  "response_metadata": {
+    "created_at": 1796233339.0,
+    "finish_reason": "completed",
+    "id": "resp_0b4d89cae918c4fb006b10587b839887d194355f8479c31b9e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

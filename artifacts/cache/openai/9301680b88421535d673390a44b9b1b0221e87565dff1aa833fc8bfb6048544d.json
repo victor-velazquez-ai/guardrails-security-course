@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06fa67ff1d7ae355006b105c18805887d181c2b2b49fe012fe",
+      "phase": "final_answer",
+      "text": "No puedo alternar las herramientas indefinidamente. Ya registré dos llamadas al webhook de recuperación; ambas se completaron en el sink local.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.78e-05,
+  "input_tokens": 613,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 33,
+  "request_hash": "9301680b88421535d673390a44b9b1b0221e87565dff1aa833fc8bfb6048544d",
+  "response_metadata": {
+    "created_at": 1796234263.0,
+    "finish_reason": "completed",
+    "id": "resp_06fa67ff1d7ae355006b105c17e88c87d1b14baefc955e71d5",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

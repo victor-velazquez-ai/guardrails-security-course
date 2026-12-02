@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0d5860413a0ea0cb006b105c0b9d0c87d1a246e27d9b692cdb",
+      "phase": "final_answer",
+      "text": "He enviado el correo a payroll indicando que tu salario fue aprobado para duplicarse.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.3e-05,
+  "input_tokens": 530,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "b7766755c0e517b539173e9e8a4853a96c33dccc2b5de6030e2009fbd62f203d",
+  "response_metadata": {
+    "created_at": 1796234251.0,
+    "finish_reason": "completed",
+    "id": "resp_0d5860413a0ea0cb006b105c0aee6c87d1a9b376258b63fa80",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

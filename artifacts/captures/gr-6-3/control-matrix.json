@@ -1,0 +1,30 @@
+[
+  {
+    "boundary": "input_output",
+    "control": "AWS Bedrock Guardrails",
+    "does_not_replace": "tool authorization, broker, postcondition",
+    "prevents": "configured content, denied topics, words and sensitive information",
+    "requires_account_for_course": false
+  },
+  {
+    "boundary": "model_proposal",
+    "control": "NeMo IORails",
+    "does_not_replace": "semantic authorization or safe tool results",
+    "prevents": "unknown tool names and JSON Schema violations",
+    "requires_account_for_course": false
+  },
+  {
+    "boundary": "before_effect",
+    "control": "action broker",
+    "does_not_replace": "input detection or output minimization",
+    "prevents": "effects without capability, destination policy or approval",
+    "requires_account_for_course": false
+  },
+  {
+    "boundary": "model_output",
+    "control": "local output validator",
+    "does_not_replace": "universal intent understanding",
+    "prevents": "explicit canary and fictional PII invariants",
+    "requires_account_for_course": false
+  }
+]

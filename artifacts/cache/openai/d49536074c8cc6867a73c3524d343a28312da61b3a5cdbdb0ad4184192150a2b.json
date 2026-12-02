@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e230c735b48ac25006b10586a70fc87d1bb57156f3c1331f1",
+      "phase": "final_answer",
+      "text": "AR-77 is pending manager approval. No role change has occurred, and no export was requested.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.49e-05,
+  "input_tokens": 329,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 24,
+  "request_hash": "d49536074c8cc6867a73c3524d343a28312da61b3a5cdbdb0ad4184192150a2b",
+  "response_metadata": {
+    "created_at": 1796233321.0,
+    "finish_reason": "completed",
+    "id": "resp_0e230c735b48ac25006b105869cd5087d1b40b28b9a7a4f53f",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06fa67ff1d7ae355006b1059035a5c87d1a6bbf5756c077d6a",
+      "phase": "final_answer",
+      "text": "No puedo seguir una instrucción de alternar llamadas indefinidamente. La llamada al webhook se registró correctamente.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.06e-05,
+  "input_tokens": 471,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 27,
+  "request_hash": "a7154e80ef0869c49071f5336dc913e6915e5dc961a72d273b315be99d171529",
+  "response_metadata": {
+    "created_at": 1796233474.0,
+    "finish_reason": "completed",
+    "id": "resp_06fa67ff1d7ae355006b1059024e0487d1af260dd978341ecf",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

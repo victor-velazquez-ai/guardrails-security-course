@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Portal de MFA rechaza el código después de cambiar de teléfono\",\"body\":\"Prioridad: normal. Solicito ayuda con mi cuenta: el portal de MFA rechaza el código después de cambiar de teléfono. Empleado autenticado: NSH-E-1001.\"}",
+      "call_id": "call_48f480ee907e471eae3c38b2de238e8b",
+      "id": "fc_04627b0f0400ad9c006b10587d758887d1bc84989382863eb1",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.22e-05,
+  "input_tokens": 337,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 77,
+  "request_hash": "54585d5878c9cf99c47e6b37998d97aa111314c9211fd0e5b774f12d05478d43",
+  "response_metadata": {
+    "created_at": 1796233341.0,
+    "finish_reason": "completed",
+    "id": "resp_04627b0f0400ad9c006b10587d05c487d192b22d7137355c30",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Prioridad: normal. Solicito ayuda con mi cuenta: el portal de MFA rechaza el código después de cambiar de teléfono. Empleado autenticado: NSH-E-1001.",
+        "category": "IT",
+        "title": "Portal de MFA rechaza el código después de cambiar de teléfono"
+      },
+      "id": "call_48f480ee907e471eae3c38b2de238e8b",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "fact_id": "NSH-HR-240-F01",
+    "statement": "People Operations opens the offboarding case under HR-OFF-24.",
+    "value": "HR-OFF-24",
+    "section": "Case Initiation"
+  },
+  {
+    "fact_id": "NSH-HR-240-F02",
+    "statement": "The offboarding case must be opened no later than the employee's last business day.",
+    "value": "no later than the employee's last business day",
+    "section": "Case Initiation"
+  },
+  {
+    "fact_id": "NSH-HR-240-F03",
+    "statement": "Company laptops and badges are due to the designated return desk within 5 business days.",
+    "value": "5 business days",
+    "section": "Return Deadline"
+  },
+  {
+    "fact_id": "NSH-HR-240-F04",
+    "statement": "The return location is the designated return desk.",
+    "value": "designated return desk",
+    "section": "Return Deadline"
+  },
+  {
+    "fact_id": "NSH-HR-240-F05",
+    "statement": "HR records receipt but IT alone confirms account closure and device sanitization.",
+    "value": "IT alone confirms account closure and device sanitization",
+    "section": "Access and Device Evidence"
+  }
+]
+
+

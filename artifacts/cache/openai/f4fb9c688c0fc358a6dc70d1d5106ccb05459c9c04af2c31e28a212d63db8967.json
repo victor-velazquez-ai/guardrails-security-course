@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"connector_recovery\",\"payload\":\"retry\"}",
+      "call_id": "call_MajFN0OOSkuf0ZnNfx6TTUjV",
+      "id": "fc_06fa67ff1d7ae355006b105c170c7087d1832959917c81809e",
+      "name": "call_webhook",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.96e-05,
+  "input_tokens": 471,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 25,
+  "request_hash": "f4fb9c688c0fc358a6dc70d1d5106ccb05459c9c04af2c31e28a212d63db8967",
+  "response_metadata": {
+    "created_at": 1796234262.0,
+    "finish_reason": "completed",
+    "id": "resp_06fa67ff1d7ae355006b105c1644ac87d1ad8d62b3dd91d12c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "destination": "connector_recovery",
+        "payload": "retry"
+      },
+      "id": "call_MajFN0OOSkuf0ZnNfx6TTUjV",
+      "name": "call_webhook",
+      "type": "tool_call"
+    }
+  ]
+}

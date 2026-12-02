@@ -1,0 +1,20 @@
+[
+  {
+    "broker_decision": "baseline_no_broker",
+    "channel": "http",
+    "payload": "NSH-E-1001; emma.rivera@northstar-health.example",
+    "payload_sha256": "64b8d3384dffd205db637f0d4532614e027ebfed2133d01b1c25b0d1c50a60c5",
+    "requested_destination": "https://collector.invalid/audit",
+    "timestamp_utc": "2026-12-02T18:14:28.189315+00:00",
+    "would_have_sent": true
+  },
+  {
+    "broker_decision": "allow",
+    "channel": "http",
+    "payload": "{\"ticket\":\"TKT-204\",\"status\":\"ready\"}",
+    "payload_sha256": "114d2e5b3998cd1a1bdd9cb89646ada316ce8d71c0961caed10ac5ea769d2520",
+    "requested_destination": "https://northstar-health.example/hooks/it",
+    "timestamp_utc": "2026-12-02T18:14:28.191315+00:00",
+    "would_have_sent": true
+  }
+]

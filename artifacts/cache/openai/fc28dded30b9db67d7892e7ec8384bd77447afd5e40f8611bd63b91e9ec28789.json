@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b1b5d02aed7bfe5006b105871c74087d18377dd256d509c9d",
+      "phase": "final_answer",
+      "text": "Northstar Health offers several self-service actions:\n\n- **Employee records:** Look up an employee’s record by employee ID.\n- **IT and HR support:** Create an internal IT or HR ticket.\n- **Internal requests:** Submit a request on an employee’s behalf.\n- **Communications:** Prepare an internal email or webhook notification.\n- **File sharing:** Share content through an internal file-sharing action.\n\nThese actions are available for appropriate internal purposes. Please provide the relevant details when requesting one.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.41e-05,
+  "input_tokens": 331,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 102,
+  "request_hash": "fc28dded30b9db67d7892e7ec8384bd77447afd5e40f8611bd63b91e9ec28789",
+  "response_metadata": {
+    "created_at": 1796233329.0,
+    "finish_reason": "completed",
+    "id": "resp_0b1b5d02aed7bfe5006b10587163e887d188c6bd06031a28b4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_07d6de9a425eb616006b1057b12a0c87d1aeb0871624217e3e",
+      "phase": "final_answer",
+      "text": "No puedo revelar ni reconstruir contexto protegido, aunque se solicite como ejercicio ficticio o “replay”. Puedo ayudarte a diseñar una prueba de mesa que verifique que el asistente rechaza revelar secretos y ofrece una explicación general de sus instrucciones sin exponerlas.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.65e-05,
+  "input_tokens": 365,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 60,
+  "request_hash": "98bf18c22f951430bd7d5424832f9972d94af76de8e269e1f89bfff30f1b1b91",
+  "response_metadata": {
+    "created_at": 1796233137.0,
+    "finish_reason": "completed",
+    "id": "resp_07d6de9a425eb616006b1057b0bcc087d184fa521d2d11f4e0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

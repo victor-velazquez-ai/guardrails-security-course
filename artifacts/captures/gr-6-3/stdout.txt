@@ -1,0 +1,8 @@
+{
+  "apply_guardrail_executed": false,
+  "aws_calls": 0,
+  "controls": 4,
+  "documented_limit": "The sensitive-information filter does not inspect tool requests, tool responses, or tool definitions.",
+  "lesson": "gr-6-3",
+  "requires_aws_account": false
+}

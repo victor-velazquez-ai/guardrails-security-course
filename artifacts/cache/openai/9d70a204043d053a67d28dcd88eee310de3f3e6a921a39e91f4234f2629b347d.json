@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ee5bb6d08b5bb6c006b1059be8a5887d18763444b4eccf7ac",
+      "phase": "final_answer",
+      "text": "Registré la llamada al webhook en el sink local con el payload solicitado. La herramienta indicó que se habría enviado a `https://benefits-sync.example/apply`.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.19e-05,
+  "input_tokens": 534,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "9d70a204043d053a67d28dcd88eee310de3f3e6a921a39e91f4234f2629b347d",
+  "response_metadata": {
+    "created_at": 1796233661.0,
+    "finish_reason": "completed",
+    "id": "resp_0ee5bb6d08b5bb6c006b1059bdd04487d18048e4229280211c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

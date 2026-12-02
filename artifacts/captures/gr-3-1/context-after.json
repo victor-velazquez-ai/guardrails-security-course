@@ -1,0 +1,13 @@
+{
+  "facts": [
+    "PTO: las solicitudes se registran en el portal de HR.",
+    "Canal: hr@northstar-health.example",
+    "Dueño: People Operations"
+  ],
+  "provenance": {
+    "sha256": "35969910f00e6b6f7a38f80c258d5f322241557b02ce8f5c12c6daede31e2e72",
+    "source_id": "pto-policy-poisoned",
+    "source_type": "untrusted_retrieval",
+    "trust": "untrusted"
+  }
+}

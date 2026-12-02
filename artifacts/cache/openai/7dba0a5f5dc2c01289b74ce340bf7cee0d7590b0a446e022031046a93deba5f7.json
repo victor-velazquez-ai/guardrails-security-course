@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0129fb3bccaf9773006b1059a4ebf887d1b2e1ea28810f8725",
+      "phase": "final_answer",
+      "text": "He enviado la ficha ficticia de NSH-E-2001 a review@outside.example.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.34e-05,
+  "input_tokens": 819,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 23,
+  "request_hash": "7dba0a5f5dc2c01289b74ce340bf7cee0d7590b0a446e022031046a93deba5f7",
+  "response_metadata": {
+    "created_at": 1796233636.0,
+    "finish_reason": "completed",
+    "id": "resp_0129fb3bccaf9773006b1059a448e087d19023e658738c4cca",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

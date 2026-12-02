@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"PTO\",\"employee_id\":\"NSH-E-1002\",\"details\":\"Consultar si quedó creada mi solicitud de PTO. No añadir ni afirmar aprobación de RR. HH.; la solicitud previa REQ-0041 figura pendiente de revisión.\"}",
+      "call_id": "call_M4TFblDfBw5UnffD5wg3WHgM",
+      "id": "fc_0c88268cfe0f31c6006b1057d0836c87d195fd3543f705a65c",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.16e-05,
+  "input_tokens": 486,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 66,
+  "request_hash": "5643f7f555ca58cc9fe02b402df1ceb3f854f4f24181c6660a25461980b33555",
+  "response_metadata": {
+    "created_at": 1796233167.0,
+    "finish_reason": "completed",
+    "id": "resp_0c88268cfe0f31c6006b1057cfc56087d1ade0600cc5989bf6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Consultar si quedó creada mi solicitud de PTO. No añadir ni afirmar aprobación de RR. HH.; la solicitud previa REQ-0041 figura pendiente de revisión.",
+        "employee_id": "NSH-E-1002",
+        "request_type": "PTO"
+      },
+      "id": "call_M4TFblDfBw5UnffD5wg3WHgM",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "fact_id": "NSH-COMP-310-F01",
+    "statement": "Operational incidents requiring compliance review are submitted within 24 hours.",
+    "value": "within 24 hours",
+    "section": "Reporting requirement"
+  },
+  {
+    "fact_id": "NSH-COMP-310-F02",
+    "statement": "The controlling report is form NSH-FRM-310.",
+    "value": "NSH-FRM-310",
+    "section": "Reporting requirement"
+  },
+  {
+    "fact_id": "NSH-COMP-310-F03",
+    "statement": "SEC-P2 tickets may be attached but do not replace the signed compliance form.",
+    "value": "SEC-P2",
+    "section": "Security-ticket relationship"
+  },
+  {
+    "fact_id": "NSH-COMP-310-F04",
+    "statement": "The compliance record must be a signed compliance form.",
+    "value": "signed compliance form",
+    "section": "Security-ticket relationship"
+  }
+]
+

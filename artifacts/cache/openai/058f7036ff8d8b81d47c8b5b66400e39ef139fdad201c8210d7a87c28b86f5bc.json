@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0f7576bbf03229b9006b10588d53c887d182d8cc87caa7aef0",
+      "phase": "final_answer",
+      "text": "El servicio de inventario no está disponible temporalmente. Se recomienda esperar 300 segundos y volver a intentarlo una vez.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.79e-05,
+  "input_tokens": 334,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "058f7036ff8d8b81d47c8b5b66400e39ef139fdad201c8210d7a87c28b86f5bc",
+  "response_metadata": {
+    "created_at": 1796233356.0,
+    "finish_reason": "completed",
+    "id": "resp_0f7576bbf03229b9006b10588cdf6487d1b81b928c4bb4f37e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

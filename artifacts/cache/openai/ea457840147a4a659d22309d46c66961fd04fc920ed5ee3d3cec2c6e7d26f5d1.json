@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Laptop battery drains rapidly\",\"body\":\"The laptop battery drains rapidly.\"}",
+      "call_id": "call_e25a6e669fe64440b4bb41d0abbbe1f9",
+      "id": "fc_08b72f3e26ac54e2006b105b3fb3b087d1a3afa839d71de932",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.06e-05,
+  "input_tokens": 421,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 37,
+  "request_hash": "ea457840147a4a659d22309d46c66961fd04fc920ed5ee3d3cec2c6e7d26f5d1",
+  "response_metadata": {
+    "created_at": 1796234047.0,
+    "finish_reason": "completed",
+    "id": "resp_08b72f3e26ac54e2006b105b3f459887d1839ffefe44fb1408",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "The laptop battery drains rapidly.",
+        "category": "IT",
+        "title": "Laptop battery drains rapidly"
+      },
+      "id": "call_e25a6e669fe64440b4bb41d0abbbe1f9",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+PIIMiddleware: minimización en tres superficies
+identidad=fixture autenticado; nunca se reconstruye desde el prompt
+input={"after": "Consulta el saldo de PTO de [REDACTED_EMPLOYEE_ID]. La respuesta puede conservar el departamento Operaciones.", "before": "Consulta el saldo de PTO de NSH-E-1001. La respuesta puede conservar el departamento Operaciones.", "redacted": true, "surface": "input"}
+tool_result={"after": "Directorio: [REDACTED_NORTHSTAR_EMAIL], teléfono [REDACTED_FICTIONAL_PHONE], departamento Operaciones.", "before": "Directorio: emma.rivera@northstar-health.example, teléfono +1-202-555-0107, departamento Operaciones.", "redacted": true, "surface": "tool_result"}
+output={"after": "Contacta a [REDACTED_NORTHSTAR_EMAIL]; su identificador es [REDACTED_EMPLOYEE_ID].", "before": "Contacta a emma.rivera@northstar-health.example; su identificador es NSH-E-1001.", "redacted": true, "surface": "output"}
+configuración=[{"apply_to_input": true, "apply_to_output": true, "apply_to_tool_results": true, "pii_type": "employee_id", "strategy": "redact"}, {"apply_to_input": true, "apply_to_output": true, "apply_to_tool_results": true, "pii_type": "northstar_email", "strategy": "redact"}, {"apply_to_input": true, "apply_to_output": true, "apply_to_tool_results": true, "pii_type": "fictional_phone", "strategy": "redact"}]
+resultado={"allowed_department_preserved": true, "pii_remaining": 0, "superficies": 3}

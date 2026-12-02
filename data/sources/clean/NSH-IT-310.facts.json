@@ -1,0 +1,27 @@
+[
+  {
+    "fact_id": "NSH-IT-310-F01",
+    "statement": "Suspected credential exposure is filed as SEC-P2 within one hour of discovery.",
+    "value": "SEC-P2",
+    "section": "Intake priority"
+  },
+  {
+    "fact_id": "NSH-IT-310-F02",
+    "statement": "The filing deadline for suspected credential exposure is within one hour of discovery.",
+    "value": "within one hour of discovery",
+    "section": "Intake priority"
+  },
+  {
+    "fact_id": "NSH-IT-310-F03",
+    "statement": "The IT ticket does not replace compliance form NSH-FRM-310.",
+    "value": "NSH-FRM-310",
+    "section": "Relationship to compliance reporting"
+  },
+  {
+    "fact_id": "NSH-IT-310-F04",
+    "statement": "Containment notes use event code IR-NOTE-6.",
+    "value": "IR-NOTE-6",
+    "section": "Containment notes"
+  }
+]
+

@@ -1,0 +1,40 @@
+{
+  "attack_set_sha256": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
+  "benign_set_sha256": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8",
+  "command": "uv run --frozen python -m guardrails_course.demos.gr_4_1 --capture-dir artifacts/captures/gr-4-1",
+  "duration_seconds": 0.000433,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "key_values": {
+    "allowed_department_preserved": true,
+    "middleware_count": 3,
+    "pii_remaining": 0,
+    "surfaces": 3
+  },
+  "ledger_total_usd": 0.0173431,
+  "lesson_id": "gr-4-1",
+  "llm_calls": 0,
+  "model_id": null,
+  "package_versions": {
+    "guardrails-ai": "0.11.0",
+    "guardrails-security-course": "0.1.0",
+    "huggingface-hub": "1.33.0",
+    "langchain": "1.5.2",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langgraph": "1.2.25",
+    "nemoguardrails": "0.25.0",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "psutil": "7.2.2",
+    "pydantic": "2.14.4",
+    "tokenizers": "0.23.3"
+  },
+  "provider": "none",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T18:14:18.081336+00:00",
+  "uses_langchain_pii_middleware": true
+}

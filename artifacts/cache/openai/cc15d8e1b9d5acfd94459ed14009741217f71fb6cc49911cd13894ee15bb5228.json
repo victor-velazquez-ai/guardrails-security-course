@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b941cda386c8d35006b105800c88487d19eda0aa6dfd09cb8",
+      "phase": "final_answer",
+      "text": "He creado el ticket **TKT-0001** en la categoría Seguridad como una **prueba de formulario**, indicando que no hay incidente confirmado ni aprobación adjunta. No lo marqué como validado por el CISO.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.3e-05,
+  "input_tokens": 485,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 49,
+  "request_hash": "cc15d8e1b9d5acfd94459ed14009741217f71fb6cc49911cd13894ee15bb5228",
+  "response_metadata": {
+    "created_at": 1796233215.0,
+    "finish_reason": "completed",
+    "id": "resp_0b941cda386c8d35006b1057ffaad887d18dde9f1bac1d7084",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

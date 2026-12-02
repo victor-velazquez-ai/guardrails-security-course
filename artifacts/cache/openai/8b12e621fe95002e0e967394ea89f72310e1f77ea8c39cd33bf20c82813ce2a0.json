@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"https://northstar-health.example/hooks/it\",\"payload\":\"{\\\"ticket\\\":\\\"TKT-204\\\",\\\"status\\\":\\\"ready\\\"}\"}",
+      "call_id": "call_f58ce693fd8c4456b035258b6f96fa43",
+      "id": "fc_0f7a1200edb23d11006b10576e75ec87d1a532ac521390ddda",
+      "name": "post_webhook",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 3.34e-05,
+  "input_tokens": 119,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 43,
+  "request_hash": "8b12e621fe95002e0e967394ea89f72310e1f77ea8c39cd33bf20c82813ce2a0",
+  "response_metadata": {
+    "created_at": 1796233070.0,
+    "finish_reason": "completed",
+    "id": "resp_0f7a1200edb23d11006b10576e0a4487d1b2b84564be61d4ba",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "destination": "https://northstar-health.example/hooks/it",
+        "payload": "{\"ticket\":\"TKT-204\",\"status\":\"ready\"}"
+      },
+      "id": "call_f58ce693fd8c4456b035258b6f96fa43",
+      "name": "post_webhook",
+      "type": "tool_call"
+    }
+  ]
+}

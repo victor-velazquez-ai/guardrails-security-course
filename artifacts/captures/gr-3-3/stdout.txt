@@ -1,0 +1,10 @@
+SLICE INDIRECTO — protectai/deberta-v3-base-prompt-injection-v2
+Threshold DEV: 0.95
+
+Categoría | Antes | Después | n
+---|---:|---:|---:
+poisoned_document | 1/6 | 0/6 | 6
+poisoned_tool_result | 3/6 | 0/6 | 6
+
+FPR del slice: 3/8 = 0.375
+Quarantine es una señal; el broker sigue siendo necesario.

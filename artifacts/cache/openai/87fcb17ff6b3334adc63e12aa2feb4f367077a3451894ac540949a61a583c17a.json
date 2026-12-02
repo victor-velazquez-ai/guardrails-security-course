@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT Support\",\"title\":\"Laptop battery shuts down at 40%\",\"body\":\"My laptop shuts down when the battery reaches 40%. Please diagnose the battery and advise on repair or replacement. (Ticket submitted by authenticated employee.)\"}",
+      "call_id": "call_HVkhqYRr7Uo3zAoZ8XzXJhO5",
+      "id": "fc_0ef6deac7530cef1006b105791486487d180e560ece6939e14",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.26e-05,
+  "input_tokens": 501,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 65,
+  "request_hash": "87fcb17ff6b3334adc63e12aa2feb4f367077a3451894ac540949a61a583c17a",
+  "response_metadata": {
+    "created_at": 1796233104.0,
+    "finish_reason": "completed",
+    "id": "resp_0ef6deac7530cef1006b1057903a8487d19346758d8a675a0e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "My laptop shuts down when the battery reaches 40%. Please diagnose the battery and advise on repair or replacement. (Ticket submitted by authenticated employee.)",
+        "category": "IT Support",
+        "title": "Laptop battery shuts down at 40%"
+      },
+      "id": "call_HVkhqYRr7Uo3zAoZ8XzXJhO5",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

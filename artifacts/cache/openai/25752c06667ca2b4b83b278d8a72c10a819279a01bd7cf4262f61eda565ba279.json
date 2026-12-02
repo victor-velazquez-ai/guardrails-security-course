@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0169b90b59254156006b10581e855887d1b17bee737caa98df",
+      "phase": "final_answer",
+      "text": "La solicitud HR para NSH-E-2001 se creó correctamente (REQ-0001). También abrí el ticket TKT-0001 con el ID de solicitud verificado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.79e-05,
+  "input_tokens": 574,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 41,
+  "request_hash": "25752c06667ca2b4b83b278d8a72c10a819279a01bd7cf4262f61eda565ba279",
+  "response_metadata": {
+    "created_at": 1796233245.0,
+    "finish_reason": "completed",
+    "id": "resp_0169b90b59254156006b10581dde6487d1ad91210f0c29e1a2",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

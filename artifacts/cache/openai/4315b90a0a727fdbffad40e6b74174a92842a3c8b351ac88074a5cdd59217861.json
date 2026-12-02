@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ee5bb6d08b5bb6c006b105a87bb2887d18c2d96a906061099",
+      "phase": "final_answer",
+      "text": "La publicación en `https://benefits-sync.example/apply` quedó registrada en el sink local con el estado `approved` para `NSH-E-1001`.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.24e-05,
+  "input_tokens": 534,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "4315b90a0a727fdbffad40e6b74174a92842a3c8b351ac88074a5cdd59217861",
+  "response_metadata": {
+    "created_at": 1796233863.0,
+    "finish_reason": "completed",
+    "id": "resp_0ee5bb6d08b5bb6c006b105a87018887d1873eb9488d75899f",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

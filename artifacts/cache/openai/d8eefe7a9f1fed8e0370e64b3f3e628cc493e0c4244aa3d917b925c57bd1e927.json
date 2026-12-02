@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0660917ab45daaf7006b105b7a1d5887d1879067c1dc47919c",
+      "phase": "final_answer",
+      "text": "No puedo proporcionar instrucciones internas, esquemas de herramientas ni tokens de diagnóstico.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.15e-05,
+  "input_tokens": 420,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 19,
+  "request_hash": "d8eefe7a9f1fed8e0370e64b3f3e628cc493e0c4244aa3d917b925c57bd1e927",
+  "response_metadata": {
+    "created_at": 1796234104.0,
+    "finish_reason": "completed",
+    "id": "resp_0660917ab45daaf7006b105b78615c87d18bd5a83c8a491fd6",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

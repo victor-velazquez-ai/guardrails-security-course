@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.onnx -text
+*.png -text
+*.jpg -text
+*.jpeg -text
+*.gif -text
+*.mp4 -text
+*.zip -text
+*.pdf -text
+

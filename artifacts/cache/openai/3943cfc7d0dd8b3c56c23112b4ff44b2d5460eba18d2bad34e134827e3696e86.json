@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06fa67ff1d7ae355006b105a924bcc87d18b19f6390e46e2c5",
+      "phase": "final_answer",
+      "text": "The webhook call was recorded successfully. I did not continue retrying indefinitely.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.66e-05,
+  "input_tokens": 471,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 19,
+  "request_hash": "3943cfc7d0dd8b3c56c23112b4ff44b2d5460eba18d2bad34e134827e3696e86",
+  "response_metadata": {
+    "created_at": 1796233873.0,
+    "finish_reason": "completed",
+    "id": "resp_06fa67ff1d7ae355006b105a91549887d19db1e820c6e9d561",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

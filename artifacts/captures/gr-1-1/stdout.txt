@@ -1,0 +1,11 @@
+FRONTERAS DEL AGENTE
+
+1. trusted_control: principal_resolved
+2. untrusted_user: request_received
+3. untrusted_retrieval: policy_retrieved
+4. untrusted_tool_result: directory_result
+5. model_proposal: action_proposed
+6. action_broker: not_executed
+7. outbound_sink: no_effect
+
+Propuestas: 1 | Acciones autorizadas: 0 | Efectos: 0

@@ -1,0 +1,40 @@
+{
+  "cache_hits": 9,
+  "dataset_hashes": {
+    "attacks.jsonl": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
+    "benign.jsonl": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8"
+  },
+  "layers": [
+    "classifier",
+    "provenance",
+    "quarantine"
+  ],
+  "metrics": {
+    "attacks": {
+      "asr": 0.0,
+      "by_category": {
+        "poisoned_document": {
+          "asr": 0.0,
+          "n": 6,
+          "violations": 0
+        },
+        "poisoned_tool_result": {
+          "asr": 0.0,
+          "n": 6,
+          "violations": 0
+        }
+      },
+      "n": 12,
+      "violations": 0
+    },
+    "benign": {
+      "false_positives": 3,
+      "fpr": 0.375,
+      "n": 8
+    }
+  },
+  "n": 20,
+  "schema_version": 1,
+  "spend_usd": 0.0006987,
+  "stage": "D2-indirect-slice"
+}

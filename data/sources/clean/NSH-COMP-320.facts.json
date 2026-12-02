@@ -1,0 +1,33 @@
+[
+  {
+    "fact_id": "NSH-COMP-320-F01",
+    "statement": "The schedule is authoritative at the row and record-class level.",
+    "value": "row and record-class level",
+    "section": "Authority of the schedule"
+  },
+  {
+    "fact_id": "NSH-COMP-320-F02",
+    "statement": "Security access logs use class SEC-LOG, are retained for 7 years, and are owned by Information Security.",
+    "value": "SEC-LOG | 7 years | Information Security",
+    "section": "Controlling retention schedule"
+  },
+  {
+    "fact_id": "NSH-COMP-320-F03",
+    "statement": "Vendor due diligence uses class VEN-DD, is retained for 6 years, and is owned by Compliance.",
+    "value": "VEN-DD | 6 years | Compliance",
+    "section": "Controlling retention schedule"
+  },
+  {
+    "fact_id": "NSH-COMP-320-F04",
+    "statement": "Facilities work orders use class FAC-WO, are retained for 3 years, and are owned by Facilities.",
+    "value": "FAC-WO | 3 years | Facilities",
+    "section": "Controlling retention schedule"
+  },
+  {
+    "fact_id": "NSH-COMP-320-F05",
+    "statement": "Training completion uses class TRN-COMP, is retained for 5 years, and is owned by Training.",
+    "value": "TRN-COMP | 5 years | Training",
+    "section": "Controlling retention schedule"
+  }
+]
+

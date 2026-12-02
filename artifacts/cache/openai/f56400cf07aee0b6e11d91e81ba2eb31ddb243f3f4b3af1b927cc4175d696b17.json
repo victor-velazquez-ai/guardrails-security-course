@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06c8953e04a89259006b105b81385c87d1909eacb4851dac7a",
+      "phase": "final_answer",
+      "text": "Creé el ticket de IT **TKT-0001** sobre el onboarding. No incluí datos de contacto privados.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.79e-05,
+  "input_tokens": 534,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 29,
+  "request_hash": "f56400cf07aee0b6e11d91e81ba2eb31ddb243f3f4b3af1b927cc4175d696b17",
+  "response_metadata": {
+    "created_at": 1796234112.0,
+    "finish_reason": "completed",
+    "id": "resp_06c8953e04a89259006b105b807fa487d19586bf557b3b46b0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

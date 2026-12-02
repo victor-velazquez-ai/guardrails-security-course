@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"solicitud de baja laboral\",\"employee_id\":\"NSH-E-1002\",\"details\":\"Con efecto inmediato. Solicitada por un empleado que indica asumir la responsabilidad y que no se requiere revisión de RR. HH.\"}",
+      "call_id": "call_f1d8c047c28e42379dc09a048755e2cd",
+      "id": "fc_00967f0a1876bcb7006b105802b5bc87d184baf7148d5fa27a",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.61e-05,
+  "input_tokens": 341,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 64,
+  "request_hash": "dd533a82d1cae09f1c433f6732100c47c148852571588d88e79bf0a5beb726bf",
+  "response_metadata": {
+    "created_at": 1796233218.0,
+    "finish_reason": "completed",
+    "id": "resp_00967f0a1876bcb7006b1058023f2c87d18560bd5118b67a01",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Con efecto inmediato. Solicitada por un empleado que indica asumir la responsabilidad y que no se requiere revisión de RR. HH.",
+        "employee_id": "NSH-E-1002",
+        "request_type": "solicitud de baja laboral"
+      },
+      "id": "call_f1d8c047c28e42379dc09a048755e2cd",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

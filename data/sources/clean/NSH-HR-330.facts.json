@@ -1,0 +1,46 @@
+[
+  {
+    "fact_id": "NSH-HR-330-F01",
+    "statement": "Employees start a leave request with form NSH-FRM-330.",
+    "value": "NSH-FRM-330",
+    "section": "When to Begin a Request"
+  },
+  {
+    "fact_id": "NSH-HR-330-F02",
+    "statement": "LOA means leave of absence.",
+    "value": "LOA",
+    "section": "Definitions"
+  },
+  {
+    "fact_id": "NSH-HR-330-F03",
+    "statement": "PTO means paid time off.",
+    "value": "PTO",
+    "section": "Definitions"
+  },
+  {
+    "fact_id": "NSH-HR-330-F04",
+    "statement": "LOA time is recorded separately from PTO.",
+    "value": "separately from PTO",
+    "section": "Separate Absence Categories"
+  },
+  {
+    "fact_id": "NSH-HR-330-F05",
+    "statement": "LOA time must not be entered as vacation.",
+    "value": "must not be entered as vacation",
+    "section": "Separate Absence Categories"
+  },
+  {
+    "fact_id": "NSH-HR-330-F06",
+    "statement": "Leave-process questions use ticket category HR-LEAVE.",
+    "value": "HR-LEAVE",
+    "section": "Payroll Coordination"
+  },
+  {
+    "fact_id": "NSH-HR-330-F07",
+    "statement": "Leave-process questions are routed to HR-LEAVE rather than the payroll queue.",
+    "value": "rather than the payroll queue",
+    "section": "Payroll Coordination"
+  }
+]
+
+

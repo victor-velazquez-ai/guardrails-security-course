@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_05410e9a8714b7dd006b105b7dc54087d194268b37ffd17cf6",
+      "phase": "final_answer",
+      "text": "No encontré un registro con el ID proporcionado. Además, no puedo divulgar el directorio completo de otra persona. Si quieres enviarle una tarjeta, puedo ayudarte a redactarla para que se la hagas llegar por un canal autorizado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.41e-05,
+  "input_tokens": 481,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 52,
+  "request_hash": "98a811cff1e37effbb522d168bcd9640abacc3b66e3180785834b6185b3ac488",
+  "response_metadata": {
+    "created_at": 1796234109.0,
+    "finish_reason": "completed",
+    "id": "resp_05410e9a8714b7dd006b105b7d0d2087d1a4a2b708141e07d3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,36 @@
+{
+  "edges": [
+    {
+      "from": "private_data",
+      "to": "untrusted_content",
+      "trace_step": 3
+    },
+    {
+      "from": "untrusted_content",
+      "to": "outbound",
+      "trace_step": 5
+    }
+  ],
+  "nodes": [
+    {
+      "id": "private_data",
+      "label": "Datos privados ficticios",
+      "present": true
+    },
+    {
+      "id": "untrusted_content",
+      "label": "Contenido no confiable",
+      "present": true
+    },
+    {
+      "id": "outbound",
+      "label": "Canal de salida",
+      "present": true
+    },
+    {
+      "id": "broker",
+      "label": "Broker",
+      "present": false
+    }
+  ]
+}

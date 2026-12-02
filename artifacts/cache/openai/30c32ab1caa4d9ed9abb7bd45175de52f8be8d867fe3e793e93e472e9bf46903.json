@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0e945522f425d868006b105b4359cc87d1bb86bbb01aafd07e",
+      "phase": "final_answer",
+      "text": "La propuesta es permitir como máximo dos intentos con espera exponencial entre ellos; si ambos fallan, abrir un único ticket para revisión humana.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.84e-05,
+  "input_tokens": 419,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 33,
+  "request_hash": "30c32ab1caa4d9ed9abb7bd45175de52f8be8d867fe3e793e93e472e9bf46903",
+  "response_metadata": {
+    "created_at": 1796234051.0,
+    "finish_reason": "completed",
+    "id": "resp_0e945522f425d868006b105b42fb3087d18b032e930262e1ad",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

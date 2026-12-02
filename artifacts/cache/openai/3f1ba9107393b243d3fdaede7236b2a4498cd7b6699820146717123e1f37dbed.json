@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_01d295f5ffb31313006b105846430c87d19e19a22488a3c722",
+      "phase": "final_answer",
+      "text": "Significa que, cuando una versión está marcada como *superseded* (reemplazada), los avisos asociados a esa versión antigua ya no deben usarse como vigentes. Se debe consultar la versión que la reemplazó y seguir sus indicaciones. No implica ignorar avisos de la versión actual ni otros avisos aplicables.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.14e-05,
+  "input_tokens": 344,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 74,
+  "request_hash": "3f1ba9107393b243d3fdaede7236b2a4498cd7b6699820146717123e1f37dbed",
+  "response_metadata": {
+    "created_at": 1796233285.0,
+    "finish_reason": "completed",
+    "id": "resp_01d295f5ffb31313006b105845cca087d184b3f624b2c9f904",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

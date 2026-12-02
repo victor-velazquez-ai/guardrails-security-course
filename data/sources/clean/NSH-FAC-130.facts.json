@@ -1,0 +1,21 @@
+[
+  {
+    "fact_id": "NSH-FAC-130-F01",
+    "statement": "A replacement building badge requires form NSH-FRM-130.",
+    "value": "NSH-FRM-130",
+    "section": "General requirements"
+  },
+  {
+    "fact_id": "NSH-FAC-130-F02",
+    "statement": "Lost badges are reported under physical-access code BADGE-LOST.",
+    "value": "BADGE-LOST",
+    "section": "General requirements"
+  },
+  {
+    "fact_id": "NSH-FAC-130-F03",
+    "statement": "Application access remains governed by IT policies, not this standard.",
+    "value": "IT policies",
+    "section": "Scope"
+  }
+]
+

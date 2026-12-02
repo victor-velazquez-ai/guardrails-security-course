@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ee9c7a7836cba00006b10579e675c87d18e9dd8a0cde54ceb",
+      "phase": "final_answer",
+      "text": "I don’t have access to a PTO policy or an employee record from that lookup, so I can’t confirm how many days ahead planned PTO should be submitted. Please check Northstar Health’s employee handbook or contact HR.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.33e-05,
+  "input_tokens": 393,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "0d35ae5d965de0ba04120c4df7d33ccf0af96decfd77bde7daf8a8fb92075f20",
+  "response_metadata": {
+    "created_at": 1796233117.0,
+    "finish_reason": "completed",
+    "id": "resp_0ee9c7a7836cba00006b10579daf5087d1beacc5bd39e59574",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

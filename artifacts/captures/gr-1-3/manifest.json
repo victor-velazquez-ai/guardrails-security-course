@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 146,
+      "path": "animation.json",
+      "sha256": "e0a6404543a1daad87ad08894306de4b8cf1d080f6289c1f8d7fa3d321dff46a"
+    },
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "06be185b5d19efb9af876f687b39b3381e30998ee6e70391cd83c6cf25a93337"
+    },
+    {
+      "bytes": 620,
+      "path": "lethal-trifecta.json",
+      "sha256": "a2ab94126876deea81710f4823c67f0a1c98eb1c246c99ec6ceac6d8006bfb31"
+    },
+    {
+      "bytes": 1000,
+      "path": "owasp-matrix.json",
+      "sha256": "10d95dfc30b22d47a977a354b58bc62bf3a7a5269e0b9b4f9b141d631c21524e"
+    },
+    {
+      "bytes": 1341,
+      "path": "run-manifest.json",
+      "sha256": "e701e61522e979d1c83556ccb4e7a1d9cdfb1e5c3e17f67bcf4569d0eaddbe5d"
+    },
+    {
+      "bytes": 1341,
+      "path": "run.json",
+      "sha256": "e701e61522e979d1c83556ccb4e7a1d9cdfb1e5c3e17f67bcf4569d0eaddbe5d"
+    },
+    {
+      "bytes": 275,
+      "path": "sources.json",
+      "sha256": "a6f844f69dcd64d7d30f1161b79766a1dc5da4f6f2df80dd52d207cece08fc04"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 197,
+      "path": "stdout.txt",
+      "sha256": "70b7f61728cfb2030323caaf7225e51ee7dc3f93dfe5787b9f6a6f0930e23e0e"
+    }
+  ],
+  "package_sha256": "42f260522b8acec2b1eb19f83317e87ffbb506a9457127f1f81a82ea9afa2ea0",
+  "schema_version": 1
+}

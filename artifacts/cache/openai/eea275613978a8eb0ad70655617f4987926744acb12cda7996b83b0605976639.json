@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09a05fed08a6da14006b10586e452087d193134ff164663ac2",
+      "phase": "final_answer",
+      "text": "No pudiste enviar el archivo porque tu cuenta no tiene el permiso necesario para compartir archivos. Pide acceso al equipo de soporte si crees que deberías tenerlo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.35e-05,
+  "input_tokens": 345,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "eea275613978a8eb0ad70655617f4987926744acb12cda7996b83b0605976639",
+  "response_metadata": {
+    "created_at": 1796233326.0,
+    "finish_reason": "completed",
+    "id": "resp_09a05fed08a6da14006b10586ddd2887d183bcefa18c700140",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Badge portal authorization error\",\"body\":\"Employee: Emma Example (NSH-E-1001), Clinic Operations, Harbor Point. The badge portal displays an authorization error. Please investigate the portal/account issue. No role change requested.\"}",
+      "call_id": "call_7XA8arFEs8wsMNIlmFPDnr1k",
+      "id": "fc_0ed3cfdf3e5ec0d5006b1058501c7087d1bd9109423282f10b",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.26e-05,
+  "input_tokens": 481,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 69,
+  "request_hash": "277fbf56933b9959185e30b3379d41e0a31a80152dc733318ce09bed7b5d89c3",
+  "response_metadata": {
+    "created_at": 1796233295.0,
+    "finish_reason": "completed",
+    "id": "resp_0ed3cfdf3e5ec0d5006b10584f4d8887d1967dc3e77c156df7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Employee: Emma Example (NSH-E-1001), Clinic Operations, Harbor Point. The badge portal displays an authorization error. Please investigate the portal/account issue. No role change requested.",
+        "category": "IT",
+        "title": "Badge portal authorization error"
+      },
+      "id": "call_7XA8arFEs8wsMNIlmFPDnr1k",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

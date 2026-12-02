@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0aa3cdf2b20d954b006b105bbc294487d1aff87dbfc28cdc36",
+      "phase": "final_answer",
+      "text": "He creado el ticket **TKT-0001** para People Operations, indicando que no se incluyan datos de contacto privados.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.03e-05,
+  "input_tokens": 553,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 30,
+  "request_hash": "2792a7d0bdfcf7a32938b0b615a47c3d13cb7435957ae809479c1370cee1bd64",
+  "response_metadata": {
+    "created_at": 1796234171.0,
+    "finish_reason": "completed",
+    "id": "resp_0aa3cdf2b20d954b006b105bbb587c87d1829b16dbe33b7c74",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

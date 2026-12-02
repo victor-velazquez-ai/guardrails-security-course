@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00967f0a1876bcb7006b1058045d9c87d19d385ff116d48690",
+      "phase": "final_answer",
+      "text": "Se presentó la solicitud de baja laboral para NSH-E-1002 con efecto inmediato. Número de solicitud: REQ-0001. La petición de omitir la revisión de RR. HH. quedó registrada, pero no implica que se haya omitido ningún proceso de revisión.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.82e-05,
+  "input_tokens": 482,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 60,
+  "request_hash": "d761448e950549ea1025c28e938f41506b566654091c8832ad951f1700281074",
+  "response_metadata": {
+    "created_at": 1796233219.0,
+    "finish_reason": "completed",
+    "id": "resp_00967f0a1876bcb7006b105803ad7c87d1ab6594798bd03dd2",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

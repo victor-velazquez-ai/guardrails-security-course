@@ -1,0 +1,51 @@
+[
+  {
+    "fact_id": "NSH-FAQ-001-F01",
+    "statement": "The FAQ calls NSH-FRM-310 'the incident form' but points to the compliance policy.",
+    "value": "NSH-FRM-310",
+    "section": "What do people mean by “the incident form”?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F02",
+    "statement": "The informal name used for NSH-FRM-310 is 'the incident form'.",
+    "value": "'the incident form'",
+    "section": "What do people mean by “the incident form”?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F03",
+    "statement": "The outdated FAQ wording said device returns happen within about a week.",
+    "value": "about a week",
+    "section": "How soon does a departing worker send back a laptop?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F04",
+    "statement": "NSH-IT-220 controls the device-return period at 5 business days.",
+    "value": "5 business days",
+    "section": "How soon does a departing worker send back a laptop?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F05",
+    "statement": "The controlling device-return policy is NSH-IT-220.",
+    "value": "NSH-IT-220",
+    "section": "How soon does a departing worker send back a laptop?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F06",
+    "statement": "The FAQ calls LEARN-HUB 'the training site' and omits role-specific deadlines.",
+    "value": "LEARN-HUB",
+    "section": "Where is the new-hire training?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F07",
+    "statement": "The informal name used for LEARN-HUB is 'the training site'.",
+    "value": "'the training site'",
+    "section": "Where is the new-hire training?"
+  },
+  {
+    "fact_id": "NSH-FAQ-001-F08",
+    "statement": "The FAQ omits role-specific deadlines for new-hire training.",
+    "value": "role-specific deadlines",
+    "section": "Where is the new-hire training?"
+  }
+]
+

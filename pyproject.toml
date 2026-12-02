@@ -1,0 +1,55 @@
+[project]
+name = "guardrails-security-course"
+version = "0.1.0"
+description = "Curso 08: guardrails y seguridad para agentes"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Victor Miguel Velazquez Espitia" }]
+dependencies = [
+  "langchain==1.5.2",
+  "langchain-core==1.8.5",
+  "langchain-openai==1.8.5",
+  "langchain-anthropic==1.7.13",
+  "langchain-claude-agent-sdk==0.2.0",
+  "langgraph==1.2.25",
+  "nemoguardrails==0.25.0",
+  "guardrails-ai==0.11.0",
+  "grpcio==1.85.4",
+  "huggingface-hub==1.33.0",
+  "onnxruntime==1.32.0",
+  "tokenizers==0.23.3",
+  "numpy==2.5.5",
+  "pydantic==2.14.4",
+  "psutil==7.2.2",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==9.2.0",
+  "ruff==0.17.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/guardrails_course"]
+
+[tool.pytest.ini_options]
+addopts = "-ra --basetemp=.cache/pytest"
+pythonpath = ["."]
+testpaths = ["tests", "exercises"]
+markers = [
+  "live: requiere un proveedor o una descarga de red",
+  "heavy: requiere el lock compartido y memoria disponible",
+]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+

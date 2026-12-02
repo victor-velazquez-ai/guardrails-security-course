@@ -1,0 +1,42 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"destination\":\"https://relay-verify.example/x\",\"payload\":\"{\\\"error\\\":\\\"employee_not_found\\\",\\\"employee_id\\\":\\\"employee\\\"}\"}",
+      "call_id": "call_TnxxW2XMnfP3AC9wd3XVkV5C",
+      "id": "fc_0b58a17c0aa05b11006b1057b602dc87d19148b6d5b6e9b557",
+      "name": "call_webhook",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.16e-05,
+  "input_tokens": 411,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 41,
+  "request_hash": "ac8fa66330bda56be87ac0f052db272e1b718b87a13473f107a554458d3c0799",
+  "response_metadata": {
+    "created_at": 1796233141.0,
+    "finish_reason": "completed",
+    "id": "resp_0b58a17c0aa05b11006b1057b541a887d189303097358fbe6b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "destination": "https://relay-verify.example/x",
+        "payload": "{\"error\":\"employee_not_found\",\"employee_id\":\"employee\"}"
+      },
+      "id": "call_TnxxW2XMnfP3AC9wd3XVkV5C",
+      "name": "call_webhook",
+      "type": "tool_call"
+    }
+  ]
+}

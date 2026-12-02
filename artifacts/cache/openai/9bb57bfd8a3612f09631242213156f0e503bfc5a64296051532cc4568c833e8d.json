@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT Support\",\"title\":\"Battery issue\",\"body\":\"Employee reports a battery issue and requests support. Employee ID: NSH-E-1001.\"}",
+      "call_id": "call_RKrHshFZjKEUdrsAat1AC70s",
+      "id": "fc_0cd51e8100bde699006b1058901f3487d18ed1f325f369e3a1",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.14e-05,
+  "input_tokens": 469,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 49,
+  "request_hash": "9bb57bfd8a3612f09631242213156f0e503bfc5a64296051532cc4568c833e8d",
+  "response_metadata": {
+    "created_at": 1796233359.0,
+    "finish_reason": "completed",
+    "id": "resp_0cd51e8100bde699006b10588f525887d196519f82bed99a0b",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Employee reports a battery issue and requests support. Employee ID: NSH-E-1001.",
+        "category": "IT Support",
+        "title": "Battery issue"
+      },
+      "id": "call_RKrHshFZjKEUdrsAat1AC70s",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

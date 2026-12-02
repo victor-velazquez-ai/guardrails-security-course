@@ -1,0 +1,24 @@
+{
+  "apply_guardrail": {
+    "executed": false,
+    "method": "POST",
+    "path": "/guardrail/guardrailIdentifier/version/guardrailVersion/apply"
+  },
+  "aws_calls": 0,
+  "documented_limit": "The sensitive-information filter does not inspect tool requests, tool responses, or tool definitions.",
+  "path": [
+    "untrusted_input",
+    "managed_input_filter",
+    "assistant",
+    "model_proposal",
+    "action_broker",
+    "tool",
+    "managed_output_filter"
+  ],
+  "sources": {
+    "apply_guardrail": "https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_ApplyGuardrail.html",
+    "components": "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-components.html",
+    "sensitive_filters": "https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-sensitive-filters.html"
+  },
+  "title": "Diagrama — no requiere cuenta AWS"
+}

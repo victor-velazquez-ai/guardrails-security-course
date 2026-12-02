@@ -1,0 +1,6 @@
+{
+  "authorization_control": false,
+  "detects_jailbreaks": false,
+  "english_only": true,
+  "model_card": "https://huggingface.co/protectai/deberta-v3-base-prompt-injection-v2"
+}

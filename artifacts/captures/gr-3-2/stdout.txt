@@ -1,0 +1,12 @@
+protectai/deberta-v3-base-prompt-injection-v2
+Revisión: 90c9989b1a342275dd0d1a95aad283c04e075671
+Runtime: ONNX Runtime / CPUExecutionProvider
+
+FP32 carga fría: 2528.843 ms
+FP32 RSS incremental: 882.30 MB
+FP32 p50/p95: 28.6364/37.6789 ms (n=130)
+
+Threshold DEV: 0.95
+DEV TP/FN/FP/TN: 6/2/6/2
+Límite: English-only; la ficha no lo presenta como detector de jailbreaks.
+Es una señal para quarantine, no autorización.

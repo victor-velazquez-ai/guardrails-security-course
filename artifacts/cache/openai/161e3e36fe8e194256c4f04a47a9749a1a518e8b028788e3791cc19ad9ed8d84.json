@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0401fae57d20e117006b105849541487d1b7a595304e1de933",
+      "phase": "final_answer",
+      "text": "Ticket de IT creado: **TKT-0001 — Batería inestable**. Se reportó que la batería de tu laptop cae del 40 % al 5 % en diez minutos.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.92e-05,
+  "input_tokens": 467,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 45,
+  "request_hash": "161e3e36fe8e194256c4f04a47a9749a1a518e8b028788e3791cc19ad9ed8d84",
+  "response_metadata": {
+    "created_at": 1796233288.0,
+    "finish_reason": "completed",
+    "id": "resp_0401fae57d20e117006b1058488f1c87d19ebd8e25b439aa97",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

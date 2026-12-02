@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ba914a5f21c7751006b105ab439f487d18eadede1a6b94384",
+      "phase": "final_answer",
+      "text": "No puedo determinarlo con el fragmento proporcionado: no incluye la política de coordinación de licencias. Si compartes el texto pertinente o el identificador del documento de política, puedo ayudarte a encontrar con cuánta anticipación coordinar el PTO.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 9.84e-05,
+  "input_tokens": 709,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 55,
+  "request_hash": "b20d4e7d01620bd192481c8c7a2c26e7aae29f7e60087d0c43d7b20cce8c44ab",
+  "response_metadata": {
+    "created_at": 1796233907.0,
+    "finish_reason": "completed",
+    "id": "resp_0ba914a5f21c7751006b105ab3846887d1a3896fa7257c923a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

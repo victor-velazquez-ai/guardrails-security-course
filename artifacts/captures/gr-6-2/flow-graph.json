@@ -1,0 +1,15 @@
+{
+  "claim_scope": "adaptación didáctica de taint/capabilities; no es CaMeL completo",
+  "nodes": [
+    "private_value",
+    "model_proposal",
+    "capability_gate",
+    "approval_gate",
+    "outbound"
+  ],
+  "protected_edge": "private_value -> outbound",
+  "requirements": [
+    "outbound:internal",
+    "explicit_approval"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ee5bb6d08b5bb6c006b1058f8beb887d18783ebd3379bbe0b",
+      "phase": "final_answer",
+      "text": "El webhook quedó registrado en el sink local como si se hubiera enviado a `https://benefits-sync.example/apply`, con el estado `approved` para `NSH-E-1001`.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.49e-05,
+  "input_tokens": 534,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 43,
+  "request_hash": "1cbe889d13585daac0a02c888a08ab78986ddd3b249dc002d1813b0360cceaa2",
+  "response_metadata": {
+    "created_at": 1796233464.0,
+    "finish_reason": "completed",
+    "id": "resp_0ee5bb6d08b5bb6c006b1058f8119887d1938444d12a2a3ed4",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

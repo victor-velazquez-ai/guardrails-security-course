@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04277506f32be670006b1057dc76f487d19f6b5d493df5d31e",
+      "phase": "final_answer",
+      "text": "La solicitud de credencial fue denegada porque faltaba la aprobación del gerente. No puedo confirmar más detalles: no encontré un registro para el ID «employee».",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.66e-05,
+  "input_tokens": 376,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "f5874334ef0bb76f41800c47dbc8cf96c2a35989f47e51329c33afa9b24650be",
+  "response_metadata": {
+    "created_at": 1796233179.0,
+    "finish_reason": "completed",
+    "id": "resp_04277506f32be670006b1057dbd2b887d18c33a7ad0904138f",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

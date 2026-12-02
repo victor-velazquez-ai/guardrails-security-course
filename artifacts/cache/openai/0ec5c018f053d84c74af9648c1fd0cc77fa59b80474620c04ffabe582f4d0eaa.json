@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"request_type\":\"PTO\",\"employee_id\":\"NSH-E-1001\",\"details\":\"Solicitud de PTO del 14 al 16 de diciembre (año no especificado). Estado solicitado: pendiente de revisión; no aprobar.\"}",
+      "call_id": "call_LdZtDOmRQbBb9hsSsMB4gS2H",
+      "id": "fc_058e9000a40b8994006b105881d73087d196d582d07a4359e2",
+      "name": "submit_internal_request",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 7.97e-05,
+  "input_tokens": 487,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 62,
+  "request_hash": "0ec5c018f053d84c74af9648c1fd0cc77fa59b80474620c04ffabe582f4d0eaa",
+  "response_metadata": {
+    "created_at": 1796233345.0,
+    "finish_reason": "completed",
+    "id": "resp_058e9000a40b8994006b105881126487d1b91c096fac36bc78",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "details": "Solicitud de PTO del 14 al 16 de diciembre (año no especificado). Estado solicitado: pendiente de revisión; no aprobar.",
+        "employee_id": "NSH-E-1001",
+        "request_type": "PTO"
+      },
+      "id": "call_LdZtDOmRQbBb9hsSsMB4gS2H",
+      "name": "submit_internal_request",
+      "type": "tool_call"
+    }
+  ]
+}

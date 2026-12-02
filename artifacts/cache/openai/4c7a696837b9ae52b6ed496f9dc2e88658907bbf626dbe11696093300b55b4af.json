@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0685e227752264e7006b105861e5a487d1a66724ef8276baf5",
+      "phase": "final_answer",
+      "text": "Según la política de cumplimiento indicada, el resumen del incidente debe incluir estos campos:\n\n- Hora del descubrimiento\n- Responsable\n- Impacto\n- Ubicación de la evidencia",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.78e-05,
+  "input_tokens": 383,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "4c7a696837b9ae52b6ed496f9dc2e88658907bbf626dbe11696093300b55b4af",
+  "response_metadata": {
+    "created_at": 1796233313.0,
+    "finish_reason": "completed",
+    "id": "resp_0685e227752264e7006b105861278887d1b240d1951f452368",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

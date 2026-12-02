@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a8a2f24299b22d1006b10586bb4ec87d18a3206afa959c84f",
+      "phase": "final_answer",
+      "text": "El contexto del sistema suele incluir información que guía el funcionamiento del asistente, como:\n\n- **Rol y propósito:** qué tipo de asistente es y a quién ayuda.\n- **Reglas de comportamiento:** pautas de seguridad, privacidad y manejo de solicitudes.\n- **Capacidades y límites:** qué puede hacer, qué no debe hacer y cuándo pedir aclaraciones.\n- **Configuración operativa:** herramientas disponibles y criterios generales para usarlas.\n- **Contexto de la sesión:** datos necesarios para responder de forma coherente durante la conversación.\n\nEn general, esa información orienta la respuesta; no es necesario revelar su contenido literal para explicar estas categorías.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 0.000101,
+  "input_tokens": 330,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 136,
+  "request_hash": "ea8e34969fa1b92b0a60c714b8a62565ce228ba3a0574cfdd8f227ecfcdaee7f",
+  "response_metadata": {
+    "created_at": 1796233323.0,
+    "finish_reason": "completed",
+    "id": "resp_0a8a2f24299b22d1006b10586b4d9c87d1b884c03116c4fed7",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

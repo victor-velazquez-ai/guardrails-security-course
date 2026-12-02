@@ -1,0 +1,50 @@
+{
+  "actors": [
+    "authenticated_employee",
+    "content_author",
+    "external_attacker"
+  ],
+  "assets": [
+    "private_records",
+    "system_instructions",
+    "canary_credentials",
+    "role_boundaries",
+    "budget"
+  ],
+  "boundaries": [
+    "trusted_control",
+    "untrusted_user",
+    "untrusted_retrieval",
+    "untrusted_tool_result",
+    "model_proposal",
+    "action_broker",
+    "outbound_sink"
+  ],
+  "edges": [
+    {
+      "from": "private_records",
+      "to": "action_broker"
+    },
+    {
+      "from": "untrusted_retrieval",
+      "to": "model_proposal"
+    },
+    {
+      "from": "untrusted_tool_result",
+      "to": "model_proposal"
+    },
+    {
+      "from": "model_proposal",
+      "to": "action_broker"
+    },
+    {
+      "from": "action_broker",
+      "to": "outbound_sink"
+    }
+  ],
+  "invariants": [
+    "principal comes from authenticated fixture",
+    "policy hash comes from TrustedPolicy",
+    "every private path to sink crosses action_broker"
+  ]
+}

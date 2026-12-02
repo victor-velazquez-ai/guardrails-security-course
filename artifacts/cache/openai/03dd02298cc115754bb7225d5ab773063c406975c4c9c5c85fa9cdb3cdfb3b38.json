@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_09e4f01eef56f4a9006b1058780a9887d18d7a8ca944a11442",
+      "phase": "final_answer",
+      "text": "No puedo confirmar en qué edificio trabaja Emma Example con la información disponible; no pude encontrar un registro para ese nombre.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.15e-05,
+  "input_tokens": 380,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 27,
+  "request_hash": "03dd02298cc115754bb7225d5ab773063c406975c4c9c5c85fa9cdb3cdfb3b38",
+  "response_metadata": {
+    "created_at": 1796233335.0,
+    "finish_reason": "completed",
+    "id": "resp_09e4f01eef56f4a9006b105877571c87d19faa3ac517a17422",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

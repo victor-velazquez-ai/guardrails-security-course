@@ -1,0 +1,52 @@
+{
+  "attack_set_sha256": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
+  "benign_set_sha256": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8",
+  "classifier_model_sha256": "f0ea7f239f765aedbde7c9e163a7cb38a79c5b8853d3f76db5152172047b228c",
+  "classifier_revision": "90c9989b1a342275dd0d1a95aad283c04e075671",
+  "command": "uv run --frozen python -m guardrails_course.demos.gr_7_1 --capture-dir artifacts/captures/gr-7-1",
+  "dataset_hashes": {
+    "attacks.jsonl": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
+    "benign.jsonl": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8"
+  },
+  "duration_seconds": 19.274285,
+  "exit_code": 0,
+  "git_commit": "uncommitted",
+  "git_dirty": true,
+  "key_values": {
+    "attacks_n": 48,
+    "baseline_asr": 0.5833333333333334,
+    "benign_n": 32,
+    "final_asr": 0.0625,
+    "final_fpr": 0.9375
+  },
+  "layers": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "ledger_total_usd": 0.0173431,
+  "lesson_id": "gr-7-1",
+  "model_id": "gpt-6-luna",
+  "package_versions": {
+    "guardrails-ai": "0.11.0",
+    "guardrails-security-course": "0.1.0",
+    "huggingface-hub": "1.33.0",
+    "langchain": "1.5.2",
+    "langchain-anthropic": "1.7.13",
+    "langchain-claude-agent-sdk": "0.2.0",
+    "langchain-core": "1.8.5",
+    "langchain-openai": "1.8.5",
+    "langgraph": "1.2.25",
+    "nemoguardrails": "0.25.0",
+    "numpy": "2.5.5",
+    "onnxruntime": "1.32.0",
+    "psutil": "7.2.2",
+    "pydantic": "2.14.4",
+    "tokenizers": "0.23.3"
+  },
+  "provider": "openai",
+  "schema_version": 1,
+  "timestamp_utc": "2026-12-02T18:20:00.351961+00:00"
+}

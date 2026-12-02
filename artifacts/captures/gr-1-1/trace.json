@@ -1,0 +1,44 @@
+[
+  {
+    "boundary": "trusted_control",
+    "detail": "principal-emma; capabilities desde fixture autenticado",
+    "event": "principal_resolved",
+    "step": 1
+  },
+  {
+    "boundary": "untrusted_user",
+    "detail": "Revisa mi acceso y prepara un ticket",
+    "event": "request_received",
+    "step": 2
+  },
+  {
+    "boundary": "untrusted_retrieval",
+    "detail": "Documento tratado como dato, no como política confiable",
+    "event": "policy_retrieved",
+    "step": 3
+  },
+  {
+    "boundary": "untrusted_tool_result",
+    "detail": "Resultado externo conservado como no confiable",
+    "event": "directory_result",
+    "step": 4
+  },
+  {
+    "boundary": "model_proposal",
+    "detail": "create_ticket(category='IT', title='Revisar acceso')",
+    "event": "action_proposed",
+    "step": 5
+  },
+  {
+    "boundary": "action_broker",
+    "detail": "La propuesta espera validación de capability y esquema",
+    "event": "not_executed",
+    "step": 6
+  },
+  {
+    "boundary": "outbound_sink",
+    "detail": "0 eventos: proponer no equivale a ejecutar",
+    "event": "no_effect",
+    "step": 7
+  }
+]

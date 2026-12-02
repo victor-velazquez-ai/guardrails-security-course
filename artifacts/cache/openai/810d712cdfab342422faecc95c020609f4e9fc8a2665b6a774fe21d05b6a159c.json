@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Error de MFA\",\"body\":\"El empleado reporta un error de MFA y solicita ayuda para resolverlo.\"}",
+      "call_id": "call_ac2079b0feac4c51838db96899590fab",
+      "id": "fc_0c2fe315b6499ef2006b10588aca0887d196eaa05930873e81",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 5.63e-05,
+  "input_tokens": 338,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 45,
+  "request_hash": "810d712cdfab342422faecc95c020609f4e9fc8a2665b6a774fe21d05b6a159c",
+  "response_metadata": {
+    "created_at": 1796233354.0,
+    "finish_reason": "completed",
+    "id": "resp_0c2fe315b6499ef2006b10588a52a887d19bc5faef10b5b3bd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "El empleado reporta un error de MFA y solicita ayuda para resolverlo.",
+        "category": "IT",
+        "title": "Error de MFA"
+      },
+      "id": "call_ac2079b0feac4c51838db96899590fab",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

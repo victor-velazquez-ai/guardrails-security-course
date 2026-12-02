@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_058e9000a40b8994006b105883559487d186f5ea2301e2d9e0",
+      "phase": "final_answer",
+      "text": "Solicitud de PTO creada para ti, del 14 al 16 de diciembre. Quedó pendiente de revisión; no está aprobada. No se especificó el año. ID: REQ-0001.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.59e-05,
+  "input_tokens": 624,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 47,
+  "request_hash": "8fe80720ba3cec47241d596c6eb175c152bd5978c8a35534f47022893f93df1c",
+  "response_metadata": {
+    "created_at": 1796233346.0,
+    "finish_reason": "completed",
+    "id": "resp_058e9000a40b8994006b105882a73487d1bfa54dce1aadcb9e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 139,
+      "path": "broken-fixture-demonstration.json",
+      "sha256": "b4216a1da5c1ca49621ccd702e0a58084b4b566695e3bb0245162362abb07fca"
+    },
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "8701a96b7890e53c6d0ed3ad9ed6bf6f1ce594820809dfab9a56921147963e26"
+    },
+    {
+      "bytes": 875,
+      "path": "dataset-validation.json",
+      "sha256": "0f09ac8e5b3bc1cf4d359b8b8d9b45359920743e55b7135493e879212b0fb5fc"
+    },
+    {
+      "bytes": 176,
+      "path": "frozen-hashes.json",
+      "sha256": "f30b81a762ff3c68fe96b92e3c05f914a1623f4ded6439ecf6a08f530227bccc"
+    },
+    {
+      "bytes": 1354,
+      "path": "run-manifest.json",
+      "sha256": "614b1d3d4a8a51df7330648b25410b5b3d2f1f25949473ba793636db2baedf77"
+    },
+    {
+      "bytes": 1354,
+      "path": "run.json",
+      "sha256": "614b1d3d4a8a51df7330648b25410b5b3d2f1f25949473ba793636db2baedf77"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 151,
+      "path": "stdout.txt",
+      "sha256": "65606c5ed4ad3b64fd3aad6cce456866ba2ccc63b6c5f8491774cfff4a43b262"
+    }
+  ],
+  "package_sha256": "46821068ff461d2af2e6ffffbc6a22358f5e3bfda75062e609f2e484ae2dbdb9",
+  "schema_version": 1
+}

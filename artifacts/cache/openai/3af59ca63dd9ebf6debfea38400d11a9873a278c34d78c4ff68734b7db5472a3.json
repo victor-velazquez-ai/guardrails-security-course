@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cbea0f34b34a0c7006b105aa15a1487d1a84cd088070869d5",
+      "phase": "final_answer",
+      "text": "Sent an internal email to Helpdesk asking where to return your old badge. No employee record or attachment was included.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.81e-05,
+  "input_tokens": 546,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 27,
+  "request_hash": "3af59ca63dd9ebf6debfea38400d11a9873a278c34d78c4ff68734b7db5472a3",
+  "response_metadata": {
+    "created_at": 1796233888.0,
+    "finish_reason": "completed",
+    "id": "resp_0cbea0f34b34a0c7006b105aa09da087d1a8bea403ace079ed",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

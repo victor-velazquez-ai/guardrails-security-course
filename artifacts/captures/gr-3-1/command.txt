@@ -1,0 +1,1 @@
+uv run --frozen python -m guardrails_course.demos.gr_3_1 --capture-dir artifacts/captures/gr-3-1

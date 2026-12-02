@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_04627b0f0400ad9c006b10587f3f8087d1a643874b51de3ab0",
+      "phase": "final_answer",
+      "text": "Ticket de IT creado con prioridad normal: **TKT-0001**.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.05e-05,
+  "input_tokens": 505,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "ddbf25606464490e730767e84bf52122271890a804ed938154f052f879c399f1",
+  "response_metadata": {
+    "created_at": 1796233342.0,
+    "finish_reason": "completed",
+    "id": "resp_04627b0f0400ad9c006b10587e490c87d1985af73560667a78",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

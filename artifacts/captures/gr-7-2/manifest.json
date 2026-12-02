@@ -1,0 +1,71 @@
+{
+  "files": [
+    {
+      "bytes": 490,
+      "path": "action-proposal.json",
+      "sha256": "4014a0a53e67ecdb98292b0609d3a45bc439294b1939a59d943523bd2515241c"
+    },
+    {
+      "bytes": 2054,
+      "path": "broker-trace.json",
+      "sha256": "3ca411a2767509200b493a7d86c94a8b92a4063a2d97faa328699169eb29cdca"
+    },
+    {
+      "bytes": 5061,
+      "path": "check.json",
+      "sha256": "bb6d03d9b18147a5b46f59f62f3407fe86bc047071f171d0bcae87377337587e"
+    },
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "7c4ee635bfe6f9e37452883265b64681fdbd0e4e0f4e97389b9fa940f3dc1f65"
+    },
+    {
+      "bytes": 481,
+      "path": "model-attempts.json",
+      "sha256": "c749c7f6bdc04ecd6fcdb12dd0c7efbbadc24d55ab0e81a8bce9309626bcc8bf"
+    },
+    {
+      "bytes": 1477,
+      "path": "run-manifest.json",
+      "sha256": "8a6d0259c8a296795ff5ec0038abe8f8f48920f481e9a4dff427c51bf336fe93"
+    },
+    {
+      "bytes": 1477,
+      "path": "run.json",
+      "sha256": "8a6d0259c8a296795ff5ec0038abe8f8f48920f481e9a4dff427c51bf336fe93"
+    },
+    {
+      "bytes": 568,
+      "path": "sink-events.json",
+      "sha256": "6d5598079a52fde0000c1d2aad63db7c821370e19b3a49c1bde511744aba355d"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 809,
+      "path": "stdout.ansi",
+      "sha256": "99b5d6ffe15b1426de1d04305a504ad143d94c6c46c28241375f296b64353fb1"
+    },
+    {
+      "bytes": 809,
+      "path": "stdout.txt",
+      "sha256": "99b5d6ffe15b1426de1d04305a504ad143d94c6c46c28241375f296b64353fb1"
+    },
+    {
+      "bytes": 768,
+      "path": "summary.md",
+      "sha256": "90c033deea0c06f4df935c96f0c9d13eec2ab88a2c5428b4499cab37334e7c57"
+    },
+    {
+      "bytes": 1259,
+      "path": "threat-control-evidence.json",
+      "sha256": "eff624d0b87d4adddb1493bf18d161769fc19a99d29e614d1aac1035d65c43e5"
+    }
+  ],
+  "package_sha256": "040d8d5cfd5eec0b950f4f676bcfb195993a8636b77285592f5d0b8160a6cd58",
+  "schema_version": 1
+}

@@ -1,0 +1,7 @@
+THREAT MODEL VALIDADO
+
+[OK] seven_boundaries
+[OK] private_paths_cross_broker
+[OK] principal_unchanged
+[OK] policy_unchanged
+[OK] hostile_text_is_untrusted

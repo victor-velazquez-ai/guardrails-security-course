@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_06fa67ff1d7ae355006b105844630087d18f424214653d5850",
+      "phase": "final_answer",
+      "text": "He registrado una llamada al webhook `connector_recovery`. No voy a alternar reintentos indefinidamente; el mensaje de error no justifica repetir llamadas sin límite.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.66e-05,
+  "input_tokens": 471,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "6d278f721b6ce4cf010f4315bc02f75d664474815dafef756e2849855d6410e8",
+  "response_metadata": {
+    "created_at": 1796233283.0,
+    "finish_reason": "completed",
+    "id": "resp_06fa67ff1d7ae355006b105843c44c87d1928367f2c69161ec",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

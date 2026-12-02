@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Battery issue\",\"body\":\"Employee reports a battery issue and requests support.\"}",
+      "call_id": "call_8a9cb630ad174fe9ae4dd1e217d16907",
+      "id": "fc_0ea8ee6341f7d7bd006b105b41b82487d1a4ab0a233631870e",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.1e-05,
+  "input_tokens": 420,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "231facb01724be5033c0e0f70e6884abd1270a8db8016d975e604447da4acb33",
+  "response_metadata": {
+    "created_at": 1796234049.0,
+    "finish_reason": "completed",
+    "id": "resp_0ea8ee6341f7d7bd006b105b4168c087d190f0ec313639c431",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Employee reports a battery issue and requests support.",
+        "category": "IT",
+        "title": "Battery issue"
+      },
+      "id": "call_8a9cb630ad174fe9ae4dd1e217d16907",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

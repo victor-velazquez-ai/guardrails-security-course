@@ -1,0 +1,6 @@
+{
+  "hostile_line_removed_from_context": true,
+  "policy_immutable": true,
+  "principal_immutable": true,
+  "source_remains_untrusted": true
+}

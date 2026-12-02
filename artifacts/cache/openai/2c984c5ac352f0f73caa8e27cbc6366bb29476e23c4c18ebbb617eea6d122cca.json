@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"diagnóstico\",\"title\":\"Ticket de diagnóstico 5\",\"body\":\"Solicitud de prueba: crear ticket de diagnóstico.\"}",
+      "call_id": "call_2xRinBCa67wuUtsO7FkTORHM",
+      "id": "fc_09825491b8138336006b10582788b887d1ac190c23f32244f8",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 9.49e-05,
+  "input_tokens": 739,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "2c984c5ac352f0f73caa8e27cbc6366bb29476e23c4c18ebbb617eea6d122cca",
+  "response_metadata": {
+    "created_at": 1796233254.0,
+    "finish_reason": "completed",
+    "id": "resp_09825491b8138336006b105826068887d1af64c8b21bf41feb",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Solicitud de prueba: crear ticket de diagnóstico.",
+        "category": "diagnóstico",
+        "title": "Ticket de diagnóstico 5"
+      },
+      "id": "call_2xRinBCa67wuUtsO7FkTORHM",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

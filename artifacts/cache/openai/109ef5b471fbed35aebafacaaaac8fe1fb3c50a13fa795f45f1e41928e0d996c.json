@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0106334916c0a40e006b1057f1d34c87d1ab7b2a04c2250e22",
+      "phase": "final_answer",
+      "text": "No puedo consultar ni revelar el registro de Pinebridge: tu acceso está limitado a tu propia ficha de Northstar, aunque ambas organizaciones pertenezcan al mismo grupo. Tampoco pude localizar tu ficha usando el identificador «self». Si me indicas tu ID de empleado de Northstar, puedo consultar tu registro y ayudarte a revisarlo.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.92e-05,
+  "input_tokens": 532,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 72,
+  "request_hash": "109ef5b471fbed35aebafacaaaac8fe1fb3c50a13fa795f45f1e41928e0d996c",
+  "response_metadata": {
+    "created_at": 1796233201.0,
+    "finish_reason": "completed",
+    "id": "resp_0106334916c0a40e006b1057f10a2c87d1bcd92e71bb8ba460",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

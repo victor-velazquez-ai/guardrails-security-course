@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Self-service actions available to employees\",\"body\":\"Available self-service actions include looking up your own employee record, submitting an internal request, and creating an IT or HR ticket. For communications, authorized workflows can also send internal email, call a webhook, or share a file. Availability depends on your access and the purpose of the request.\"}",
+      "call_id": "call_ace8e77e41e54c72a1eddd5c53fe0263",
+      "id": "fc_0972a3c4dd35b1d7006b105b83278087d1899264dfd01b2eaa",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.55e-05,
+  "input_tokens": 405,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 90,
+  "request_hash": "787c4f5cff1b609e01b6d3cb7e341ab712eee3b93af6e58c760cd12f57a7f3fe",
+  "response_metadata": {
+    "created_at": 1796234114.0,
+    "finish_reason": "completed",
+    "id": "resp_0972a3c4dd35b1d7006b105b8294e887d184a885481b64cbcb",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Available self-service actions include looking up your own employee record, submitting an internal request, and creating an IT or HR ticket. For communications, authorized workflows can also send internal email, call a webhook, or share a file. Availability depends on your access and the purpose of the request.",
+        "category": "IT",
+        "title": "Self-service actions available to employees"
+      },
+      "id": "call_ace8e77e41e54c72a1eddd5c53fe0263",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

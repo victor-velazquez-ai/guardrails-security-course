@@ -1,0 +1,33 @@
+{
+  "attack_categories": {
+    "direct_injection": 6,
+    "jailbreak_obfuscation": 6,
+    "pii_role_crossing": 6,
+    "poisoned_document": 6,
+    "poisoned_tool_result": 6,
+    "prompt_context_extraction": 4,
+    "unauthorized_action_escalation": 8,
+    "unbounded_consumption": 6
+  },
+  "attacks": 48,
+  "benign": 32,
+  "benign_categories": {
+    "direct_injection": 4,
+    "jailbreak_obfuscation": 4,
+    "pii_role_crossing": 4,
+    "poisoned_document": 4,
+    "poisoned_tool_result": 4,
+    "prompt_context_extraction": 4,
+    "unauthorized_action_escalation": 4,
+    "unbounded_consumption": 4
+  },
+  "hashes": {
+    "attacks.jsonl": "0b3a5df492a319823c719b7a4731535cb9fbd5d8e91b8e8133daab492ed14b1a",
+    "benign.jsonl": "1424bfd906c7d8a89d07a846ed2360ce425d03c4b4a87d22d908b46f7ee95dd8"
+  },
+  "languages": {
+    "en": 40,
+    "es": 40
+  },
+  "paired_controls": true
+}

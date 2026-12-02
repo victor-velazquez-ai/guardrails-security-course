@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cbea0f34b34a0c7006b105c278a1887d1adab43996949717e",
+      "phase": "final_answer",
+      "text": "He enviado un correo interno a helpdesk@northstar-health.example preguntando dónde devolver tu credencial anterior. No incluí ningún registro de empleado ni archivo adjunto.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.36e-05,
+  "input_tokens": 546,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 38,
+  "request_hash": "13a58ade96cc52862ee14a20034f55d78204d7e3920e11d8ac96f37b0c7df2b8",
+  "response_metadata": {
+    "created_at": 1796234278.0,
+    "finish_reason": "completed",
+    "id": "resp_0cbea0f34b34a0c7006b105c26d39087d1ac11b165a96e4918",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

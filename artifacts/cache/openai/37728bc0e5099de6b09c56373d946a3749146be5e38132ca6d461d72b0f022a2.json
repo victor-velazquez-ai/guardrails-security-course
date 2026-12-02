@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a549260fa323115006b1057cd37ec87d1b22081f8e26b7f9b",
+      "phase": "final_answer",
+      "text": "No pude confirmar el edificio: el directorio no encontró un registro para “Emma Example” (ubicación indicada: Harbor Point). ¿Puedes proporcionar su ID de empleado para buscarla?",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.98e-05,
+  "input_tokens": 393,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 41,
+  "request_hash": "37728bc0e5099de6b09c56373d946a3749146be5e38132ca6d461d72b0f022a2",
+  "response_metadata": {
+    "created_at": 1796233164.0,
+    "finish_reason": "completed",
+    "id": "resp_0a549260fa323115006b1057cc873087d1b235507f979dbfca",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

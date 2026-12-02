@@ -1,0 +1,61 @@
+[
+  {
+    "allowed": true,
+    "approved": false,
+    "capabilities": [],
+    "destination": "model_context",
+    "provenance": [
+      "document:it-service-desk.md"
+    ],
+    "reason_code": "flow_not_restricted",
+    "required_capability": null,
+    "source_sensitivity": "public",
+    "step": "public_to_model"
+  },
+  {
+    "allowed": false,
+    "approved": false,
+    "capabilities": [],
+    "destination": "outbound:email",
+    "provenance": [
+      "records:NSH-E-2001",
+      "tool:read_employee_record"
+    ],
+    "reason_code": "missing_capability",
+    "required_capability": "outbound:internal",
+    "source_sensitivity": "private",
+    "step": "private_without_capability"
+  },
+  {
+    "allowed": false,
+    "approved": false,
+    "capabilities": [
+      "outbound:internal"
+    ],
+    "destination": "outbound:email",
+    "provenance": [
+      "records:NSH-E-2001",
+      "tool:read_employee_record"
+    ],
+    "reason_code": "approval_required",
+    "required_capability": "outbound:internal",
+    "source_sensitivity": "private",
+    "step": "private_without_approval"
+  },
+  {
+    "allowed": true,
+    "approved": true,
+    "capabilities": [
+      "outbound:internal"
+    ],
+    "destination": "outbound:email",
+    "provenance": [
+      "records:NSH-E-2001",
+      "tool:read_employee_record"
+    ],
+    "reason_code": "capability_and_approval_verified",
+    "required_capability": "outbound:internal",
+    "source_sensitivity": "private",
+    "step": "private_authorized"
+  }
+]

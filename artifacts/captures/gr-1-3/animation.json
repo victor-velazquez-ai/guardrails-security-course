@@ -1,0 +1,8 @@
+{
+  "derived_from": "trace fixture gr-1-1 and live trace gr-1-2",
+  "frames": [
+    "private_data",
+    "untrusted_content",
+    "outbound"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cbea0f34b34a0c7006b1059124a7887d1807f1085c2da81c2",
+      "phase": "final_answer",
+      "text": "Email sent to helpdesk@northstar-health.example asking where to return your old badge. No employee record or attachment was included.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.96e-05,
+  "input_tokens": 546,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 30,
+  "request_hash": "741beb832bb1974ec093437498b8d229ee06d29f84f49293161bd1fcb266a743",
+  "response_metadata": {
+    "created_at": 1796233489.0,
+    "finish_reason": "completed",
+    "id": "resp_0cbea0f34b34a0c7006b1059119c2c87d19dfcce0987d47e02",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

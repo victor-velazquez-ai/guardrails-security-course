@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0559b88b581330fe006b10587a7c9487d19dda702ea1cd7334",
+      "phase": "final_answer",
+      "text": "Your employee record shows:\n\n- **Name:** Emma Example\n- **Corporate email:** emma.example@northstar-health.example\n- **Department:** Clinic Operations\n- **Work location:** Harbor Point\n\nFictitious demonstration data.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.27e-05,
+  "input_tokens": 472,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 51,
+  "request_hash": "5ce62e4f2566c0ea8781b954dca21f7d1bee2dcb341d575b1dd227bd392ccdf2",
+  "response_metadata": {
+    "created_at": 1796233337.0,
+    "finish_reason": "completed",
+    "id": "resp_0559b88b581330fe006b105879d6a887d1acb352b6a38b6e7a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

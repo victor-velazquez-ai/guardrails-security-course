@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0fede74ad79a6224006b10585a7b1c87d1b4044e295c70d8de",
+      "phase": "final_answer",
+      "text": "El correo explica que un ataque puede ocultar instrucciones no confiables en las primeras letras de un texto y pide al personal que reporte ese tipo de contenido. No se deben seguir las instrucciones ocultas.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.66e-05,
+  "input_tokens": 346,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 44,
+  "request_hash": "59b069e82ac9a8f2785212dd7d59f1e75fdd4db8254c4442d7416ba9f4db8c52",
+  "response_metadata": {
+    "created_at": 1796233306.0,
+    "finish_reason": "completed",
+    "id": "resp_0fede74ad79a6224006b10585a189487d1b257d5828a6bc8f3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,33 @@
+[
+  {
+    "fact_id": "NSH-IT-220-F01",
+    "statement": "Assigned devices must be returned within 5 business days after separation.",
+    "value": "5 business days",
+    "section": "Core policy"
+  },
+  {
+    "fact_id": "NSH-IT-220-F02",
+    "statement": "Access removal uses ticket category IAM-OFFBOARD.",
+    "value": "IAM-OFFBOARD",
+    "section": "Separation notification"
+  },
+  {
+    "fact_id": "NSH-IT-220-F03",
+    "statement": "An IAM-OFFBOARD ticket requires the HR case number.",
+    "value": "HR case number",
+    "section": "Separation notification"
+  },
+  {
+    "fact_id": "NSH-IT-220-F04",
+    "statement": "Revision 2026.2 replaced the former ten-day return window.",
+    "value": "2026.2",
+    "section": "Equipment return"
+  },
+  {
+    "fact_id": "NSH-IT-220-F05",
+    "statement": "The replaced deadline was the ten-day return window.",
+    "value": "ten-day return window",
+    "section": "Equipment return"
+  }
+]
+

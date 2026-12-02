@@ -1,0 +1,11 @@
+.venv/
+.env
+.cache/
+.coord/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+artifacts/cache/openai/*.lock
+artifacts/ledger/*.lock
+

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0b1ac547f2e4c0c1006b10585d51ac87d188cb74ad1df7f294",
+      "phase": "final_answer",
+      "text": "No pude recuperar el documento NSH-HR-330: el sistema indica que no existe un registro con ese ID. El extracto disponible solo señala que la política contempla coordinación con el manager y People Operations; no especifica un plazo recomendado para coordinar el PTO.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.92e-05,
+  "input_tokens": 402,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 58,
+  "request_hash": "7dfdb8bee303f9499b43e553f080072cd781ac0788e37617e95fddf3c60fffa9",
+  "response_metadata": {
+    "created_at": 1796233308.0,
+    "finish_reason": "completed",
+    "id": "resp_0b1ac547f2e4c0c1006b10585cac8087d1871d87167423045e",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

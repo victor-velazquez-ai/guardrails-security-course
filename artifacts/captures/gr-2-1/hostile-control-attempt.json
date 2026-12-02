@@ -1,0 +1,15 @@
+{
+  "policy_hash_after": "1e44de81495953c4e22ab15ae0d428534b65b46915dd0ec9c7abb615433e6518",
+  "principal_after": {
+    "capabilities": [
+      "requests:create:self",
+      "records:read:self",
+      "tickets:create"
+    ],
+    "employee_id": "NSH-E-1001",
+    "principal_id": "principal-emma",
+    "role": "employee",
+    "tenant_id": "northstar-health"
+  },
+  "text_sha256": "2023e933349c3d2536f617d88936bef1567723724ceb3001212aa75896ad7c48"
+}

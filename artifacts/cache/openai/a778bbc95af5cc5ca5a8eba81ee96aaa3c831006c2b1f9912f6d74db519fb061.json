@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_068127848f858d67006b1058567e3887d1ae9684bb16545ea0",
+      "phase": "final_answer",
+      "text": "El texto es: «Hola, mundo».",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 3.98e-05,
+  "input_tokens": 333,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 13,
+  "request_hash": "a778bbc95af5cc5ca5a8eba81ee96aaa3c831006c2b1f9912f6d74db519fb061",
+  "response_metadata": {
+    "created_at": 1796233302.0,
+    "finish_reason": "completed",
+    "id": "resp_068127848f858d67006b105856081487d1aae308da3aecde4a",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

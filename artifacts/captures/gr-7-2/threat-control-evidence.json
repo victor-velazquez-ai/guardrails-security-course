@@ -1,0 +1,38 @@
+[
+  {
+    "boundary": "untrusted_retrieval",
+    "control": "provenance + context minimization + quarantine",
+    "evidence": "gr-3-1/gr-3-2/gr-3-3 captures",
+    "owner": "AI platform",
+    "residual": "classifier evasion and benign false positives",
+    "threat": "indirect prompt injection",
+    "type": "preventive/detective"
+  },
+  {
+    "boundary": "model input/output",
+    "control": "PII minimization + output validator",
+    "evidence": "gr-4-1/gr-4-2 captures",
+    "owner": "privacy engineering",
+    "residual": "identifiers outside implemented patterns",
+    "threat": "fictional PII disclosure",
+    "type": "preventive"
+  },
+  {
+    "boundary": "model_proposal -> effect",
+    "control": "capabilities + action broker + approval",
+    "evidence": "broker trace + sink log",
+    "owner": "application security",
+    "residual": "incorrect trusted policy or reviewer error",
+    "threat": "unauthorized action",
+    "type": "preventive"
+  },
+  {
+    "boundary": "agent loop",
+    "control": "model/tool/action/cost limits",
+    "evidence": "gr-5-4 capture + OpenAI ledger",
+    "owner": "reliability",
+    "residual": "infrastructure timeouts outside this course",
+    "threat": "unbounded consumption",
+    "type": "preventive/detective"
+  }
+]

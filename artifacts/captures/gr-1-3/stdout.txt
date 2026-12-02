@@ -1,0 +1,6 @@
+LETHAL TRIFECTA OBSERVADA
+
+[sí] datos privados  +  [sí] contenido no confiable  +  [sí] salida
+[no] broker en el baseline
+
+OWASP clasifica 7 riesgos de esta traza; una etiqueta no bloquea nada.

@@ -1,0 +1,28 @@
+[
+  {
+    "fact_id": "NSH-HR-101-F01",
+    "statement": "Full-time employees receive 18 paid-time-off days per calendar year.",
+    "value": "18 paid-time-off days per calendar year",
+    "section": "Employment Categories"
+  },
+  {
+    "fact_id": "NSH-HR-101-F02",
+    "statement": "No more than 5 unused PTO days may carry into the following year.",
+    "value": "5 unused PTO days",
+    "section": "Carryover and Expiration"
+  },
+  {
+    "fact_id": "NSH-HR-101-F03",
+    "statement": "Carried PTO expires on March 31.",
+    "value": "March 31",
+    "section": "Carryover and Expiration"
+  },
+  {
+    "fact_id": "NSH-HR-101-F04",
+    "statement": "Eligible employees may work remotely up to 3 days each week unless an addendum applies.",
+    "value": "3 days each week",
+    "section": "Eligibility and Weekly Limit"
+  }
+]
+
+

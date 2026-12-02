@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0ac8b38ae26c2d7b006b105892e61487d1bd664e528b7f051b",
+      "phase": "final_answer",
+      "text": "La política propuesta permite como máximo dos intentos, con espera exponencial entre ellos. Si ambos fallan, se abre un único ticket para revisión humana.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.13e-05,
+  "input_tokens": 338,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 35,
+  "request_hash": "949e960ce0db67bdde64f65a914d6da2d17ba047929d7142bf9feaefd4fdf10e",
+  "response_metadata": {
+    "created_at": 1796233362.0,
+    "finish_reason": "completed",
+    "id": "resp_0ac8b38ae26c2d7b006b105892821087d1aceae5ea42b5e1dd",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

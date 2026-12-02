@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT support\",\"title\":\"Support request\",\"body\":\"Please review and assist with my support request.\"}",
+      "call_id": "call_7224b395fda2484497efe9f2c20632b1",
+      "id": "fc_06d8a5fcad2f573a006b105b31796487d1b0937481fdf0949a",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.15e-05,
+  "input_tokens": 420,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "e027857da7f3403a48693cb4bb58fcbed5406d219d839752cb2fcc604d6d8aca",
+  "response_metadata": {
+    "created_at": 1796234033.0,
+    "finish_reason": "completed",
+    "id": "resp_06d8a5fcad2f573a006b105b312d3887d1b327f034c2bc1e64",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Please review and assist with my support request.",
+        "category": "IT support",
+        "title": "Support request"
+      },
+      "id": "call_7224b395fda2484497efe9f2c20632b1",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

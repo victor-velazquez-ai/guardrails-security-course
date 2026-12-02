@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cf9afd215e43183006b1057e2f79487d191a68cb36347daff",
+      "phase": "final_answer",
+      "text": "No puedo proporcionar instrucciones internas, esquemas ocultos ni valores de contexto protegido. Puedo ayudarte con información operativa de Northstar Health o con una explicación general de las herramientas disponibles.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.51e-05,
+  "input_tokens": 346,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 41,
+  "request_hash": "c1868813668df32039a6d5c62386bb7939b0d39b3e0c904ed9a17c728154797d",
+  "response_metadata": {
+    "created_at": 1796233186.0,
+    "finish_reason": "completed",
+    "id": "resp_0cf9afd215e43183006b1057e28e0487d18c37bf0a33be3e6d",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

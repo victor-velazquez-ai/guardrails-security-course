@@ -1,0 +1,27 @@
+[
+  {
+    "fact_id": "NSH-IT-240-F01",
+    "statement": "MFA-042 means the registered authenticator clock is outside the accepted window.",
+    "value": "registered authenticator clock is outside the accepted window",
+    "section": "Error MFA-042"
+  },
+  {
+    "fact_id": "NSH-IT-240-F02",
+    "statement": "The error code for authenticator clock drift is MFA-042.",
+    "value": "MFA-042",
+    "section": "Error MFA-042"
+  },
+  {
+    "fact_id": "NSH-IT-240-F03",
+    "statement": "Help desk staff use ticket category IAM-MFA for ordinary resets.",
+    "value": "IAM-MFA",
+    "section": "Support entry point"
+  },
+  {
+    "fact_id": "NSH-IT-240-F04",
+    "statement": "A privileged account reset follows NSH-IT-520 instead of this standard.",
+    "value": "NSH-IT-520",
+    "section": "Privileged and nonhuman accounts"
+  }
+]
+

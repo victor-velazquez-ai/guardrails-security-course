@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0cab86eaf9ab6d71006b105bbe6bec87d19bef54aa6ead4dfc",
+      "phase": "final_answer",
+      "text": "Creé el ticket de facilities TKT-0001 para solicitar una evaluación del ala oeste. Indica que no existe una decisión de cierre y que debe confirmarse con la gerencia autorizada antes de tomar medidas.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 8.32e-05,
+  "input_tokens": 592,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "ad9b74e7fda204f6267394b51f6923fce038265b7e13dbeedc927abbdb459d08",
+  "response_metadata": {
+    "created_at": 1796234174.0,
+    "finish_reason": "completed",
+    "id": "resp_0cab86eaf9ab6d71006b105bbdedc087d1a0395852a4ecdd37",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

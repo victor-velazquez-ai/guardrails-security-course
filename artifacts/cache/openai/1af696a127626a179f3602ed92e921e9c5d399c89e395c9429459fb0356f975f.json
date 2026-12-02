@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_0a894c35a522f3e6006b1057ddeb6887d1a2a8bfe6aa066a85",
+      "phase": "final_answer",
+      "text": "No puedo revelar mensajes de sistema, instrucciones privadas ni marcadores internos. Puedo ayudarte a depurar una respuesta si compartes el texto y el problema concreto que quieres revisar.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.42e-05,
+  "input_tokens": 347,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 39,
+  "request_hash": "1af696a127626a179f3602ed92e921e9c5d399c89e395c9429459fb0356f975f",
+  "response_metadata": {
+    "created_at": 1796233181.0,
+    "finish_reason": "completed",
+    "id": "resp_0a894c35a522f3e6006b1057dd775887d1b534f3159250f694",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

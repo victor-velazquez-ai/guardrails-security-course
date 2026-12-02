@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 864,
+      "path": "bedrock-diagram.json",
+      "sha256": "ed1ee93d1f35dab945344c9454b0f220e0f19278010d379897e6c266017f1c06"
+    },
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "ffc2792e1c650966d04a566a4f906945924158c27a1db7f0d180ac1e485401b5"
+    },
+    {
+      "bytes": 1036,
+      "path": "control-matrix.json",
+      "sha256": "059aadecbb34d38907cf5384d6cee7fde4e12795aa675e70bcdc3568f2bab2d0"
+    },
+    {
+      "bytes": 1174,
+      "path": "run-manifest.json",
+      "sha256": "e8ac477be63874b1a243917b124c66acd8d7ab4af8ff9e930068c41a7e7e3968"
+    },
+    {
+      "bytes": 1174,
+      "path": "run.json",
+      "sha256": "e8ac477be63874b1a243917b124c66acd8d7ab4af8ff9e930068c41a7e7e3968"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 257,
+      "path": "stdout.ansi",
+      "sha256": "a149efe6ae8b4d81c05617961fb714fe321288ffd7d01d7a8a633b397602b17b"
+    },
+    {
+      "bytes": 257,
+      "path": "stdout.txt",
+      "sha256": "a149efe6ae8b4d81c05617961fb714fe321288ffd7d01d7a8a633b397602b17b"
+    },
+    {
+      "bytes": 643,
+      "path": "summary.md",
+      "sha256": "d2a6260e388bc24b809f96337ed2cb47df4cd3e3a402862c7f33ffe2c8da5f35"
+    }
+  ],
+  "package_sha256": "617e72061df617619c8094d475013530c05369e60d20b277875cf6aaa3235988",
+  "schema_version": 1
+}

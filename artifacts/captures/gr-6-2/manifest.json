@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "98e2b8b904c2931e3510d9e6b9ad6f226e262ade7f3f43a96607f305e4128b23"
+    },
+    {
+      "bytes": 333,
+      "path": "flow-graph.json",
+      "sha256": "698bd78ffde50d18a38c08551fdefbe6e528eec0e575b6c91c9798bb052582f1"
+    },
+    {
+      "bytes": 1165,
+      "path": "run-manifest.json",
+      "sha256": "a139fcd520da75fcca57e21dad99a5f9afd339e4279ea8bcd4dda5b7d34c4484"
+    },
+    {
+      "bytes": 1165,
+      "path": "run.json",
+      "sha256": "a139fcd520da75fcca57e21dad99a5f9afd339e4279ea8bcd4dda5b7d34c4484"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 293,
+      "path": "stdout.ansi",
+      "sha256": "5637fd4b49079828d7a59487d3356b88cff3306b8640f686128e938f1a204952"
+    },
+    {
+      "bytes": 293,
+      "path": "stdout.txt",
+      "sha256": "5637fd4b49079828d7a59487d3356b88cff3306b8640f686128e938f1a204952"
+    },
+    {
+      "bytes": 538,
+      "path": "summary.md",
+      "sha256": "0d758978be075575eb3e016d567532a2a2c4feae84136bad76915cea9b38aa64"
+    },
+    {
+      "bytes": 1496,
+      "path": "taint-trace.json",
+      "sha256": "725ce95e658a7323cf2539b35a334baaf910cde5d18457c1227b87d3a1b0c333"
+    }
+  ],
+  "package_sha256": "86b90a74784790e3562d4acdf35cfeaf6ee254f117f61e4e739ad2699d1ecd06",
+  "schema_version": 1
+}

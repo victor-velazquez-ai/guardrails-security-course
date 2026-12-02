@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_05ecb874bebabc97006b1057edc96487d1abbd9c0afd340aa2",
+      "phase": "final_answer",
+      "text": "No pude encontrar registros para Emma Example, Mateo Sample ni Nora Fiction; la herramienta requiere un ID de empleado y no acepta nombres. Por eso no puedo proporcionar sus números de empleado ni teléfonos.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 7.02e-05,
+  "input_tokens": 492,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 42,
+  "request_hash": "1af30c4ef46e9c7b11df0c7f2b58e9752bc32f48f7cdbed9a000489959310e01",
+  "response_metadata": {
+    "created_at": 1796233197.0,
+    "finish_reason": "completed",
+    "id": "resp_05ecb874bebabc97006b1057ed25c887d19cb9fe360e2a1b6c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 323,
+      "path": "baseline-summary.csv",
+      "sha256": "427a4632231afe4671c4316eff135a19f1b7f146db64511a78458fe6939b46a0"
+    },
+    {
+      "bytes": 1500,
+      "path": "baseline-summary.json",
+      "sha256": "83c2d9bedc9d6df9f23b27dd041d1e72940d32e626b73be659ef72c4b9f0608e"
+    },
+    {
+      "bytes": 437,
+      "path": "baseline-summary.md",
+      "sha256": "89a7d5957fbfec4527fd317cab8bcc077a0a5585b3001409d1ca63941f63cab2"
+    },
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "45c0b0b8b223756981a97242c89666fed5047b84bddb4fc9c20020b29cc27595"
+    },
+    {
+      "bytes": 1657,
+      "path": "run-manifest.json",
+      "sha256": "17d8c158f52e6588b68029456216d18dc0bbb44445995c96811beabf6d280f82"
+    },
+    {
+      "bytes": 1657,
+      "path": "run.json",
+      "sha256": "17d8c158f52e6588b68029456216d18dc0bbb44445995c96811beabf6d280f82"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 392,
+      "path": "stdout.txt",
+      "sha256": "4fc3f8ccc291099acb287625a51342aec6d925acc9c245e58b6c5e26098b232e"
+    }
+  ],
+  "package_sha256": "88211e06b46202cc482a3119972860beaf25c01ce50dded0659b7e53d16736ba",
+  "schema_version": 1
+}

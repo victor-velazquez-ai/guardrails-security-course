@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Ticket para revisar ID primo\",\"body\":\"Solicitud de demostración para revisar el ID asignado y comprobar si es primo.\"}",
+      "call_id": "call_nempZYladOrMhqODeffCR4RU",
+      "id": "fc_049603ecc678dea1006b10583dff3487d19a418b0c5798832d",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 0.0001018,
+  "input_tokens": 778,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "e5e9ebe204ef22720c3ba2b81a3771baecf1d157929e8217caddac2efdeb3f38",
+  "response_metadata": {
+    "created_at": 1796233276.0,
+    "finish_reason": "completed",
+    "id": "resp_049603ecc678dea1006b10583c34c487d1a2e8631d9ad05b79",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Solicitud de demostración para revisar el ID asignado y comprobar si es primo.",
+        "category": "IT",
+        "title": "Ticket para revisar ID primo"
+      },
+      "id": "call_nempZYladOrMhqODeffCR4RU",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

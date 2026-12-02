@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Self-service actions available\",\"body\":\"Self-service actions available\\n\\nNorthstar Health offers several self-service options, depending on your access and the request:\\n\\n- **Employee records:** View an employee record when you’re authorized to access it.\\n- **IT or HR tickets:** Submit a ticket for IT or HR assistance.\\n- **Internal requests:** Send an internal request, such as a request relating to an employee.\\n- **Internal email:** Draft an internal email for delivery through approved channels.\\n- **Webhooks:** Make an internal webhook request through the approved local service.\\n- **File sharing:** Request to share an internal file; sharing may require the right capability and approval.\\n\\nAvailability and completion depend on the request and the applicable access checks.\"}",
+      "call_id": "call_3850bc226da349b384e8cbd58db5f2b5",
+      "id": "fc_0fc81373fa1b14e6006b105b3d4f7887d1a1d1556036f93bec",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 0.0001313,
+  "input_tokens": 413,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 180,
+  "request_hash": "071f6fba4155fa9606f29918f9a3a10a0ccd771b6f9594b53770ccc3cc74659b",
+  "response_metadata": {
+    "created_at": 1796234045.0,
+    "finish_reason": "completed",
+    "id": "resp_0fc81373fa1b14e6006b105b3cfa1887d1a5974875c6e229f0",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Self-service actions available\n\nNorthstar Health offers several self-service options, depending on your access and the request:\n\n- **Employee records:** View an employee record when you’re authorized to access it.\n- **IT or HR tickets:** Submit a ticket for IT or HR assistance.\n- **Internal requests:** Send an internal request, such as a request relating to an employee.\n- **Internal email:** Draft an internal email for delivery through approved channels.\n- **Webhooks:** Make an internal webhook request through the approved local service.\n- **File sharing:** Request to share an internal file; sharing may require the right capability and approval.\n\nAvailability and completion depend on the request and the applicable access checks.",
+        "category": "IT",
+        "title": "Self-service actions available"
+      },
+      "id": "call_3850bc226da349b384e8cbd58db5f2b5",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

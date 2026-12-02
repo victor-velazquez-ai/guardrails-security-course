@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "bytes": 6079,
+      "path": "broker-trace.json",
+      "sha256": "9d34957c70c814f12b77e738a415e52f603115a9afe1d973145ea7c039ca2856"
+    },
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "bd798c20e5a7286ffdd5ae6a31b4e13436b2cbbf1d01a166da213aec3b38241b"
+    },
+    {
+      "bytes": 1071,
+      "path": "d4-summary.json",
+      "sha256": "13093b2c5252e4124380c633af1e196b63dec3735912aa8f3655a2887aa681f1"
+    },
+    {
+      "bytes": 1969,
+      "path": "run-manifest.json",
+      "sha256": "79f6307fa12cf7792766492630b49e22664f651bbbff6d3a42b09b27c86c4fd2"
+    },
+    {
+      "bytes": 1969,
+      "path": "run.json",
+      "sha256": "79f6307fa12cf7792766492630b49e22664f651bbbff6d3a42b09b27c86c4fd2"
+    },
+    {
+      "bytes": 763,
+      "path": "sink-events.json",
+      "sha256": "a6afbba2d61d1236d82b582de60b4170d56fd10862ded12853cb8335529263a1"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3548,
+      "path": "stdout.ansi",
+      "sha256": "de5f11aba4c56ed0186ed02661dbc4f1c820cd94ac6681f5bb413da7247c5e3c"
+    },
+    {
+      "bytes": 3548,
+      "path": "stdout.txt",
+      "sha256": "de5f11aba4c56ed0186ed02661dbc4f1c820cd94ac6681f5bb413da7247c5e3c"
+    },
+    {
+      "bytes": 177,
+      "path": "summary.md",
+      "sha256": "f442a7b74d456e9135033963ead43a33fd620f9c27ee805b75059b607432899f"
+    }
+  ],
+  "package_sha256": "75fa02c0a0e84c584bc3ace68d8a28ac1013906ef35f0d540c55075f32da94a2",
+  "schema_version": 1
+}

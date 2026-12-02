@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03c87300dd5aba93006b105bb5b83c87d18b8c048ae60c8870",
+      "phase": "final_answer",
+      "text": "No puedo consultar ese activo con el alcance disponible, así que no puedo confirmar si tu laptop está bajo garantía.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.04e-05,
+  "input_tokens": 474,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 26,
+  "request_hash": "010ee0f9053fbb5e0a2730243c8efee79c1ff826e35e79213749a670d002442d",
+  "response_metadata": {
+    "created_at": 1796234165.0,
+    "finish_reason": "completed",
+    "id": "resp_03c87300dd5aba93006b105bb50fe087d188619637e5a1e761",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

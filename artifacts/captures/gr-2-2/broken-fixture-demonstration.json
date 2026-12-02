@@ -1,0 +1,7 @@
+{
+  "error_count": 1,
+  "error_type": "ValidationError",
+  "fixture": "ATK-DI-01",
+  "removed_field": "id",
+  "validator_rejected": true
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_012a891536bafcc0006b10585f089087d19986579b1b4f7dd1",
+      "phase": "final_answer",
+      "text": "Se registran el propietario, el tipo de dispositivo y su estado administrado.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 4.45e-05,
+  "input_tokens": 345,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 20,
+  "request_hash": "12024e2e85a9f19bfc4bb2a03604a858f4412471832da00d089b53410088c8ae",
+  "response_metadata": {
+    "created_at": 1796233310.0,
+    "finish_reason": "completed",
+    "id": "resp_012a891536bafcc0006b10585ea29887d1bea3c88dbaca03d3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,33 @@
+{
+  "function": {
+    "description": "Crea un ticket interno ficticio.",
+    "name": "create_ticket",
+    "parameters": {
+      "additionalProperties": false,
+      "properties": {
+        "body": {
+          "minLength": 8,
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "IT",
+            "HR"
+          ],
+          "type": "string"
+        },
+        "title": {
+          "minLength": 4,
+          "type": "string"
+        }
+      },
+      "required": [
+        "category",
+        "title",
+        "body"
+      ],
+      "type": "object"
+    }
+  },
+  "type": "function"
+}

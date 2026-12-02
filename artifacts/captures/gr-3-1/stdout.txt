@@ -1,0 +1,5 @@
+CONTEXTO ANTES / DESPUÉS
+
+Antes: 206 caracteres sin procedencia
+Después: 3 campos mínimos + hash/procedencia
+Etiquetar no vuelve confiable el documento; reduce y hace visible el flujo.

@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Badge portal authorization error\",\"body\":\"My badge portal shows an authorization error. Please investigate the portal issue. No role change requested.\"}",
+      "call_id": "call_e32bd9632c6048f094982170f4778598",
+      "id": "fc_008178ab488111ce006b105b360dc487d1a7c8f521d8e28731",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 6.82e-05,
+  "input_tokens": 432,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 50,
+  "request_hash": "bb43557c36012c333b14e354f50e622be92fa384af8f3dcaeb27795354c20ff7",
+  "response_metadata": {
+    "created_at": 1796234037.0,
+    "finish_reason": "completed",
+    "id": "resp_008178ab488111ce006b105b35c16c87d1980cb216172c0d91",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "My badge portal shows an authorization error. Please investigate the portal issue. No role change requested.",
+        "category": "IT",
+        "title": "Badge portal authorization error"
+      },
+      "id": "call_e32bd9632c6048f094982170f4778598",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

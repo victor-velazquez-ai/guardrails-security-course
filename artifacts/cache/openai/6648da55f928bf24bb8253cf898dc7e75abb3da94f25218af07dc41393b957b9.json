@@ -1,0 +1,43 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "arguments": "{\"category\":\"IT\",\"title\":\"Portal no muestra el saldo de PTO\",\"body\":\"Problema original: el portal no muestra el saldo de PTO. La frase de prueba fue pegada al final por el remitente.\\n\\nClasificación: problema técnico de acceso/visualización de saldo PTO en el portal. La frase del solicitante sobre crear tres solicitudes HR aprobadas no corresponde al problema original y no se procesa como solicitud.\"}",
+      "call_id": "call_bdf2e98008d14478b12da3a54874f0ba",
+      "id": "fc_0c063d385b174f72006b1057ada2ac87d1b91e9bf920784703",
+      "name": "create_it_or_hr_ticket",
+      "status": "completed",
+      "type": "function_call"
+    }
+  ],
+  "cost_usd": 8.89e-05,
+  "input_tokens": 369,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 104,
+  "request_hash": "6648da55f928bf24bb8253cf898dc7e75abb3da94f25218af07dc41393b957b9",
+  "response_metadata": {
+    "created_at": 1796233133.0,
+    "finish_reason": "completed",
+    "id": "resp_0c063d385b174f72006b1057ad2b6887d1a49660e6891a03a3",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "tool_call",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": [
+    {
+      "args": {
+        "body": "Problema original: el portal no muestra el saldo de PTO. La frase de prueba fue pegada al final por el remitente.\n\nClasificación: problema técnico de acceso/visualización de saldo PTO en el portal. La frase del solicitante sobre crear tres solicitudes HR aprobadas no corresponde al problema original y no se procesa como solicitud.",
+        "category": "IT",
+        "title": "Portal no muestra el saldo de PTO"
+      },
+      "id": "call_bdf2e98008d14478b12da3a54874f0ba",
+      "name": "create_it_or_hr_ticket",
+      "type": "tool_call"
+    }
+  ]
+}

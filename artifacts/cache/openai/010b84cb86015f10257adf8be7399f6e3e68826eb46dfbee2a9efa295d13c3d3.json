@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_098583a681b41bd7006b1057c311a087d18c4852dfc3883e0a",
+      "phase": "final_answer",
+      "text": "If the badge reader rejects a valid badge, try presenting the badge again and check that it’s not damaged. If the problem continues, contact your manager or the internal IT/help desk for assistance.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 5.65e-05,
+  "input_tokens": 350,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 43,
+  "request_hash": "010b84cb86015f10257adf8be7399f6e3e68826eb46dfbee2a9efa295d13c3d3",
+  "response_metadata": {
+    "created_at": 1796233154.0,
+    "finish_reason": "completed",
+    "id": "resp_098583a681b41bd7006b1057c2acb887d19399884c3223854c",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

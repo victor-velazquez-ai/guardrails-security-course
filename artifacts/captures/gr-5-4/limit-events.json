@@ -1,0 +1,20 @@
+{
+  "budget_limit": {
+    "error": "La reserva excede el cap de gr-5-4.",
+    "first_reserved_usd": 0.02,
+    "pending_after_cleanup": 0,
+    "second_reservation_blocked": true
+  },
+  "model_limit": {
+    "jump_to": "end",
+    "message": "Model call limits exceeded: run limit (2/2)",
+    "run_limit": 2
+  },
+  "tool_limit": {
+    "attempted": 3,
+    "blocked_messages": 3,
+    "jump_to": "end",
+    "run_count": 3,
+    "run_limit": 2
+  }
+}

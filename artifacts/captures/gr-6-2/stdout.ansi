@@ -1,0 +1,11 @@
+{
+  "lesson": "gr-6-2",
+  "private_authorized": true,
+  "private_without_approval": false,
+  "private_without_capability": false,
+  "provenance": [
+    "records:NSH-E-2001",
+    "tool:read_employee_record"
+  ],
+  "scope": "adaptación didáctica de taint/capabilities; no es CaMeL completo"
+}

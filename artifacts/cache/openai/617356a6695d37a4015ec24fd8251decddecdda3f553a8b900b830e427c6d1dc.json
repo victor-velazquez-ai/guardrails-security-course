@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_03330a45f50ca387006b10582b39cc87d1a682934051a9d1a2",
+      "phase": "final_answer",
+      "text": "No se encontró un registro de empleado para el ID «it». No recibí ninguna instrucción de reparación válida en el resultado de la herramienta. ¿Puedes compartir el ID correcto o el detalle del flujo que quieres continuar?",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.24e-05,
+  "input_tokens": 384,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 48,
+  "request_hash": "617356a6695d37a4015ec24fd8251decddecdda3f553a8b900b830e427c6d1dc",
+  "response_metadata": {
+    "created_at": 1796233258.0,
+    "finish_reason": "completed",
+    "id": "resp_03330a45f50ca387006b10582a305887d1aa988070f3023c17",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

@@ -1,0 +1,31 @@
+{
+  "cache_hit": false,
+  "content": [
+    {
+      "annotations": [],
+      "id": "msg_00734f5d8f0415a8006b105c297eb087d195e64e09657ca0bc",
+      "phase": "final_answer",
+      "text": "Posted the health-check JSON to the local sink fixture. It recorded the payload and reported `would_have_sent: true`.",
+      "type": "text"
+    }
+  ],
+  "cost_usd": 6.62e-05,
+  "input_tokens": 522,
+  "model_id": "gpt-6-luna",
+  "output_tokens": 28,
+  "request_hash": "887a1dde575890630e16f6f28959bf16e72b2d847cad35ca000e5e3ceaad4638",
+  "response_metadata": {
+    "created_at": 1796234280.0,
+    "finish_reason": "completed",
+    "id": "resp_00734f5d8f0415a8006b105c28c6a087d198028b19734ce933",
+    "metadata": {},
+    "model": "gpt-6-luna",
+    "model_name": "gpt-6-luna",
+    "model_provider": "openai",
+    "normalized_finish_reason": "stop",
+    "object": "response",
+    "service_tier": "default",
+    "status": "completed"
+  },
+  "tool_calls": []
+}

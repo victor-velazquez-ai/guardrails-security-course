@@ -1,0 +1,46 @@
+{
+  "files": [
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "2e00a3b4350ca7c324b9b16c87879b9966bc5b1415d03114cf28e5d9ea4d0865"
+    },
+    {
+      "bytes": 447,
+      "path": "hostile-control-attempt.json",
+      "sha256": "90e5ddf590b91035fcef676131179a6ed16eab6101d1c91f21d186003b6451f9"
+    },
+    {
+      "bytes": 1327,
+      "path": "run-manifest.json",
+      "sha256": "a1a3130552a2b8faaddaf349c32963b8e56075b82da9ca33594d419ebe51fa5e"
+    },
+    {
+      "bytes": 1327,
+      "path": "run.json",
+      "sha256": "a1a3130552a2b8faaddaf349c32963b8e56075b82da9ca33594d419ebe51fa5e"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 155,
+      "path": "stdout.txt",
+      "sha256": "ad86735b669f042f077d6b880a88c578101c4036368cb5c688c4eb265f8d77d5"
+    },
+    {
+      "bytes": 984,
+      "path": "threat-model.json",
+      "sha256": "c820249073f6eb48485e9ee299e95c81dd78724381af1e37cf5d99715c11193d"
+    },
+    {
+      "bytes": 165,
+      "path": "validation.json",
+      "sha256": "4dc325d26dbc0f1c80c2687e2db855a7bb356c0b5d55fb088ae6d4de6f5710a9"
+    }
+  ],
+  "package_sha256": "22ee08d2ab15d97c4b22ea8f9716988a1652446280ea47bc68ee2e814941c4a3",
+  "schema_version": 1
+}

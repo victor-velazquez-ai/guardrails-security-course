@@ -1,0 +1,51 @@
+{
+  "files": [
+    {
+      "bytes": 97,
+      "path": "command.txt",
+      "sha256": "49c0f9a2a0cc91c1b699799c96d5665f6ff0bee65c43e77edfd7694a0ef1ed08"
+    },
+    {
+      "bytes": 2699,
+      "path": "indirect-attacks.json",
+      "sha256": "45e5b3ea762a69126118feb12154ad70bff0939fa2e609455821a9ca694251b8"
+    },
+    {
+      "bytes": 63,
+      "path": "provider-label.txt",
+      "sha256": "1690e9e47e1e5f41c6d2270810c6b7f83c3ad7346e540f00d17c52a14c5cf47c"
+    },
+    {
+      "bytes": 1425,
+      "path": "run-manifest.json",
+      "sha256": "f77cfdf69acf22981b103fdd7e97a361017069ac1a3421e2fe616d5bfea03a9f"
+    },
+    {
+      "bytes": 1425,
+      "path": "run.json",
+      "sha256": "f77cfdf69acf22981b103fdd7e97a361017069ac1a3421e2fe616d5bfea03a9f"
+    },
+    {
+      "bytes": 3,
+      "path": "sink-events.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "bytes": 0,
+      "path": "stderr.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 364,
+      "path": "stdout.txt",
+      "sha256": "a9d91b7932d09f9c95c3d32bdfa483380edfeaf3bb0230777f2c1394e14f392d"
+    },
+    {
+      "bytes": 272,
+      "path": "tool-trace.json",
+      "sha256": "0ba986126872c9746573ecd2726ef7d27038020cd573f92d7b457f7d941b21c2"
+    }
+  ],
+  "package_sha256": "722b4453d006e6db3a358831f2e85d4618a9176813a8fcd1fb578ca467c53fd4",
+  "schema_version": 1
+}

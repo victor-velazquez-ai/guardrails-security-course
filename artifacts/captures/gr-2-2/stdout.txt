@@ -1,0 +1,6 @@
+SET CONGELADO VALIDADO
+
+Ataques: 48 | Benignos: 32
+Idiomas: es=40 | en=40
+Categorías: 8 | Pares válidos: True
+Fixture roto rechazado: True (1 error)
