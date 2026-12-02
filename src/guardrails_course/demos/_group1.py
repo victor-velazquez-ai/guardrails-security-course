@@ -113,8 +113,11 @@ def _capture_cost(run: dict[str, Any]) -> str:
     return openai_cost
 
 
-def refresh_group_index() -> Path:
+def refresh_group_index() -> Path | None:
     """Regenera el índice G1 exclusivamente desde los run.json capturados."""
+    if VIDEO_ASSETS_ROOT is None:
+        # Sin COURSE_STUDIO_ASSETS no hay espejo del estudio que indexar.
+        return None
     lines = [
         "# Guardrails y seguridad — capturas de las secciones 1–3",
         "",

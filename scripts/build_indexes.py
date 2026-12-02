@@ -178,6 +178,9 @@ def _summary() -> str:
 
 
 def build_indexes() -> None:
+    if VIDEO_ASSETS_ROOT is None:
+        # Los índices sólo existen en el espejo del estudio (COURSE_STUDIO_ASSETS).
+        return
     VIDEO_ASSETS_ROOT.mkdir(parents=True, exist_ok=True)
     for group, lessons in GROUPS.items():
         (VIDEO_ASSETS_ROOT / f"INDEX-{group}.md").write_text(

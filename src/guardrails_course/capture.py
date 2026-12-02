@@ -79,7 +79,8 @@ def write_capture_package(
             write_json(output, value)
 
     write_json(target / "manifest.json", build_file_manifest(target))
-    if mirror:
+    # Espejo sólo si COURSE_STUDIO_ASSETS apunta al estudio; si no, se omite.
+    if mirror and VIDEO_ASSETS_ROOT is not None:
         destination = VIDEO_ASSETS_ROOT / lesson_id
         destination.parent.mkdir(parents=True, exist_ok=True)
         # El espejo debe ser un paquete exacto: no conservar archivos de una

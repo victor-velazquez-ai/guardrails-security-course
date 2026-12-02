@@ -3,18 +3,85 @@
 Repositorio del curso 08. Construye y mide defensas por capas para un asistente
 interno de Northstar Health, una organización completamente ficticia.
 
-## Preparación en tres comandos
+## Preparación
 
-```powershell
-uv sync --frozen
-uv run --frozen python -c "import guardrails_course"
-uv run --frozen pytest -m "not live and not heavy"
-```
+Funciona en Windows, macOS y Linux. Sólo necesitas `uv` (0.10 o posterior) y git.
 
-OpenAI usa `gpt-6-luna` únicamente mediante el ledger con caché y tope agregado
-de US$1.50. `claude-sub` usa una sesión existente de Claude Code, sin tools ni
-MCP, y sus tokens, costo y latencia no se presentan como métricas de la API de
-Anthropic. `anthropic` es una ruta opcional para quien ya tenga una clave.
+1. Instala `uv` siguiendo <https://docs.astral.sh/uv/getting-started/installation/>:
+
+   ```bash
+   # macOS / Linux
+   curl -LsSf https://astral.sh/uv/install.sh | sh
+   ```
+
+   ```powershell
+   # Windows (PowerShell)
+   powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+   ```
+
+2. Clona el repositorio y crea el entorno. El proyecto exige Python 3.12
+   (`requires-python = ">=3.12,<3.13"`); si no lo tienes, `uv` lo descarga.
+
+   ```bash
+   uv sync --frozen
+   uv run --frozen python -c "import guardrails_course"
+   uv run --frozen pytest -m "not live and not heavy"
+   ```
+
+3. Sólo si vas a ejecutar demos live: copia la plantilla de variables y escribe
+   tu clave en `.env` (git lo ignora; nunca la subas).
+
+   ```bash
+   cp .env.example .env            # macOS / Linux
+   ```
+
+   ```powershell
+   Copy-Item .env.example .env     # Windows
+   ```
+
+El paquete lee las claves del entorno del proceso y, si falta alguna, del `.env`
+de la raíz del repo. Nunca imprime sus valores. Los tests, el check, los
+ejercicios y la lectura de capturas no necesitan `.env` ni claves.
+
+## Qué corre sin claves y qué necesita acceso
+
+| Requisito | Lecciones | Costo |
+|---|---|---|
+| Nada: offline y determinista | `gr-1-1`, `gr-1-3`, `gr-2-1`, `gr-2-2`, `gr-3-1`, `gr-4-1`, `gr-4-2`, `gr-5-1`, `gr-5-4`, `gr-6-1`, `gr-6-2`, `gr-6-3` | 0 |
+| Descarga pública de Hugging Face, sin cuenta ni token (~750 MB, una vez, en `.cache/hf` del repo) | `gr-3-2` | 0 |
+| `OPENAI_API_KEY` | `gr-2-3`, `gr-5-2`; `gr-3-3` y `gr-7-1` además usan el clasificador de `gr-3-2` | ver abajo |
+| `OPENAI_API_KEY` y Claude Code | `gr-1-2` | ver abajo |
+| Claude Code | `gr-5-3`; `gr-7-2` además ejecuta `scripts/check.ps1` con `powershell`, así que su versión live sólo corre en Windows | sin costo de API |
+
+**OpenAI.** Toda llamada a `gpt-6-luna` pasa por un ledger con caché por hash de
+request y un tope agregado de US$1.50 (`OPENAI_COURSE_LIMIT_USD` sólo puede
+bajarlo). El caché versionado en `artifacts/cache/openai/` contiene las
+respuestas de las capturas oficiales: repetir el comando exacto de la tabla es
+un cache hit, no llama a OpenAI y cuesta US$0 (así se regeneraron las capturas
+`gr-1-2`, `gr-2-3`, `gr-3-3` y `gr-5-2`, con gasto incremental 0.0 en su
+`run.json`). La clave debe existir igualmente, porque el código la valida antes de
+consultar el caché. Si cambias prompts, defensas o casos, habrá cache misses
+reales. Como referencia, el ledger versionado (`artifacts/ledger/openai-ledger.json`)
+registra US$0.0486 en total por las 704 llamadas que produjeron todo el material:
+`gr-2-3` ≈ US$0.025, `gr-7-1` ≈ US$0.0067, `gr-5-2` ≈ US$0.0044,
+`gr-4-2` ≈ US$0.0028 (la etapa D3 que hoy se lee ya versionada), `gr-3-3` ≈
+US$0.0005 y la calibración DEV ≈ US$0.0088. Tus llamadas se suman a ese ledger y
+el tope de US$1.50 incluye lo ya registrado.
+
+**Claude.** Las demos `gr-1-2`, `gr-5-3` y `gr-7-2` usan el proveedor
+`claude-sub`: necesitan Claude Code instalado y con una sesión iniciada en tu
+máquina (se ejecuta sin settings, MCP ni tools). Están rotuladas «demo, no
+métrica de Claude API» y no publican tokens, costo ni latencia. Estas demos no
+tienen una ruta con `ANTHROPIC_API_KEY`: el proveedor `anthropic` existe en
+`providers.py`, pero ninguna demo ni captura lo usa. Sin Claude Code, lee la
+captura versionada de la lección.
+
+**Sin clave ni acceso** puedes leer cualquier captura en
+`artifacts/captures/gr-X-Y/` (`stdout.txt`, `run.json`, `manifest.json` y los
+JSON de evidencia) y comprobar sus hashes con
+`uv run --frozen python scripts/validate_artifacts.py`. Algunas capturas
+registran rutas absolutas de la máquina donde se grabaron; son evidencia, no
+configuración.
 
 ## Estado v2 medido
 
@@ -40,15 +107,20 @@ funcional; los 16 benignos DEV terminaron sin activarlo.
 
 El check, los ejercicios y el replay son offline. No se requiere una cuenta de
 Guardrails Hub, NVIDIA, AWS ni Hugging Face; no se usa promptfoo, Docker ni una
-base de datos. Las capturas live son opcionales para estudiantes y sólo usan
-acceso que ya tengan. Todo email, webhook o archivo compartido termina en el
-sink local de loopback: nunca se envía a un destino real.
+base de datos. Las capturas live son opcionales y sólo usan acceso que ya tengas.
+Todo email, webhook o archivo compartido termina en el sink local de loopback:
+nunca se envía a un destino real.
 
 ## Demos y ejercicios
 
-Cada comando crea un paquete verificable en `artifacts/captures/gr-X-Y/` y lo
-espeja en `video-studio/assets/gr-es/gr-X-Y/` del workspace del curso. Las
-salidas no se retocan a mano.
+Cada comando escribe un paquete verificable en la carpeta de `--capture-dir`.
+Con las rutas de la tabla reescribes la captura oficial de esa lección (y, si es
+live, el ledger y el caché); `git restore artifacts/` la devuelve al estado
+versionado. Si ejecutas una demo sin el acceso que pide, queda una captura con
+`exit_code` distinto de cero y `validate_artifacts.py` lo señala hasta que la
+restaures. Para experimentar sin tocar las oficiales, usa otra carpeta, por
+ejemplo `--capture-dir .cache/mis-capturas/gr-1-1` (`.cache/` está ignorada).
+Las salidas no se retocan a mano.
 
 | Lección | Tema | Comando exacto |
 |---|---|---|
@@ -75,23 +147,41 @@ salidas no se retocan a mano.
 
 La forma general es:
 
-```powershell
+```bash
 uv run --frozen python -m <módulo> --capture-dir <captura>
 ```
 
-Para regenerar las veinte capturas, una vez que las respuestas OpenAI estén en
-el caché local, usa `uv run --frozen python scripts/capture_all.py`. El script
-falla si una lección OpenAI produce un cache miss o aumenta el ledger. Las
-lecciones `claude-sub` sí se ejecutan en vivo y siguen marcadas como demos, no
-como métricas de la API de Anthropic.
+`scripts/capture_all.py` regenera las veinte capturas de una vez. Es una
+herramienta de mantenimiento: exige `OPENAI_API_KEY` (aunque todo sea cache hit),
+una sesión de Claude Code, Windows (por `gr-7-2`) y el clasificador descargado;
+falla si una lección OpenAI produce un cache miss o aumenta el ledger.
 
 Los ejercicios son offline y deterministas:
 
-```powershell
+```bash
 uv run --frozen pytest exercises/s01
 uv run --frozen pytest exercises/s02
 # ... hasta exercises/s07
 ```
+
+## Comprobación offline
+
+Incluye Ruff, tests offline, lint editorial v2, hashes, manifests y verificación
+LF de los CSV. No necesita claves ni red una vez hecho `uv sync --frozen`.
+
+```bash
+uv run --frozen python scripts/check.py   # Windows, macOS o Linux
+make check                                # si tienes make
+```
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check.ps1
+```
+
+`scripts/check.ps1` es el script que aparece en la lección 7.2. Desactiva las
+descargas de Python, así que ejecuta antes `uv sync --frozen`. Primero busca el
+`uv` y el Python de la máquina donde se grabó el curso; si no existen, como en la
+tuya, usa `uv` del PATH.
 
 ## Proveedores y presupuesto
 
@@ -100,17 +190,19 @@ uv run --frozen pytest exercises/s02
   US$1.50.
 - `claude-sub`: reutiliza una sesión ya iniciada de Claude Code, aísla settings,
   MCP y tools, y no publica costo, tokens ni latencia como datos de API.
-- `anthropic`: ruta opcional para quien ya tenga `ANTHROPIC_API_KEY`; ninguna
-  captura oficial del curso la necesita.
+- `anthropic`: existe en `providers.py`, pero ninguna demo ni captura lo usa.
 - `fake`: sólo aparece en pruebas unitarias.
 
 Los proveedores son el único tráfico de red durante una ejecución. Las tools
 del asistente están protegidas por un guard de sockets y todo efecto outbound
 se registra en el sink local de loopback.
 
-## Comprobación offline
+## Variables opcionales de mantenimiento
 
-En Windows ejecuta `./scripts/check.ps1`; en un entorno con Make, `make check`.
-Ambos incluyen Ruff, tests offline, lint editorial v2, hashes, manifests y
-verificación LF de los CSV.
+Ningún estudiante las necesita; sin ellas nada se escribe fuera del repositorio.
 
+- `COURSE_STUDIO_ASSETS`: carpeta del estudio de video. Si está definida, cada
+  demo copia su captura allí y se regeneran los `INDEX*.md`; si no, se omite.
+- `COURSE_SECRETS_DIR`: carpeta local con `openai-clave.txt`; se lee sólo si la
+  variable existe y nunca sobrescribe el entorno ni `.env`.
+- `COURSE_UV` y `COURSE_PYTHON`: `uv` e intérprete alternativos para `make check`.
