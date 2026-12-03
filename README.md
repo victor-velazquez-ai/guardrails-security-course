@@ -185,7 +185,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check.ps1
 `scripts/check.ps1` es el script que aparece en la lección 7.2. Desactiva las
 descargas de Python, así que ejecuta antes `uv sync --frozen`. Primero busca el
 `uv` y el Python de la máquina donde se grabó el curso; si no existen, como en la
-tuya, usa `uv` del PATH.
+tuya, usa `uv` del PATH. Ojo: si falla un paso intermedio, `check.ps1` imprime el
+error pero puede terminar con código 0, porque PowerShell no detiene el script
+cuando un comando externo falla. Revisa su salida o usa `scripts/check.py`, que
+se detiene en el primer fallo y devuelve ese código.
 
 ## Proveedores y presupuesto
 
